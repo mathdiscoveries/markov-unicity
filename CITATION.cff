@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+type: software
+title: "Markov Numbers Unicity: Elementary Mod-48/96 Cofactor Bounds, Zero-Search Companion-Width Proof, and Generalized Markov Collision Families"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v1.0.0"
+date-released: "2026-12-01"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/markov-unicity"
+url: "https://mathdiscoveries.org/results/markov-unicity"

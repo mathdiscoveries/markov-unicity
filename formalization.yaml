@@ -1,0 +1,180 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Markov Numbers Unicity: Elementary Mod-48/96 Cofactor Bounds, Zero-Search Companion-Width Proof, and Generalized Markov Collision Families"
+  description: >-
+    A normalized Markov triple (x, y, z) satisfies 1 <= x <= y <= z and
+    x^2 + y^2 + z^2 = 3xyz. This Lean 4 + Mathlib formalization proves: (1) Cohn
+    SL_2(Z) tree generation, characteristic-root uniqueness, z = 2 (mod 32) for
+    even Markov numbers, and unicity for p^k and 2p^k; (2) elementary
+    mod-48/mod-96 collision bounds min(R, S)^4 >= 27z + 82 (odd; 72z + 73 and
+    63z + 58 on mod-48 classes) and 18z + 13 (even), implying unicity for odd
+    cp^k and even 2cp^k (p odd prime, k >= 1, 1 <= c <= 2*10^75) given a
+    z <= 10^300 tree certificate; (3) zero-search unicity for odd non-Fibonacci,
+    non-Pell z with 3z - 2 = 5q^e (z >= 13) or 3z + 2 = 5q^e (z >= 459) (q odd
+    prime, e >= 1); and (4) infinite generalized Markov collision families at
+    D = 4, b = 4 + m^2 (unique Vieta root (1, 2, 2) at b = 5), and a = 3
+    (infinite primitive family plus hyperbolic b < 0 single-tree witnesses).
+    https://mathdiscoveries.org/results/markov-unicity
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11D25", "11J06", "11A07", "11B39"]
+
+sources:
+  - title: "Markov Numbers Unicity (Frobenius 1913): Elementary Mod-48/96 Cofactor Bounds, Zero-Search Companion-Width Proof, 10^300/10^320 Tree Certification, and Generalized Markov Collision Families"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/markov-unicity"
+    type: paper
+    location: "https://mathdiscoveries.org/results/markov-unicity"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion write-up and catalog record. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Über die Markoffschen Zahlen"
+    authors:
+      - "Ferdinand Georg Frobenius"
+    id: "Frobenius (1913), Sitzungsber. Preuss. Akad. Wiss. Berlin, 458-487"
+    type: paper
+    relationship: background
+    author_endorsement: n/a
+    note: "Formulated the Markov Unicity Conjecture (registered open problem MarkovUnicity.FrobeniusMarkovUnicity)."
+  - title: "Congruence and uniqueness of certain Markov numbers"
+    authors:
+      - "Ying Zhang"
+    id: "Zhang (2007), Acta Arith. 128(3), 295-301"
+    type: paper
+    relationship: background
+    author_endorsement: n/a
+    note: "Prior proof of z = 2 (mod 32) for even Markov numbers and prime-power companion unicity; reproved from first principles here."
+  - title: "The Markoff Equation: Past, Present, Future"
+    authors:
+      - "Joseph H. Silverman"
+    id: "Silverman (2026), Notices AMS 73(5), 367-375"
+    type: paper
+    relationship: background
+    author_endorsement: n/a
+    note: "Survey confirming Frobenius's full Markov Unicity Conjecture remains open."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Covers 5 of 6 named mathematical theorem groups without external compute hypotheses in Lean (Charter Lemma 1, Charter Corollary 1, Theorem 1, Theorem 2, Theorem 3; with the three collision-obstruction theorems conditional on a counterexample to Frobenius's open conjecture) plus 1 of 6 (Corollary 1.1) conditional on the external z <= 10^300 tree certificate MarkovUniqueUpTo10Pow300 (41 compared theorems total; 167/167 library declarations in Verify.lean)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "Goal-directed mathematical discovery and pure-kernel Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Frobenius's full Markov Unicity Conjecture remains open (registered as MarkovUnicity.FrobeniusMarkovUnicity); the three collision-obstruction theorems assume a hypothetical collision (shown equivalent in Sanity.lean to ¬ FrobeniusMarkovUnicity). Corollary 1.1 (corollary1_1_odd, corollary1_1_even) is formalized conditionally on the explicit compute-scale hypothesis MarkovUniqueUpTo10Pow300 (externally verified in zero-float Python across 86,518 triples <= 10^300); the depth-14 Cohn tree (32,767 nodes / 32,769 triples up to 3,337 bits) and the 10^300/10^320 tree certificates (86,518 / 98,406 triples) are the sole irreducible external_compute_scale barriers; smaller finite descriptive diagnostics (depth-6 Gyoda trees, the 150-triple z <= 10^12 partition, and the 306-cell z <= 250 phase grid with 5,031 admissible (a, x, y) candidates) are recorded as external descriptive diagnostics rather than irreducible compute barriers in BARRIERS.md."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated review)"
+  notes: "Checked via MarkovUnicity/Verify.lean and MarkovUnicity/Sanity.lean (zero sorry, zero native_decide, standard axioms only). Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "MarkovUnicity"
+  theorems:
+    - name: "cohnFrom_inv"
+      informal: "Every node `(L, R)` of the binary Cohn `SL_2(Z)` tree preserves the Cohn structural invariants (`IsSL2`, `tr = 3 * b`, and the Markov equation)."
+    - name: "markov_exists_cohn"
+      informal: "Every normalized Markov triple `(x, y, z)` with `z >= 5` arises at some node of the binary Cohn tree with middle top-right entry `z`."
+    - name: "cohn_middle_injective"
+      informal: "Distinct paths in the binary Cohn tree yield distinct middle matrices `M = L * R` (Ping-Pong + Stern-Brocot injectivity)."
+    - name: "cohn_node_charRoot"
+      informal: "Every Cohn tree node yields a characteristic root `u = M.b - M.d` in `(0, M.b / 2)` satisfying `u^2 + 1 = 0 (mod M.b)` and `R.b = u * L.b (mod M.b)`."
+    - name: "markov_exists_charRoot"
+      informal: "Every normalized Markov triple `(x, y, z)` with `z >= 5` admits a characteristic root `u` in `(0, z / 2)`."
+    - name: "markov_charRoot_unique"
+      informal: "The characteristic root `u` of a normalized Markov triple `(x, y, z)` is uniquely determined by the triple."
+    - name: "markov_triple_unique_of_charRoot"
+      informal: "Charter Lemma 1: a Markov number `z >= 5` together with its characteristic root `u` uniquely determines the normalized Markov triple `(x, y, z)`."
+    - name: "markov_pairwise_coprime"
+      informal: "Every normalized Markov triple `(x, y, z)` has pairwise coprime coordinates."
+    - name: "markov_odd_prime_dvd_mod_four"
+      informal: "Every odd prime dividing any coordinate of a normalized Markov triple satisfies `p = 1 (mod 4)`."
+    - name: "markov_number_mod_four"
+      informal: "Every Markov number satisfies `z = 1 (mod 4)` or `z = 2 (mod 4)`."
+    - name: "markov_number_even_mod_32"
+      informal: "Every even Markov number satisfies `z = 2 (mod 32)`."
+    - name: "markov_unique_prime_pow"
+      informal: "Charter Corollary 1 (odd prime powers): every Markov number `z = p^k` (`p` prime, `k >= 0`) is unique."
+    - name: "markov_unique_two_mul_prime_pow"
+      informal: "Charter Corollary 1 (twice prime powers): every Markov number `z = 2 * p^k` (`p` prime, `k >= 0`) is unique."
+    - name: "markov_collision_vieta_quadratic"
+      informal: "Any two distinct normalized Markov triples sharing `z` yield distinct characteristic roots `u_1 != u_2` and a nontrivial coprime unitary split `R * S = oddPart2 z` with both `R^4` and `S^4` of the form `X^2 + 3 z r X + r^2` (`X, r >= 1`)."
+    - name: "theorem1_unitary_collision_bounds"
+      informal: "Theorem 1: any Markov collision forces `min(R, S)^4 >= 27 z + 82` for odd `z` (`72 z + 73` on `z = 1, 5, 17, 37 (mod 48)`; `63 z + 58` on `z = 25, 41 (mod 48)`) and `z = 2 (mod 32)`, `z % 96 in {2, 34}`, `min(R, S)^4 >= 18 z + 13` for even `z`."
+    - name: "cofactor_unicity_of_bound_odd"
+      informal: "Parameterized odd cofactor unicity: `MarkovUniqueUpTo Zmax` with `Cmax^4 < 27 * Zmax + 82` implies unicity of every odd `c * p^k` (`1 <= c <= Cmax`)."
+    - name: "cofactor_unicity_of_bound_even"
+      informal: "Parameterized even cofactor unicity: `MarkovUniqueUpTo Zmax` with `Cmax^4 < 18 * Zmax + 13` implies unicity of every even `2 * c * p^k` (`1 <= c <= Cmax`)."
+    - name: "corollary1_1_odd"
+      informal: "Corollary 1.1 (odd): given `MarkovUniqueUpTo10Pow300`, every odd Markov number `c * p^k` (`p` odd prime, `k >= 1`, `1 <= c <= 2 * 10^75`) is unique."
+    - name: "corollary1_1_even"
+      informal: "Corollary 1.1 (even): given `MarkovUniqueUpTo10Pow300`, every even Markov number `2 * c * p^k` (`p` odd prime, `k >= 1`, `1 <= c <= 2 * 10^75`) is unique."
+    - name: "theorem2_1_companion_bounds"
+      informal: "Theorem 2(1): companion identities `(3 z - 2)(3 m - 2) = D^2 + 4` and `(3 z + 2)(3 m + 2) = S^2 + 4` with `0 < 2 D < 3 z - 2` and `0 < 2 S < 3 z + 2` for all `z >= 13`."
+    - name: "theorem2_2_companion_splits"
+      informal: "Theorem 2(2): any Markov collision forces `z >= 13`, distinct companion widths, coprime unitary splits of `3 z - 2`, `3 z + 2` (odd `z`), and `(3 z - 2) / 4` via the `99/140` sum bridge (even `z`), plus `5 (S_1 + S_2) < 3 z + 2` for non-Fibonacci, non-Pell `z >= 459`."
+    - name: "nonFibNonPell_x_ge_five"
+      informal: "Theorem 2(3) slope bound: every normalized triple at a non-Fibonacci, non-Pell Markov number `z >= 13` satisfies `x >= 5`, `14 y < z`, and `17 y < z` for `x >= 6`."
+    - name: "theorem2_3_minus_width_bound"
+      informal: "Theorem 2(3) minus width bound: any two triples at a non-Fibonacci, non-Pell Markov number `z >= 13` satisfy `7 (D_1 + D_2) < 3 z` and `5 (D_1 + D_2) < 3 z - 2`."
+    - name: "theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow"
+      informal: "Theorem 2(3) zero-search unicity: every odd non-Fibonacci, non-Pell Markov number `z >= 13` with `3 z - 2 = 5 q^e` (`q` odd prime, `e >= 1`) is unique."
+    - name: "theorem2_3_unicity_three_z_add_two_eq_five_prime_pow"
+      informal: "Theorem 2(3) zero-search unicity: every odd non-Fibonacci, non-Pell Markov number `z >= 459` with `3 z + 2 = 5 q^e` (`q` odd prime, `e >= 1`) is unique."
+    - name: "witness_14701_theorem2_3"
+      informal: "Concrete non-vacuity and zero-search rescue witness `(29, 169, 14701)` for Theorem 2(3)."
+    - name: "witness_1325_triple_escapee"
+      informal: "Concrete triple-composite obstruction witness `(13, 34, 1325)` where `z`, `3 z - 2`, and `3 z + 2` each have at least two distinct odd prime factors."
+    - name: "genMarkov_rescale_iff"
+      informal: "Theorem 3 rescaling equivalence: for `a != 0`, `x^2 + y^2 + z^2 = a x y z + b` iff `(ax)^2 + (ay)^2 + (az)^2 = (ax)(ay)(az) + a^2 b`."
+    - name: "vietaDescends_preserves"
+      informal: "Theorem 3 Vieta invariance: finite chains of strictly sum-reducing positive 3-coordinate Vieta flips preserve positive ordered solutions."
+    - name: "theorem3_1_chebyshev_multiplicity"
+      informal: "Theorem 3(1): for every `n >= 5`, `chebV n` is the maximum of `(n - 1) / 2` distinct strictly ordered solutions to `x^2 + y^2 + z^2 = x y z + 4`."
+    - name: "theorem3_1_single_tree_123"
+      informal: "Theorem 3(1) single-tree collision witness: `(3, 47, 123)` and `(7, 18, 123)` on `D = 4` both descend to Vieta root `(2, 3, 3)`."
+    - name: "theorem3_2_parabolic_family"
+      informal: "Theorem 3(2): for every `m >= 1` and `y >= m + 3`, `z = y (y + m) - 2` is shared by two distinct strictly ordered solutions to `x^2 + y^2 + z^2 = x y z + (4 + m^2)`."
+    - name: "theorem3_2_b5_single_root"
+      informal: "Theorem 3(2) `b = 5` single-root collisions: for every `y >= 4`, both colliding triples at `z = y (y + 1) - 2` descend to Vieta root `(1, 2, 2)`."
+    - name: "theorem3_2_b5_unique_vieta_root"
+      informal: "Theorem 3(2): `(1, 2, 2)` is the unique positive ordered Vieta root of `x^2 + y^2 + z^2 = x y z + 5`."
+    - name: "theorem3_2_b5_all_descend"
+      informal: "Theorem 3(2) universal descent: every positive ordered solution of `x^2 + y^2 + z^2 = x y z + 5` descends via positive Vieta flips to `(1, 2, 2)`."
+    - name: "theorem3_3_a3_infinite_primitive"
+      informal: "Theorem 3(3): for every `n >= 1` (`k = 6 n + 1`), `zA3 n` is shared by two distinct primitive strictly ordered solutions of `x^2 + y^2 + z^2 = 3 x y z + bA3 n`."
+    - name: "theorem3_3_bA3_pos"
+      informal: "Theorem 3(3): `bA3 n > 0` (hence `bA3 n != 0`) for every `n >= 1`."
+    - name: "theorem3_3_hyperbolic_b_neg30"
+      informal: "Theorem 3(3) hyperbolic witness `a = 3, b = -30`: `(1, 128, 335)` and `(7, 16, 335)` descend to Vieta root `(1, 5, 7)`."
+    - name: "theorem3_3_hyperbolic_b_neg132"
+      informal: "Theorem 3(3) hyperbolic witness `a = 3, b = -132`: `(2, 133, 775)` and `(7, 37, 775)` descend to Vieta root `(2, 5, 7)`."
+    - name: "theorem3_3_hyperbolic_b_neg3118494"
+      informal: "Theorem 3(3) hyperbolic witness `a = 3, b = -3,118,494`: `(331, 10619, 10544656)` and `(11, 319829, 10544656)` descend to Vieta root `(11, 304, 331)`."
+    - name: "theorem3_3_middle_flip_bridge_1_14"
+      informal: "Theorem 3(3) middle-flip bridge at `(a, b) = (1, 14)`: `(1, 3, 4)` has non-positive top flip yet descends via the middle-coordinate Vieta flip to Vieta root `(1, 1, 4)`."

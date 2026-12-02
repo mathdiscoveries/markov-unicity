@@ -1,0 +1,31 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Markov Numbers Unicity: Elementary Mod-48/96 Cofactor Bounds, Zero-Search Companion-Width Proof, and Generalized Markov Collision Families",
+  "description": "Lean 4 + Mathlib formalization (markov-unicity; zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Markov numbers",
+    "Frobenius unicity conjecture",
+    "Diophantine equations",
+    "generalized Markov equations"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/markov-unicity",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

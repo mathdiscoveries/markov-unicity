@@ -1,0 +1,731 @@
+MarkovUnicity.IsMarkovTriple : ℕ → ℕ → ℕ → Prop
+'MarkovUnicity.IsMarkovTriple' depends on axioms: [propext]
+MarkovUnicity.IsMarkovNumber : ℕ → Prop
+'MarkovUnicity.IsMarkovNumber' depends on axioms: [propext]
+MarkovUnicity.IsUniqueMarkov : ℕ → Prop
+'MarkovUnicity.IsUniqueMarkov' depends on axioms: [propext]
+MarkovUnicity.FrobeniusMarkovUnicity : Prop
+'MarkovUnicity.FrobeniusMarkovUnicity' depends on axioms: [propext]
+MarkovUnicity.oddPart2 : ℕ → ℕ
+'MarkovUnicity.oddPart2' does not depend on any axioms
+MarkovUnicity.IsCharRoot : ℕ → ℕ → ℕ → ℕ → Prop
+'MarkovUnicity.IsCharRoot' depends on axioms: [propext]
+@MarkovUnicity.markov_pos : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 0 < x ∧ 0 < y ∧ 0 < z
+'MarkovUnicity.markov_pos' depends on axioms: [propext]
+@MarkovUnicity.markov_eq_one_iff : ∀ {x y : ℕ}, MarkovUnicity.IsMarkovTriple x y 1 ↔ x = 1 ∧ y = 1
+'MarkovUnicity.markov_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_eq_two_iff : ∀ {x y : ℕ}, MarkovUnicity.IsMarkovTriple x y 2 ↔ x = 1 ∧ y = 1
+'MarkovUnicity.markov_eq_two_iff' depends on axioms: [propext, Quot.sound]
+MarkovUnicity.markov_not_three : ¬MarkovUnicity.IsMarkovNumber 3
+'MarkovUnicity.markov_not_three' depends on axioms: [propext]
+MarkovUnicity.markov_not_four : ¬MarkovUnicity.IsMarkovNumber 4
+'MarkovUnicity.markov_not_four' depends on axioms: [propext]
+@MarkovUnicity.markov_eq_five_iff : ∀ {x y : ℕ}, MarkovUnicity.IsMarkovTriple x y 5 ↔ x = 1 ∧ y = 2
+'MarkovUnicity.markov_eq_five_iff' depends on axioms: [propext, Quot.sound]
+@MarkovUnicity.markov_ge_five_of_gt_two : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 2 < z → 5 ≤ z
+'MarkovUnicity.markov_ge_five_of_gt_two' depends on axioms: [propext, Quot.sound]
+@MarkovUnicity.markov_eq_xy_cases : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → x = y → x = 1 ∧ y = 1 ∧ z = 1 ∨ x = 1 ∧ y = 1 ∧ z = 2
+'MarkovUnicity.markov_eq_xy_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_eq_yz_cases : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → y = z → x = 1 ∧ y = 1 ∧ z = 1
+'MarkovUnicity.markov_eq_yz_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_strict_of_ge_five : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → 5 ≤ z → 1 ≤ x ∧ x < y ∧ y < z
+'MarkovUnicity.markov_strict_of_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_vieta_descend : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z →
+    5 ≤ z →
+      z < 3 * x * y ∧
+        0 < 3 * x * y - z ∧
+          3 * x * y - z < y ∧ MarkovUnicity.IsMarkovTriple (min x (3 * x * y - z)) (max x (3 * x * y - z)) y
+'MarkovUnicity.markov_vieta_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_y_ge_five_of_gt_five : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 5 < z → 5 ≤ y
+'MarkovUnicity.markov_y_ge_five_of_gt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_pairwise_coprime : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → x.Coprime y ∧ x.Coprime z ∧ y.Coprime z
+'MarkovUnicity.markov_pairwise_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_not_dvd_three : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → ¬3 ∣ x ∧ ¬3 ∣ y ∧ ¬3 ∣ z
+'MarkovUnicity.markov_not_dvd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_number_not_dvd_three : ∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → ¬3 ∣ z
+'MarkovUnicity.markov_number_not_dvd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_not_dvd_four : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → ¬4 ∣ x ∧ ¬4 ∣ y ∧ ¬4 ∣ z
+'MarkovUnicity.markov_not_dvd_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_number_not_dvd_four : ∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → ¬4 ∣ z
+'MarkovUnicity.markov_number_not_dvd_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_odd_prime_dvd_mod_four : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → ∀ {p : ℕ}, Nat.Prime p → p ≠ 2 → p ∣ x ∨ p ∣ y ∨ p ∣ z → p % 4 = 1
+'MarkovUnicity.markov_odd_prime_dvd_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_coord_mod_four : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → (x % 4 = 1 ∨ x % 4 = 2) ∧ (y % 4 = 1 ∨ y % 4 = 2) ∧ (z % 4 = 1 ∨ z % 4 = 2)
+'MarkovUnicity.markov_coord_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_number_mod_four : ∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → z % 4 = 1 ∨ z % 4 = 2
+'MarkovUnicity.markov_number_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_even_xy_mod_four : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → 2 ∣ z → x % 4 = 1 ∧ y % 4 = 1
+'MarkovUnicity.markov_even_xy_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_even_mod_32 : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 2 ∣ z → z % 32 = 2
+'MarkovUnicity.markov_even_mod_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_number_even_mod_32 : ∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → 2 ∣ z → z % 32 = 2
+'MarkovUnicity.markov_number_even_mod_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.oddPart2_odd_and_mul : ∀ {z : ℕ},
+  MarkovUnicity.IsMarkovNumber z →
+    MarkovUnicity.oddPart2 z % 2 = 1 ∧ (if z % 2 = 0 then 2 else 1) * MarkovUnicity.oddPart2 z = z
+'MarkovUnicity.oddPart2_odd_and_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.Mat2 : Type
+'MarkovUnicity.Mat2' does not depend on any axioms
+MarkovUnicity.Mat2.mul : MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → MarkovUnicity.Mat2
+'MarkovUnicity.Mat2.mul' does not depend on any axioms
+MarkovUnicity.Mat2.tr : MarkovUnicity.Mat2 → ℕ
+'MarkovUnicity.Mat2.tr' does not depend on any axioms
+MarkovUnicity.Mat2.IsSL2 : MarkovUnicity.Mat2 → Prop
+'MarkovUnicity.Mat2.IsSL2' does not depend on any axioms
+MarkovUnicity.Mat2.one : MarkovUnicity.Mat2
+'MarkovUnicity.Mat2.one' does not depend on any axioms
+MarkovUnicity.Mat2.cohnA : MarkovUnicity.Mat2
+'MarkovUnicity.Mat2.cohnA' does not depend on any axioms
+MarkovUnicity.Mat2.cohnB : MarkovUnicity.Mat2
+'MarkovUnicity.Mat2.cohnB' does not depend on any axioms
+MarkovUnicity.Mat2.mul_assoc : ∀ (L M N : MarkovUnicity.Mat2), (L.mul M).mul N = L.mul (M.mul N)
+'MarkovUnicity.Mat2.mul_assoc' depends on axioms: [propext]
+MarkovUnicity.Mat2.mul_one : ∀ (M : MarkovUnicity.Mat2), M.mul MarkovUnicity.Mat2.one = M
+'MarkovUnicity.Mat2.mul_one' depends on axioms: [propext]
+MarkovUnicity.Mat2.one_mul : ∀ (M : MarkovUnicity.Mat2), MarkovUnicity.Mat2.one.mul M = M
+'MarkovUnicity.Mat2.one_mul' depends on axioms: [propext]
+@MarkovUnicity.Mat2.isSL2_mul : ∀ {M N : MarkovUnicity.Mat2}, M.IsSL2 → N.IsSL2 → (M.mul N).IsSL2
+'MarkovUnicity.Mat2.isSL2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.evalWord : List Bool → MarkovUnicity.Mat2
+'MarkovUnicity.evalWord' does not depend on any axioms
+MarkovUnicity.evalWord_append : ∀ (w₁ w₂ : List Bool),
+  MarkovUnicity.evalWord (w₁ ++ w₂) = (MarkovUnicity.evalWord w₁).mul (MarkovUnicity.evalWord w₂)
+'MarkovUnicity.evalWord_append' depends on axioms: [propext]
+@MarkovUnicity.evalWord_nonempty_pos : ∀ {w : List Bool},
+  w ≠ [] →
+    0 < (MarkovUnicity.evalWord w).a ∧
+      0 < (MarkovUnicity.evalWord w).b ∧ 0 < (MarkovUnicity.evalWord w).c ∧ 0 < (MarkovUnicity.evalWord w).d
+'MarkovUnicity.evalWord_nonempty_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.evalWord_injective : Function.Injective MarkovUnicity.evalWord
+'MarkovUnicity.evalWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.sbFrom : (ℕ × ℕ) × ℕ × ℕ → List Bool → (ℕ × ℕ) × ℕ × ℕ
+'MarkovUnicity.sbFrom' does not depend on any axioms
+MarkovUnicity.sbMid : (ℕ × ℕ) × ℕ × ℕ → ℕ × ℕ
+'MarkovUnicity.sbMid' does not depend on any axioms
+MarkovUnicity.sbMid_sbFrom_bounds : ∀ (a b c d : ℕ),
+  b * c < a * d →
+    ∀ (ps : List Bool),
+      have m := MarkovUnicity.sbMid (MarkovUnicity.sbFrom ((a, b), c, d) ps);
+      b * m.1 < a * m.2 ∧ m.2 * c < m.1 * d
+'MarkovUnicity.sbMid_sbFrom_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.sbMid_sbFrom_injective : ∀ (a b c d : ℕ),
+  b * c < a * d → Function.Injective fun ps => MarkovUnicity.sbMid (MarkovUnicity.sbFrom ((a, b), c, d) ps)
+'MarkovUnicity.sbMid_sbFrom_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.cohnFrom : MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → List Bool → MarkovUnicity.Mat2 × MarkovUnicity.Mat2
+'MarkovUnicity.cohnFrom' does not depend on any axioms
+MarkovUnicity.wordFrom : List Bool → List Bool → List Bool → List Bool × List Bool
+'MarkovUnicity.wordFrom' does not depend on any axioms
+MarkovUnicity.abelianize : List Bool → ℕ × ℕ
+'MarkovUnicity.abelianize' does not depend on any axioms
+MarkovUnicity.abelianize_append : ∀ (w₁ w₂ : List Bool),
+  MarkovUnicity.abelianize (w₁ ++ w₂) =
+    ((MarkovUnicity.abelianize w₁).1 + (MarkovUnicity.abelianize w₂).1,
+      (MarkovUnicity.abelianize w₁).2 + (MarkovUnicity.abelianize w₂).2)
+'MarkovUnicity.abelianize_append' depends on axioms: [propext]
+MarkovUnicity.cohnFrom_append : ∀ (L R : MarkovUnicity.Mat2) (ps qs : List Bool),
+  MarkovUnicity.cohnFrom L R (ps ++ qs) =
+    MarkovUnicity.cohnFrom (MarkovUnicity.cohnFrom L R ps).1 (MarkovUnicity.cohnFrom L R ps).2 qs
+'MarkovUnicity.cohnFrom_append' depends on axioms: [propext]
+MarkovUnicity.evalWord_wordFrom : ∀ (wL wR ps : List Bool),
+  match MarkovUnicity.wordFrom wL wR ps with
+  | (uL, uR) =>
+    (MarkovUnicity.evalWord uL, MarkovUnicity.evalWord uR) =
+      MarkovUnicity.cohnFrom (MarkovUnicity.evalWord wL) (MarkovUnicity.evalWord wR) ps
+'MarkovUnicity.evalWord_wordFrom' depends on axioms: [propext]
+MarkovUnicity.abelianize_wordFrom : ∀ (wL wR ps : List Bool),
+  match MarkovUnicity.wordFrom wL wR ps with
+  | (uL, uR) =>
+    (MarkovUnicity.abelianize uL, MarkovUnicity.abelianize uR) =
+      MarkovUnicity.sbFrom (MarkovUnicity.abelianize wL, MarkovUnicity.abelianize wR) ps
+'MarkovUnicity.abelianize_wordFrom' depends on axioms: [propext]
+MarkovUnicity.CohnInv : MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → Prop
+'MarkovUnicity.CohnInv' depends on axioms: [propext]
+MarkovUnicity.cohnInv_base : MarkovUnicity.CohnInv MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB
+'MarkovUnicity.cohnInv_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cohn_middle_relations : ∀ {L R : MarkovUnicity.Mat2},
+  MarkovUnicity.CohnInv L R →
+    have M := L.mul R;
+    M.IsSL2 ∧
+      L.d * M.b = L.b * M.d + R.b ∧
+        M.d * R.b = R.d * M.b + L.b ∧
+          M.b < 2 * M.d ∧ 2 * M.d < 2 * M.b ∧ (L.mul M).b + R.b = 3 * L.b * M.b ∧ (M.mul R).b + L.b = 3 * R.b * M.b
+'MarkovUnicity.cohn_middle_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cohnInv_left : ∀ {L R : MarkovUnicity.Mat2},
+  MarkovUnicity.CohnInv L R → MarkovUnicity.CohnInv L (L.mul R)
+'MarkovUnicity.cohnInv_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cohnInv_right : ∀ {L R : MarkovUnicity.Mat2},
+  MarkovUnicity.CohnInv L R → MarkovUnicity.CohnInv (L.mul R) R
+'MarkovUnicity.cohnInv_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.cohnFrom_inv : ∀ (ps : List Bool),
+  match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with
+  | (L, R) => MarkovUnicity.CohnInv L R
+'MarkovUnicity.cohnFrom_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_exists_cohn : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z →
+    5 ≤ z →
+      ∃ ps,
+        match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with
+        | (L, R) => (L.mul R).b = z ∧ (L.b = x ∧ R.b = y ∨ L.b = y ∧ R.b = x)
+'MarkovUnicity.markov_exists_cohn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cohn_middle_injective : ∀ {ps₁ ps₂ : List Bool},
+  (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).1.mul
+        (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).2 =
+      (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).1.mul
+        (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).2 →
+    ps₁ = ps₂
+'MarkovUnicity.cohn_middle_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cohn_node_charRoot : ∀ {ps : List Bool},
+  match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with
+  | (L, R) =>
+    have M := L.mul R;
+    have u := M.b - M.d;
+    0 < 2 * u ∧ 2 * u < M.b ∧ u ^ 2 + 1 ≡ 0 [MOD M.b] ∧ R.b ≡ u * L.b [MOD M.b]
+'MarkovUnicity.cohn_node_charRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_exists_charRoot : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → 5 ≤ z → ∃ u, MarkovUnicity.IsCharRoot x y z u
+'MarkovUnicity.markov_exists_charRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_charRoot_unique : ∀ {x y z u₁ u₂ : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z → MarkovUnicity.IsCharRoot x y z u₁ → MarkovUnicity.IsCharRoot x y z u₂ → u₁ = u₂
+'MarkovUnicity.markov_charRoot_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_triple_unique_of_charRoot : ∀ {x₁ y₁ x₂ y₂ z u : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      5 ≤ z → MarkovUnicity.IsCharRoot x₁ y₁ z u → MarkovUnicity.IsCharRoot x₂ y₂ z u → x₁ = x₂ ∧ y₁ = y₂
+'MarkovUnicity.markov_triple_unique_of_charRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.dvd_gcd_mul_gcd_of_dvd_mul : ∀ {z a b : ℕ}, z ∣ a * b → z ∣ z.gcd a * z.gcd b
+'MarkovUnicity.dvd_gcd_mul_gcd_of_dvd_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_collision_unitary_split : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        5 ≤ z ∧
+          ∃ u₁ u₂,
+            MarkovUnicity.IsCharRoot x₁ y₁ z u₁ ∧
+              MarkovUnicity.IsCharRoot x₂ y₂ z u₂ ∧
+                u₁ ≠ u₂ ∧
+                  have zt := MarkovUnicity.oddPart2 z;
+                  have R := zt.gcd (↑u₁ - ↑u₂).natAbs;
+                  have S := zt.gcd (u₁ + u₂);
+                  R * S = zt ∧ R.Coprime S ∧ 1 < R ∧ 1 < S
+'MarkovUnicity.markov_collision_unitary_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.no_nontrivial_coprime_split_prime_pow : ∀ {p k R S : ℕ},
+  Nat.Prime p → R * S = p ^ k → R.Coprime S → 1 < R → 1 < S → False
+'MarkovUnicity.no_nontrivial_coprime_split_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_unique_prime_pow : ∀ {p k : ℕ}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (p ^ k)
+'MarkovUnicity.markov_unique_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_unique_two_mul_prime_pow : ∀ {p k : ℕ}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (2 * p ^ k)
+'MarkovUnicity.markov_unique_two_mul_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.omegaNorm : ℤ → ℤ → ℤ → ℤ
+'MarkovUnicity.omegaNorm' depends on axioms: [propext]
+MarkovUnicity.omegaNorm_mul : ∀ (z a₁ b₁ a₂ b₂ : ℤ),
+  MarkovUnicity.omegaNorm z (a₁ * a₂ - b₁ * b₂) (a₁ * b₂ + a₂ * b₁ - 3 * z * b₁ * b₂) =
+    MarkovUnicity.omegaNorm z a₁ b₁ * MarkovUnicity.omegaNorm z a₂ b₂
+'MarkovUnicity.omegaNorm_mul' depends on axioms: [propext, Quot.sound]
+@MarkovUnicity.markov_hensel_quad : ∀ {a b z : ℕ} {b_inv : ℤ},
+  a ^ 2 + b ^ 2 + z ^ 2 = 3 * a * b * z →
+    MarkovUnicity.oddPart2 z ∣ z →
+      ↑b * b_inv ≡ 1 [ZMOD ↑(MarkovUnicity.oddPart2 z) ^ 2] →
+        have t := ↑a * b_inv;
+        t ^ 2 - 3 * ↑z * t + 1 ≡ 0 [ZMOD ↑(MarkovUnicity.oddPart2 z) ^ 2]
+'MarkovUnicity.markov_hensel_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.exists_markov_ordered_charRoot : ∀ {x y z u : ℕ},
+  MarkovUnicity.IsCharRoot x y z u → ∃ a b, (a = x ∧ b = y ∨ a = y ∧ b = x) ∧ ↑a ≡ ↑u * ↑b [ZMOD ↑z]
+'MarkovUnicity.exists_markov_ordered_charRoot' depends on axioms: [propext]
+@MarkovUnicity.collision_sq_congruences : ∀ {a₁ b₁ a₂ b₂ z S : ℕ} {v₁ v₂ : ℤ},
+  a₁ ^ 2 + b₁ ^ 2 + z ^ 2 = 3 * a₁ * b₁ * z →
+    a₂ ^ 2 + b₂ ^ 2 + z ^ 2 = 3 * a₂ * b₂ * z →
+      b₁.Coprime z →
+        b₂.Coprime z →
+          S % 2 = 1 →
+            S ∣ z →
+              ↑z ∣ v₁ ^ 2 + 1 →
+                ↑a₁ ≡ v₁ * ↑b₁ [ZMOD ↑z] →
+                  ↑a₂ ≡ v₂ * ↑b₂ [ZMOD ↑z] →
+                    ↑S ∣ v₁ + v₂ → ↑S ^ 2 ∣ ↑a₁ * ↑b₂ + ↑a₂ * ↑b₁ - 3 * ↑z * ↑b₁ * ↑b₂ ∧ ↑S ^ 2 ∣ ↑a₁ * ↑a₂ - ↑b₁ * ↑b₂
+'MarkovUnicity.collision_sq_congruences' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.collision_reduced_norm : ∀ {a₁ b₁ a₂ b₂ z R S : ℕ} {v₁ v₂ : ℤ},
+  0 < a₁ →
+    0 < b₁ →
+      0 < a₂ →
+        0 < b₂ →
+          a₁ < z →
+            b₁ < z →
+              a₂ < z →
+                b₂ < z →
+                  a₁ ^ 2 + b₁ ^ 2 + z ^ 2 = 3 * a₁ * b₁ * z →
+                    a₂ ^ 2 + b₂ ^ 2 + z ^ 2 = 3 * a₂ * b₂ * z →
+                      a₁.Coprime b₁ →
+                        a₂.Coprime b₂ →
+                          b₁.Coprime z →
+                            b₂.Coprime z →
+                              a₁ ≠ b₂ ∨ b₁ ≠ a₂ →
+                                MarkovUnicity.oddPart2 z % 2 = 1 ∧
+                                    (if z % 2 = 0 then 2 else 1) * MarkovUnicity.oddPart2 z = z →
+                                  (2 ∣ z → a₁ % 4 = 1 ∧ b₁ % 4 = 1 ∧ a₂ % 4 = 1 ∧ b₂ % 4 = 1 ∧ z % 32 = 2) →
+                                    R * S = MarkovUnicity.oddPart2 z →
+                                      1 < S →
+                                        ↑z ∣ v₁ ^ 2 + 1 →
+                                          ↑a₁ ≡ v₁ * ↑b₁ [ZMOD ↑z] →
+                                            ↑a₂ ≡ v₂ * ↑b₂ [ZMOD ↑z] →
+                                              ↑S ∣ v₁ + v₂ →
+                                                ∃ U W,
+                                                  MarkovUnicity.omegaNorm (↑z) U W = ↑R ^ 4 ∧
+                                                    U ≠ 0 ∧ W ≠ 0 ∧ ¬(↑R ^ 2 ∣ U ∧ ↑R ^ 2 ∣ W)
+'MarkovUnicity.collision_reduced_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.omegaNorm_vieta_descent : ∀ {z R : ℕ} {U W : ℤ},
+  1 ≤ R →
+    MarkovUnicity.omegaNorm (↑z) U W = ↑R ^ 4 →
+      U ≠ 0 → W ≠ 0 → ¬(↑R ^ 2 ∣ U ∧ ↑R ^ 2 ∣ W) → ∃ X₀ r, 1 ≤ X₀ ∧ 1 ≤ r ∧ R ^ 4 = X₀ ^ 2 + 3 * z * r * X₀ + r ^ 2
+'MarkovUnicity.omegaNorm_vieta_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_collision_vieta_quadratic : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        5 ≤ z ∧
+          ∃ u₁ u₂,
+            MarkovUnicity.IsCharRoot x₁ y₁ z u₁ ∧
+              MarkovUnicity.IsCharRoot x₂ y₂ z u₂ ∧
+                u₁ ≠ u₂ ∧
+                  have zt := MarkovUnicity.oddPart2 z;
+                  have R := zt.gcd (↑u₁ - ↑u₂).natAbs;
+                  have S := zt.gcd (u₁ + u₂);
+                  R * S = zt ∧
+                    R.Coprime S ∧
+                      1 < R ∧
+                        1 < S ∧
+                          (∃ X₁ r₁, 1 ≤ X₁ ∧ 1 ≤ r₁ ∧ R ^ 4 = X₁ ^ 2 + 3 * z * r₁ * X₁ + r₁ ^ 2) ∧
+                            ∃ X₂ r₂, 1 ≤ X₂ ∧ 1 ≤ r₂ ∧ S ^ 4 = X₂ ^ 2 + 3 * z * r₂ * X₂ + r₂ ^ 2
+'MarkovUnicity.markov_collision_vieta_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.pow_four_mod_48_of_coprime_six : ∀ {R : ℕ}, ¬2 ∣ R → ¬3 ∣ R → R ^ 4 % 48 = 1
+'MarkovUnicity.pow_four_mod_48_of_coprime_six' depends on axioms: [propext, Quot.sound]
+@MarkovUnicity.markov_odd_mod_48_admissible : ∀ {z : ℕ},
+  MarkovUnicity.IsMarkovNumber z →
+    z % 2 = 1 →
+      z % 48 = 1 ∨ z % 48 = 5 ∨ z % 48 = 13 ∨ z % 48 = 17 ∨ z % 48 = 25 ∨ z % 48 = 29 ∨ z % 48 = 37 ∨ z % 48 = 41
+'MarkovUnicity.markov_odd_mod_48_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_even_mod_96_admissible : ∀ {z : ℕ},
+  MarkovUnicity.IsMarkovNumber z → z % 2 = 0 → z % 96 = 2 ∨ z % 96 = 34
+'MarkovUnicity.markov_even_mod_96_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.checkMod48Range : ℕ → ℕ → ℕ → Bool
+'MarkovUnicity.checkMod48Range' does not depend on any axioms
+@MarkovUnicity.mod48_quad_lower_bound : ∀ {z X₀ r A B : ℕ},
+  1 ≤ z →
+    1 ≤ X₀ →
+      1 ≤ r →
+        A ≤ 90 →
+          B ≤ 901 →
+            MarkovUnicity.checkMod48Range (z % 48) A B = true →
+              (X₀ ^ 2 + 3 * z * r * X₀ + r ^ 2) % 48 = 1 → A * z + B ≤ X₀ ^ 2 + 3 * z * r * X₀ + r ^ 2
+'MarkovUnicity.mod48_quad_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem1_odd_residue_72_73 : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 48 = 1 ∨ z % 48 = 5 ∨ z % 48 = 17 ∨ z % 48 = 37 →
+          ∃ R S, R * S = z ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ 72 * z + 73 ≤ min R S ^ 4
+'MarkovUnicity.theorem1_odd_residue_72_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem1_odd_residue_63_58 : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 48 = 25 ∨ z % 48 = 41 → ∃ R S, R * S = z ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ 63 * z + 58 ≤ min R S ^ 4
+'MarkovUnicity.theorem1_odd_residue_63_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem1_odd_unitary_bound : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) → z % 2 = 1 → ∃ R S, R * S = z ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ 27 * z + 82 ≤ min R S ^ 4
+'MarkovUnicity.theorem1_odd_unitary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem1_even_unitary_bound : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 2 = 0 →
+          z % 32 = 2 ∧
+            (z % 96 = 2 ∨ z % 96 = 34) ∧
+              ∃ R S, 2 * (R * S) = z ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ 18 * z + 13 ≤ min R S ^ 4
+'MarkovUnicity.theorem1_even_unitary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem1_unitary_collision_bounds : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        5 ≤ z ∧
+          ∃ u₁ u₂,
+            MarkovUnicity.IsCharRoot x₁ y₁ z u₁ ∧
+              MarkovUnicity.IsCharRoot x₂ y₂ z u₂ ∧
+                u₁ ≠ u₂ ∧
+                  have zt := MarkovUnicity.oddPart2 z;
+                  have R := zt.gcd (↑u₁ - ↑u₂).natAbs;
+                  have S := zt.gcd (u₁ + u₂);
+                  R * S = zt ∧
+                    R.Coprime S ∧
+                      1 < R ∧
+                        1 < S ∧
+                          (z % 2 = 1 → 27 * z + 82 ≤ min R S ^ 4) ∧
+                            (z % 48 = 1 ∨ z % 48 = 5 ∨ z % 48 = 17 ∨ z % 48 = 37 → 72 * z + 73 ≤ min R S ^ 4) ∧
+                              (z % 48 = 25 ∨ z % 48 = 41 → 63 * z + 58 ≤ min R S ^ 4) ∧
+                                (z % 2 = 0 →
+                                  z % 32 = 2 ∧ (z % 96 = 2 ∨ z % 96 = 34) ∧ 2 * (R * S) = z ∧ 18 * z + 13 ≤ min R S ^ 4)
+'MarkovUnicity.theorem1_unitary_collision_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.MarkovUniqueUpTo : ℕ → Prop
+'MarkovUnicity.MarkovUniqueUpTo' depends on axioms: [propext]
+MarkovUnicity.MarkovUniqueUpTo10Pow300 : Prop
+'MarkovUnicity.MarkovUniqueUpTo10Pow300' depends on axioms: [propext]
+@MarkovUnicity.cofactor_unicity_of_bound_odd : ∀ {Zmax Cmax : ℕ},
+  MarkovUnicity.MarkovUniqueUpTo Zmax →
+    Cmax ^ 4 < 27 * Zmax + 82 →
+      ∀ {c p k : ℕ}, Nat.Prime p → 1 ≤ c → c ≤ Cmax → c * p ^ k % 2 = 1 → MarkovUnicity.IsUniqueMarkov (c * p ^ k)
+'MarkovUnicity.cofactor_unicity_of_bound_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.cofactor_unicity_of_bound_even : ∀ {Zmax Cmax : ℕ},
+  MarkovUnicity.MarkovUniqueUpTo Zmax →
+    Cmax ^ 4 < 18 * Zmax + 13 →
+      ∀ {c p k : ℕ}, Nat.Prime p → 1 ≤ c → c ≤ Cmax → MarkovUnicity.IsUniqueMarkov (2 * c * p ^ k)
+'MarkovUnicity.cofactor_unicity_of_bound_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.corollary1_1_odd : MarkovUnicity.MarkovUniqueUpTo10Pow300 →
+  ∀ {c p k : ℕ},
+    Nat.Prime p → p ≠ 2 → 1 ≤ k → 1 ≤ c → c ≤ 2 * 10 ^ 75 → c * p ^ k % 2 = 1 → MarkovUnicity.IsUniqueMarkov (c * p ^ k)
+'MarkovUnicity.corollary1_1_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.corollary1_1_even : MarkovUnicity.MarkovUniqueUpTo10Pow300 →
+  ∀ {c p k : ℕ}, Nat.Prime p → p ≠ 2 → 1 ≤ k → 1 ≤ c → c ≤ 2 * 10 ^ 75 → MarkovUnicity.IsUniqueMarkov (2 * c * p ^ k)
+'MarkovUnicity.corollary1_1_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.companionM : ℕ → ℕ → ℕ → ℕ
+'MarkovUnicity.companionM' does not depend on any axioms
+MarkovUnicity.companionD : ℕ → ℕ → ℕ
+'MarkovUnicity.companionD' does not depend on any axioms
+MarkovUnicity.companionS : ℕ → ℕ → ℕ
+'MarkovUnicity.companionS' does not depend on any axioms
+MarkovUnicity.IsNonFibNonPell : ℕ → Prop
+'MarkovUnicity.IsNonFibNonPell' depends on axioms: [propext]
+@MarkovUnicity.isNonFibNonPell_iff_not_isSquare : ∀ {z : ℕ},
+  1 ≤ z → (MarkovUnicity.IsNonFibNonPell z ↔ ¬IsSquare (5 * z ^ 2 - 4) ∧ ¬IsSquare (2 * z ^ 2 - 1))
+'MarkovUnicity.isNonFibNonPell_iff_not_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_y_unique_of_x_z : ∀ {x y₁ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y₁ z → MarkovUnicity.IsMarkovTriple x y₂ z → 5 ≤ z → y₁ = y₂
+'MarkovUnicity.markov_y_unique_of_x_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.companion_identities : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z →
+    5 ≤ z →
+      1 ≤ MarkovUnicity.companionM x y z ∧
+        MarkovUnicity.companionM x y z < y ∧
+          (3 * z - 2) * (3 * MarkovUnicity.companionM x y z - 2) = MarkovUnicity.companionD x y ^ 2 + 4 ∧
+            (3 * z + 2) * (3 * MarkovUnicity.companionM x y z + 2) = MarkovUnicity.companionS x y ^ 2 + 4
+'MarkovUnicity.companion_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_slope_x_eq_1 : ∀ {y z : ℕ}, MarkovUnicity.IsMarkovTriple 1 y z → 13 ≤ z → 5 * y < 2 * z
+'MarkovUnicity.markov_slope_x_eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_slope_x_eq_2 : ∀ {y z : ℕ}, MarkovUnicity.IsMarkovTriple 2 y z → 13 ≤ z → 5 * y < z
+'MarkovUnicity.markov_slope_x_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_z_gt_15_mul_x : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 5 ≤ x → 15 * x < z
+'MarkovUnicity.markov_z_gt_15_mul_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_slope_x_ge_5 : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 5 ≤ x → 14 * y < z
+'MarkovUnicity.markov_slope_x_ge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_slope_x_ge_6 : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 6 ≤ x → 17 * y < z
+'MarkovUnicity.markov_slope_x_ge_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_slope_x_ge_15 : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 15 ≤ x → 45 * y < 2 * z
+'MarkovUnicity.markov_slope_x_ge_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.markov_x_cases : ∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → x = 1 ∨ x = 2 ∨ 5 ≤ x
+'MarkovUnicity.markov_x_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_1_companion_bounds : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z →
+    13 ≤ z →
+      (3 * z - 2) * (3 * MarkovUnicity.companionM x y z - 2) = MarkovUnicity.companionD x y ^ 2 + 4 ∧
+        0 < 2 * MarkovUnicity.companionD x y ∧
+          2 * MarkovUnicity.companionD x y < 3 * z - 2 ∧
+            (3 * z + 2) * (3 * MarkovUnicity.companionM x y z + 2) = MarkovUnicity.companionS x y ^ 2 + 4 ∧
+              0 < 2 * MarkovUnicity.companionS x y ∧ 2 * MarkovUnicity.companionS x y < 3 * z + 2
+'MarkovUnicity.theorem2_1_companion_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.companionD_ne_of_collision : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      5 ≤ z → (x₁, y₁) ≠ (x₂, y₂) → MarkovUnicity.companionD x₁ y₁ ≠ MarkovUnicity.companionD x₂ y₂
+'MarkovUnicity.companionD_ne_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.companionS_ne_of_collision : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      5 ≤ z → (x₁, y₁) ≠ (x₂, y₂) → MarkovUnicity.companionS x₁ y₁ ≠ MarkovUnicity.companionS x₂ y₂
+'MarkovUnicity.companionS_ne_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_2_even_sum_bridge : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 2 = 0 →
+          34 ≤ z →
+            4 ∣ 3 * z - 2 ∧
+              (3 * z - 2) / 4 % 2 = 1 ∧
+                2 ∣ MarkovUnicity.companionD x₁ y₁ ∧
+                  2 ∣ MarkovUnicity.companionD x₂ y₂ ∧
+                    140 * (MarkovUnicity.companionD x₁ y₁ / 2 + MarkovUnicity.companionD x₂ y₂ / 2) < 99 * z ∧
+                      99 * z < 140 * ((3 * z - 2) / 4) ∧
+                        MarkovUnicity.companionD x₁ y₁ / 2 + MarkovUnicity.companionD x₂ y₂ / 2 < (3 * z - 2) / 4
+'MarkovUnicity.theorem2_2_even_sum_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_2_odd_minus_split : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 2 = 1 →
+          13 ≤ z →
+            ∃ R S,
+              R * S = 3 * z - 2 ∧
+                R.Coprime S ∧ 1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂
+'MarkovUnicity.theorem2_2_odd_minus_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_2_even_minus_split : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 2 = 0 →
+          34 ≤ z →
+            4 ∣ 3 * z - 2 ∧
+              (3 * z - 2) / 4 % 2 = 1 ∧
+                ∃ R S,
+                  R * S = (3 * z - 2) / 4 ∧
+                    R.Coprime S ∧
+                      1 < R ∧ 1 < S ∧ max R S ≤ (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) / 2
+'MarkovUnicity.theorem2_2_even_minus_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_2_odd_plus_split : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        z % 2 = 1 →
+          13 ≤ z →
+            ∃ R S,
+              R * S = 3 * z + 2 ∧
+                R.Coprime S ∧ 1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂
+'MarkovUnicity.theorem2_2_odd_plus_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.nonFibNonPell_x_ge_five : ∀ {x y z : ℕ},
+  MarkovUnicity.IsMarkovTriple x y z →
+    13 ≤ z → MarkovUnicity.IsNonFibNonPell z → 5 ≤ x ∧ 14 * y < z ∧ (6 ≤ x → 17 * y < z)
+'MarkovUnicity.nonFibNonPell_x_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_3_minus_width_bound : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      13 ≤ z →
+        MarkovUnicity.IsNonFibNonPell z →
+          7 * (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) < 3 * z ∧
+            5 * (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) < 3 * z - 2
+'MarkovUnicity.theorem2_3_minus_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_3_plus_width_bound : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        459 ≤ z →
+          MarkovUnicity.IsNonFibNonPell z →
+            5 * (MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂) < 3 * z + 2
+'MarkovUnicity.theorem2_3_plus_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_2_companion_splits : ∀ {x₁ y₁ x₂ y₂ z : ℕ},
+  MarkovUnicity.IsMarkovTriple x₁ y₁ z →
+    MarkovUnicity.IsMarkovTriple x₂ y₂ z →
+      (x₁, y₁) ≠ (x₂, y₂) →
+        13 ≤ z ∧
+          MarkovUnicity.companionD x₁ y₁ ≠ MarkovUnicity.companionD x₂ y₂ ∧
+            MarkovUnicity.companionS x₁ y₁ ≠ MarkovUnicity.companionS x₂ y₂ ∧
+              (z % 2 = 1 →
+                  (∃ R S,
+                      R * S = 3 * z - 2 ∧
+                        R.Coprime S ∧
+                          1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) ∧
+                    ∃ R S,
+                      R * S = 3 * z + 2 ∧
+                        R.Coprime S ∧
+                          1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂) ∧
+                (z % 2 = 0 →
+                    34 ≤ z ∧
+                      4 ∣ 3 * z - 2 ∧
+                        (3 * z - 2) / 4 % 2 = 1 ∧
+                          2 ∣ MarkovUnicity.companionD x₁ y₁ ∧
+                            2 ∣ MarkovUnicity.companionD x₂ y₂ ∧
+                              140 * (MarkovUnicity.companionD x₁ y₁ / 2 + MarkovUnicity.companionD x₂ y₂ / 2) < 99 * z ∧
+                                99 * z < 140 * ((3 * z - 2) / 4) ∧
+                                  ∃ R S,
+                                    R * S = (3 * z - 2) / 4 ∧
+                                      R.Coprime S ∧
+                                        1 < R ∧
+                                          1 < S ∧
+                                            max R S ≤
+                                              (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) / 2) ∧
+                  (459 ≤ z →
+                    MarkovUnicity.IsNonFibNonPell z →
+                      5 * (MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂) < 3 * z + 2)
+'MarkovUnicity.theorem2_2_companion_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow : ∀ {z q e : ℕ},
+  13 ≤ z →
+    z % 2 = 1 →
+      MarkovUnicity.IsNonFibNonPell z →
+        Nat.Prime q → q ≠ 2 → 1 ≤ e → 3 * z - 2 = 5 * q ^ e → MarkovUnicity.IsUniqueMarkov z
+'MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow : ∀ {z q e : ℕ},
+  459 ≤ z →
+    z % 2 = 1 →
+      MarkovUnicity.IsNonFibNonPell z →
+        Nat.Prime q → q ≠ 2 → 1 ≤ e → 3 * z + 2 = 5 * q ^ e → MarkovUnicity.IsUniqueMarkov z
+'MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MarkovUnicity.witness_14701_theorem2_3 : MarkovUnicity.IsMarkovTriple 29 169 14701 ∧
+  MarkovUnicity.IsNonFibNonPell 14701 ∧ MarkovUnicity.IsUniqueMarkov 14701
+'MarkovUnicity.witness_14701_theorem2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.witness_1325_triple_escapee : MarkovUnicity.IsMarkovTriple 13 34 1325 ∧
+  (1325 = 5 ^ 2 * 53 ∧ Nat.Prime 5 ∧ Nat.Prime 53) ∧
+    (3 * 1325 - 2 = 29 * 137 ∧ Nat.Prime 29 ∧ Nat.Prime 137) ∧ 3 * 1325 + 2 = 41 * 97 ∧ Nat.Prime 41 ∧ Nat.Prime 97
+'MarkovUnicity.witness_1325_triple_escapee' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.IsGenMarkov : ℤ → ℤ → ℤ → ℤ → ℤ → Prop
+'MarkovUnicity.IsGenMarkov' depends on axioms: [propext]
+MarkovUnicity.IsPosOrderedGenMarkov : ℤ → ℤ → ℤ → ℤ → ℤ → Prop
+'MarkovUnicity.IsPosOrderedGenMarkov' depends on axioms: [propext]
+MarkovUnicity.IsStrictGenMarkov : ℤ → ℤ → ℤ → ℤ → ℤ → Prop
+'MarkovUnicity.IsStrictGenMarkov' depends on axioms: [propext]
+@MarkovUnicity.genMarkov_rescale_iff : ∀ {a : ℤ},
+  a ≠ 0 →
+    ∀ (b x y z : ℤ),
+      MarkovUnicity.IsGenMarkov a b x y z ↔ MarkovUnicity.IsGenMarkov 1 (a ^ 2 * b) (a * x) (a * y) (a * z)
+'MarkovUnicity.genMarkov_rescale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.genMarkov_flip_x : ∀ {a b x y z : ℤ},
+  MarkovUnicity.IsGenMarkov a b x y z → MarkovUnicity.IsGenMarkov a b (a * y * z - x) y z
+'MarkovUnicity.genMarkov_flip_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.genMarkov_flip_y : ∀ {a b x y z : ℤ},
+  MarkovUnicity.IsGenMarkov a b x y z → MarkovUnicity.IsGenMarkov a b x (a * x * z - y) z
+'MarkovUnicity.genMarkov_flip_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.genMarkov_flip_z : ∀ {a b x y z : ℤ},
+  MarkovUnicity.IsGenMarkov a b x y z → MarkovUnicity.IsGenMarkov a b x y (a * x * y - z)
+'MarkovUnicity.genMarkov_flip_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.sortTriple : ℤ → ℤ → ℤ → ℤ × ℤ × ℤ
+'MarkovUnicity.sortTriple' does not depend on any axioms
+MarkovUnicity.sortTriple_ordered : ∀ (u v w : ℤ),
+  have t := MarkovUnicity.sortTriple u v w;
+  t.1 ≤ t.2.1 ∧ t.2.1 ≤ t.2.2
+'MarkovUnicity.sortTriple_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.sortTriple_sum : ∀ (u v w : ℤ),
+  have t := MarkovUnicity.sortTriple u v w;
+  t.1 + t.2.1 + t.2.2 = u + v + w
+'MarkovUnicity.sortTriple_sum' depends on axioms: [propext]
+@MarkovUnicity.sortTriple_pos : ∀ {u v w : ℤ}, 1 ≤ u → 1 ≤ v → 1 ≤ w → 1 ≤ (MarkovUnicity.sortTriple u v w).1
+'MarkovUnicity.sortTriple_pos' depends on axioms: [propext]
+@MarkovUnicity.sortTriple_genMarkov : ∀ {a b u v w : ℤ},
+  MarkovUnicity.IsGenMarkov a b u v w →
+    have t := MarkovUnicity.sortTriple u v w;
+    MarkovUnicity.IsGenMarkov a b t.1 t.2.1 t.2.2
+'MarkovUnicity.sortTriple_genMarkov' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.sortTriple_of_le : ∀ {u v w : ℤ}, u ≤ v → v ≤ w → MarkovUnicity.sortTriple u v w = (u, v, w)
+'MarkovUnicity.sortTriple_of_le' depends on axioms: [propext, Quot.sound]
+@MarkovUnicity.sortTriple_rot_right : ∀ {u v w : ℤ}, w ≤ u → u ≤ v → MarkovUnicity.sortTriple u v w = (w, u, v)
+'MarkovUnicity.sortTriple_rot_right' depends on axioms: [propext, Quot.sound]
+MarkovUnicity.VietaFlipStep : ℤ → ℤ × ℤ × ℤ → ℤ × ℤ × ℤ → Prop
+'MarkovUnicity.VietaFlipStep' does not depend on any axioms
+MarkovUnicity.VietaDescendStep : ℤ → ℤ × ℤ × ℤ → ℤ × ℤ × ℤ → Prop
+'MarkovUnicity.VietaDescendStep' does not depend on any axioms
+MarkovUnicity.VietaDescends : ℤ → ℤ × ℤ × ℤ → ℤ × ℤ × ℤ → Prop
+'MarkovUnicity.VietaDescends' does not depend on any axioms
+MarkovUnicity.IsVietaRoot : ℤ → ℤ × ℤ × ℤ → Prop
+'MarkovUnicity.IsVietaRoot' does not depend on any axioms
+@MarkovUnicity.vietaDescendStep_preserves : ∀ {a b : ℤ} {t₁ t₂ : ℤ × ℤ × ℤ},
+  MarkovUnicity.IsPosOrderedGenMarkov a b t₁.1 t₁.2.1 t₁.2.2 →
+    MarkovUnicity.VietaDescendStep a t₁ t₂ → MarkovUnicity.IsPosOrderedGenMarkov a b t₂.1 t₂.2.1 t₂.2.2
+'MarkovUnicity.vietaDescendStep_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.vietaDescends_preserves : ∀ {a b : ℤ} {t₁ t₂ : ℤ × ℤ × ℤ},
+  MarkovUnicity.IsPosOrderedGenMarkov a b t₁.1 t₁.2.1 t₁.2.2 →
+    MarkovUnicity.VietaDescends a t₁ t₂ → MarkovUnicity.IsPosOrderedGenMarkov a b t₂.1 t₂.2.1 t₂.2.2
+'MarkovUnicity.vietaDescends_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.chebV : ℕ → ℤ
+'MarkovUnicity.chebV' does not depend on any axioms
+MarkovUnicity.chebV_ge_two_and_lt_succ : ∀ (n : ℕ),
+  2 ≤ MarkovUnicity.chebV n ∧ MarkovUnicity.chebV n < MarkovUnicity.chebV (n + 1)
+'MarkovUnicity.chebV_ge_two_and_lt_succ' depends on axioms: [propext, Quot.sound]
+MarkovUnicity.chebV_strictMono : StrictMono MarkovUnicity.chebV
+'MarkovUnicity.chebV_strictMono' depends on axioms: [propext, Quot.sound]
+MarkovUnicity.chebV_mul : ∀ (a d : ℕ),
+  MarkovUnicity.chebV a * MarkovUnicity.chebV (a + d) = MarkovUnicity.chebV (2 * a + d) + MarkovUnicity.chebV d
+'MarkovUnicity.chebV_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.chebV_genMarkov : ∀ (j m : ℕ),
+  MarkovUnicity.IsGenMarkov 1 4 (MarkovUnicity.chebV j) (MarkovUnicity.chebV m) (MarkovUnicity.chebV (j + m))
+'MarkovUnicity.chebV_genMarkov' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_1_chebyshev_strict : ∀ {n j : ℕ},
+  1 ≤ j →
+    2 * j < n →
+      MarkovUnicity.IsStrictGenMarkov 1 4 (MarkovUnicity.chebV j) (MarkovUnicity.chebV (n - j)) (MarkovUnicity.chebV n)
+'MarkovUnicity.theorem3_1_chebyshev_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_1_chebyshev_multiplicity : ∀ {n : ℕ},
+  5 ≤ n →
+    have sols :=
+      Finset.image (fun j => (MarkovUnicity.chebV j, MarkovUnicity.chebV (n - j), MarkovUnicity.chebV n))
+        (Finset.Icc 1 ((n - 1) / 2));
+    sols.card = (n - 1) / 2 ∧
+      ∀ t ∈ sols, t.2.2 = MarkovUnicity.chebV n ∧ MarkovUnicity.IsStrictGenMarkov 1 4 t.1 t.2.1 t.2.2
+'MarkovUnicity.theorem3_1_chebyshev_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.theorem3_1_single_tree_123 : MarkovUnicity.chebV 5 = 123 ∧
+  MarkovUnicity.IsStrictGenMarkov 1 4 3 47 123 ∧
+    MarkovUnicity.IsStrictGenMarkov 1 4 7 18 123 ∧
+      (3, 47, 123) ≠ (7, 18, 123) ∧
+        MarkovUnicity.VietaDescends 1 (3, 47, 123) (2, 3, 3) ∧
+          MarkovUnicity.VietaDescends 1 (7, 18, 123) (2, 3, 3) ∧ MarkovUnicity.IsVietaRoot 1 (2, 3, 3)
+'MarkovUnicity.theorem3_1_single_tree_123' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_2_parabolic_family : ∀ {m y : ℤ},
+  1 ≤ m →
+    m + 3 ≤ y →
+      have z := y * (y + m) - 2;
+      MarkovUnicity.IsStrictGenMarkov 1 (4 + m ^ 2) 2 (z - m) z ∧
+        MarkovUnicity.IsStrictGenMarkov 1 (4 + m ^ 2) y (y + m) z ∧ (2, z - m, z) ≠ (y, y + m, z)
+'MarkovUnicity.theorem3_2_parabolic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_2_b5_single_root : ∀ {y : ℤ},
+  4 ≤ y →
+    have z := y * (y + 1) - 2;
+    MarkovUnicity.IsStrictGenMarkov 1 5 2 (z - 1) z ∧
+      MarkovUnicity.IsStrictGenMarkov 1 5 y (y + 1) z ∧
+        (2, z - 1, z) ≠ (y, y + 1, z) ∧
+          MarkovUnicity.VietaDescends 1 (2, z - 1, z) (1, 2, 2) ∧
+            MarkovUnicity.VietaDescends 1 (y, y + 1, z) (1, 2, 2) ∧ MarkovUnicity.IsVietaRoot 1 (1, 2, 2)
+'MarkovUnicity.theorem3_2_b5_single_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_2_b5_unique_vieta_root : ∀ {x y z : ℤ},
+  MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z → MarkovUnicity.IsVietaRoot 1 (x, y, z) → x = 1 ∧ y = 2 ∧ z = 2
+'MarkovUnicity.theorem3_2_b5_unique_vieta_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_2_b5_all_descend : ∀ {x y z : ℤ},
+  MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z → MarkovUnicity.VietaDescends 1 (x, y, z) (1, 2, 2)
+'MarkovUnicity.theorem3_2_b5_all_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.zA3 : ℕ → ℤ
+'MarkovUnicity.zA3' depends on axioms: [propext]
+MarkovUnicity.bA3 : ℕ → ℤ
+'MarkovUnicity.bA3' depends on axioms: [propext]
+MarkovUnicity.zA3_six_mul : ∀ (n : ℕ),
+  have k := 6 * ↑n + 1;
+  6 * MarkovUnicity.zA3 n = k ^ 4 + 2 * k ^ 3 + 3 * k ^ 2 + 2 * k + 4
+'MarkovUnicity.zA3_six_mul' depends on axioms: [propext]
+@MarkovUnicity.theorem3_3_a3_infinite_primitive : ∀ {n : ℕ},
+  1 ≤ n →
+    have k := 6 * ↑n + 1;
+    MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) 1 (k ^ 2 + k + 2) (MarkovUnicity.zA3 n) ∧
+      MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) k (k + 1) (MarkovUnicity.zA3 n) ∧
+        (1, k ^ 2 + k + 2, MarkovUnicity.zA3 n) ≠ (k, k + 1, MarkovUnicity.zA3 n) ∧
+          (↑(Int.gcd 1 (k ^ 2 + k + 2))).gcd (MarkovUnicity.zA3 n) = 1 ∧
+            (↑(k.gcd (k + 1))).gcd (MarkovUnicity.zA3 n) = 1
+'MarkovUnicity.theorem3_3_a3_infinite_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkovUnicity.theorem3_3_bA3_pos : ∀ {n : ℕ}, 1 ≤ n → 0 < MarkovUnicity.bA3 n
+'MarkovUnicity.theorem3_3_bA3_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.theorem3_3_hyperbolic_b_neg30 : MarkovUnicity.IsStrictGenMarkov 3 (-30) 1 128 335 ∧
+  MarkovUnicity.IsStrictGenMarkov 3 (-30) 7 16 335 ∧
+    (1, 128, 335) ≠ (7, 16, 335) ∧
+      MarkovUnicity.VietaDescends 3 (1, 128, 335) (1, 5, 7) ∧
+        MarkovUnicity.VietaDescends 3 (7, 16, 335) (1, 5, 7) ∧ MarkovUnicity.IsVietaRoot 3 (1, 5, 7)
+'MarkovUnicity.theorem3_3_hyperbolic_b_neg30' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.theorem3_3_hyperbolic_b_neg132 : MarkovUnicity.IsStrictGenMarkov 3 (-132) 2 133 775 ∧
+  MarkovUnicity.IsStrictGenMarkov 3 (-132) 7 37 775 ∧
+    (2, 133, 775) ≠ (7, 37, 775) ∧
+      MarkovUnicity.VietaDescends 3 (2, 133, 775) (2, 5, 7) ∧
+        MarkovUnicity.VietaDescends 3 (7, 37, 775) (2, 5, 7) ∧ MarkovUnicity.IsVietaRoot 3 (2, 5, 7)
+'MarkovUnicity.theorem3_3_hyperbolic_b_neg132' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494 : MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 331 10619 10544656 ∧
+  MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 11 319829 10544656 ∧
+    (331, 10619, 10544656) ≠ (11, 319829, 10544656) ∧
+      MarkovUnicity.VietaDescends 3 (331, 10619, 10544656) (11, 304, 331) ∧
+        MarkovUnicity.VietaDescends 3 (11, 319829, 10544656) (11, 304, 331) ∧ MarkovUnicity.IsVietaRoot 3 (11, 304, 331)
+'MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkovUnicity.theorem3_3_middle_flip_bridge_1_14 : MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 3 4 ∧
+  MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 1 4 ∧
+    1 * 1 * 3 - 4 < 1 ∧
+      MarkovUnicity.VietaDescendStep 1 (1, 3, 4) (1, 1, 4) ∧
+        MarkovUnicity.VietaDescends 1 (1, 3, 4) (1, 1, 4) ∧ MarkovUnicity.IsVietaRoot 1 (1, 1, 4)
+'MarkovUnicity.theorem3_3_middle_flip_bridge_1_14' depends on axioms: [propext, Classical.choice, Quot.sound]

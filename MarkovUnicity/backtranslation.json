@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "packet_sha256": "04223ecbe7d7a9c89265e099e4e82d518ee6b6636290e7913acbab3ae7651350",
+  "model": "claude-opus-5-5",
+  "family": "anthropic",
+  "definitions": [
+    {
+      "name": "MarkovUnicity.CohnInv",
+      "english": "For two 2×2 matrices L and R with natural-number entries (Mat2, read as [[a, b], [c, d]]), CohnInv L R is the conjunction of: (i) L.a·L.d = L.b·L.c + 1 and R.a·R.d = R.b·R.c + 1 (each has determinant ad − bc = 1, stated additively in ℕ); (ii) trace(L) = L.a + L.d = 3·L.b, trace(R) = 3·R.b, and trace(L·R) = 3·(L·R).b, where L·R is the ordinary matrix product (Mat2.mul) and (L·R).b is its top-right entry; (iii) 0 < L.b and 0 < R.b; (iv) L.b < 2·L.d and 2·L.d ≤ 2·L.b (that is, L.b/2 < L.d ≤ L.b); (v) R.b ≤ 2·R.d and 2·R.d < 2·R.b (that is, R.b/2 ≤ R.d < R.b); (vi) the three top-right entries satisfy the Markov equation L.b² + R.b² + (L·R).b² = 3·L.b·R.b·(L·R).b. All arithmetic is in ℕ and uses no subtraction or division."
+    },
+    {
+      "name": "MarkovUnicity.FrobeniusMarkovUnicity",
+      "english": "The proposition that IsUniqueMarkov z holds for every natural number z: for every z ∈ ℕ, any two ordered Markov triples (x₁, y₁, z) and (x₂, y₂, z) with 0 < x ≤ y ≤ z and x² + y² + z² = 3xyz have x₁ = x₂ and y₁ = y₂. This is the full Frobenius Markov unicity conjecture, stated for all z and vacuous at any z that is not the largest entry of a Markov triple. It is only a definition of a Prop: no theorem in the packet proves it or takes it as a hypothesis."
+    },
+    {
+      "name": "MarkovUnicity.IsCharRoot",
+      "english": "For natural numbers x, y, z, u: 0 < 2u (equivalently u ≥ 1), 2u < z, z divides u² + 1 (written u² + 1 ≡ 0 [MOD z], a congruence of naturals), and either x ≡ u·y (mod z) or y ≡ u·x (mod z), where the congruences are Nat.ModEq (equal remainders mod z). Because 1 ≤ u and 2u < z force z ≥ 3, the predicate is false whenever z ≤ 2, so no degenerate modulus 0 or 1 can satisfy it. The disjunction makes it symmetric in the roles of x and y."
+    },
+    {
+      "name": "MarkovUnicity.IsGenMarkov",
+      "english": "For integers a, b, x, y, z: x² + y² + z² = a·x·y·z + b over ℤ. There is no sign, positivity or ordering condition."
+    },
+    {
+      "name": "MarkovUnicity.IsMarkovNumber",
+      "english": "For a natural number z: there exist natural numbers x and y with IsMarkovTriple x y z, that is, z is the largest entry of some ordered positive Markov triple 0 < x ≤ y ≤ z with x² + y² + z² = 3xyz. In particular z = 0 is not a Markov number."
+    },
+    {
+      "name": "MarkovUnicity.IsMarkovTriple",
+      "english": "For natural numbers x, y, z: 0 < x, x ≤ y, y ≤ z, and x² + y² + z² = 3·x·y·z, all in ℕ. The ordering is non-strict, so (1, 1, 1) and (1, 1, 2) qualify, and z is always the largest entry."
+    },
+    {
+      "name": "MarkovUnicity.IsNonFibNonPell",
+      "english": "For a natural number z: for every natural k, k² + 4 ≠ 5·z², and for every natural k, k² + 1 ≠ 2·z² (both in ℕ). Equivalently, there is no natural k with k² = 5z² − 4 and none with k² = 2z² − 1; for z ≥ 1 this says neither 5z² − 4 nor 2z² − 1 is a perfect square. For z = 0 neither equation has a natural solution, so IsNonFibNonPell 0 holds; for z = 1 it fails (k = 1 solves both). The definition itself mentions no Fibonacci or Pell numbers; the name refers to these two square conditions."
+    },
+    {
+      "name": "MarkovUnicity.IsPosOrderedGenMarkov",
+      "english": "For integers a, b, x, y, z: 1 ≤ x, x ≤ y, y ≤ z, and x² + y² + z² = a·x·y·z + b (IsGenMarkov a b x y z). The ordering is non-strict."
+    },
+    {
+      "name": "MarkovUnicity.IsStrictGenMarkov",
+      "english": "For integers a, b, x, y, z: 1 ≤ x, x < y, y < z, and x² + y² + z² = a·x·y·z + b (IsGenMarkov a b x y z). The ordering is strict."
+    },
+    {
+      "name": "MarkovUnicity.IsUniqueMarkov",
+      "english": "For a natural number z: for all naturals x₁, y₁, x₂, y₂, if IsMarkovTriple x₁ y₁ z and IsMarkovTriple x₂ y₂ z (both 0 < xᵢ ≤ yᵢ ≤ z with xᵢ² + yᵢ² + z² = 3xᵢyᵢz), then x₁ = x₂ and y₁ = y₂. That is, at most one ordered Markov triple has largest entry z. It is vacuously true when z is not the largest entry of any Markov triple, including z = 0; it does not assert that such a triple exists."
+    },
+    {
+      "name": "MarkovUnicity.IsVietaRoot",
+      "english": "For an integer a and an integer triple t: there is no integer triple t′ with VietaDescendStep a t t′. That is, no single Vieta flip of t with coefficient a gives a new entry ≥ 1 together with a strictly smaller coordinate sum. The definition imposes no equation, positivity or ordering condition on t itself."
+    },
+    {
+      "name": "MarkovUnicity.MarkovUniqueUpTo",
+      "english": "For a natural number Zmax: for every natural z ≤ Zmax, IsUniqueMarkov z (each such z is the largest entry of at most one ordered Markov triple)."
+    },
+    {
+      "name": "MarkovUnicity.MarkovUniqueUpTo10Pow300",
+      "english": "The proposition MarkovUniqueUpTo (10^300): every natural z ≤ 10^300 is the largest entry of at most one ordered Markov triple. It is only a definition of a Prop. In the packet it appears only as a hypothesis (of corollary1_1_even and corollary1_1_odd) and is never proved."
+    },
+    {
+      "name": "MarkovUnicity.Mat2",
+      "english": "A structure with four natural-number fields a, b, c, d (constructor Mat2.mk a b c d), read as the 2×2 matrix [[a, b], [c, d]] with entries in ℕ. No determinant or other constraint is built in; negative entries are impossible."
+    },
+    {
+      "name": "MarkovUnicity.Mat2.IsSL2",
+      "english": "For a Mat2 M: M.a·M.d = M.b·M.c + 1 in ℕ, that is, the determinant ad − bc equals 1. It is stated additively, so no truncation is involved."
+    },
+    {
+      "name": "MarkovUnicity.Mat2.cohnA",
+      "english": "The fixed matrix [[2, 1], [1, 1]] (a = 2, b = 1, c = 1, d = 1)."
+    },
+    {
+      "name": "MarkovUnicity.Mat2.cohnB",
+      "english": "The fixed matrix [[5, 2], [2, 1]] (a = 5, b = 2, c = 2, d = 1)."
+    },
+    {
+      "name": "MarkovUnicity.Mat2.mul",
+      "english": "The ordinary 2×2 matrix product M·N over ℕ: a = M.a·N.a + M.b·N.c, b = M.a·N.b + M.b·N.d, c = M.c·N.a + M.d·N.c, d = M.c·N.b + M.d·N.d."
+    },
+    {
+      "name": "MarkovUnicity.Mat2.tr",
+      "english": "The trace of a Mat2 M as a natural number: M.a + M.d."
+    },
+    {
+      "name": "MarkovUnicity.VietaDescendStep",
+      "english": "For an integer a and integer triples t₁, t₂: VietaFlipStep a t₁ t₂ holds and the coordinate sum strictly decreases, t₂.1 + t₂.2.1 + t₂.2.2 < t₁.1 + t₁.2.1 + t₁.2.2 (integer comparison)."
+    },
+    {
+      "name": "MarkovUnicity.VietaDescends",
+      "english": "For an integer a: the reflexive-transitive closure (Relation.ReflTransGen) of VietaDescendStep a. VietaDescends a t₁ t₂ holds if and only if t₂ = t₁ or t₂ is reached from t₁ by a finite chain of one or more VietaDescendStep a steps."
+    },
+    {
+      "name": "MarkovUnicity.VietaFlipStep",
+      "english": "For an integer a and integer triples t₁ = (x, y, z) and t₂: at least one of these holds: (1) a·y·z − x ≥ 1 and t₂ = sortTriple (a·y·z − x) y z; (2) a·x·z − y ≥ 1 and t₂ = sortTriple x (a·x·z − y) z; (3) a·x·y − z ≥ 1 and t₂ = sortTriple x y (a·x·y − z). All arithmetic is in ℤ, with no truncation. Each option replaces one coordinate by the other root, in that coordinate, of a quadratic of the form X² + Y² + Z² = aXYZ + b; the result is re-sorted in non-decreasing order. The step does not require t₁ to satisfy any equation or to be positive or sorted; it requires only that the new coordinate be at least 1."
+    },
+    {
+      "name": "MarkovUnicity.bA3",
+      "english": "For a natural n, with k = 6·n + 1 computed in ℤ (n cast from ℕ to ℤ): bA3 n = 1 + (k² + k + 2)² + (zA3 n)² − 3·1·(k² + k + 2)·(zA3 n), an integer. Equivalently, it is the unique integer b for which (1, k² + k + 2, zA3 n) satisfies x² + y² + z² = 3·x·y·z + b. The subtraction is integer subtraction, with no truncation. The definition itself carries no sign claim."
+    },
+    {
+      "name": "MarkovUnicity.chebV",
+      "english": "The function chebV : ℕ → ℤ given by chebV 0 = 2, chebV 1 = 3, and chebV (n + 2) = 3·chebV (n + 1) − chebV n for all natural n (integer subtraction). Its values are 2, 3, 7, 18, 47, 123, 322, … (equivalently the even-index Lucas numbers L₀, L₂, L₄, …)."
+    },
+    {
+      "name": "MarkovUnicity.cohnFrom",
+      "english": "For Mat2 matrices L, R and a list ps of Booleans, a pair of Mat2 defined by structural recursion on ps: cohnFrom L R [] = (L, R); cohnFrom L R (false :: ps) = cohnFrom L (L·R) ps, which replaces the right matrix by the product; cohnFrom L R (true :: ps) = cohnFrom (L·R) R ps, which replaces the left matrix by the product. The list is consumed from its head, and · is Mat2.mul."
+    },
+    {
+      "name": "MarkovUnicity.companionD",
+      "english": "For naturals x, y: 3·(y − x) with truncated natural subtraction. It equals 3(y − x) when x ≤ y and 0 when y < x, and also 0 when x = y."
+    },
+    {
+      "name": "MarkovUnicity.companionM",
+      "english": "For naturals x, y, z: 3·x·y − z with truncated natural subtraction. It equals 3xy − z when z ≤ 3xy and 0 otherwise."
+    },
+    {
+      "name": "MarkovUnicity.companionS",
+      "english": "For naturals x, y: 3·(x + y) in ℕ."
+    },
+    {
+      "name": "MarkovUnicity.oddPart2",
+      "english": "For a natural z: if z mod 2 = 0 then z / 2 (natural floor division, exact here because z is even) else z. It halves an even z exactly once and does not remove all factors of 2: oddPart2 0 = 0, oddPart2 4 = 2, oddPart2 8 = 4. Despite its name, it therefore equals the odd part of z only when z is odd or z ≡ 2 (mod 4)."
+    },
+    {
+      "name": "MarkovUnicity.sortTriple",
+      "english": "For integers u, v, w: the triple (lo, u + v + w − lo − hi, hi) with lo = min(u, min(v, w)) and hi = max(u, max(v, w)), all in ℤ. That is, u, v, w sorted in non-decreasing order, with duplicates kept."
+    },
+    {
+      "name": "MarkovUnicity.zA3",
+      "english": "For a natural n: 216·n⁴ + 216·n³ + 90·n² + 18·n + 2, computed in ℤ after casting n from ℕ to ℤ. For instance, zA3 0 = 2 and zA3 1 = 542."
+    }
+  ],
+  "renderings": [
+    {
+      "lean_theorem": "MarkovUnicity.cofactor_unicity_of_bound_even",
+      "english": "For all natural numbers Zmax and Cmax: if every natural z ≤ Zmax is the largest entry of at most one ordered Markov triple (MarkovUniqueUpTo Zmax), and Cmax⁴ < 18·Zmax + 13, then for all natural numbers c, p, k with p prime and 1 ≤ c ≤ Cmax, the number 2·c·p^k is the largest entry of at most one ordered Markov triple (IsUniqueMarkov (2·c·p^k)). Nothing restricts k (k = 0 is allowed, giving 2c) or p (p = 2 is allowed)."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+      "english": "For all natural numbers Zmax and Cmax: if MarkovUniqueUpTo Zmax holds (every natural z ≤ Zmax is the largest entry of at most one ordered Markov triple) and Cmax⁴ < 27·Zmax + 82, then for all natural numbers c, p, k with p prime, 1 ≤ c ≤ Cmax, and (c·p^k) mod 2 = 1 (that is, c·p^k odd), IsUniqueMarkov (c·p^k) holds. k = 0 is allowed (the claim is then about c itself, with c odd); p = 2 is compatible with the oddness hypothesis only when k = 0."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.cohnFrom_inv",
+      "english": "For every finite list ps of Booleans, the pair (L, R) = cohnFrom cohnA cohnB ps, built from cohnA = [[2, 1], [1, 1]] and cohnB = [[5, 2], [2, 1]], satisfies CohnInv L R. That is: L and R both have determinant 1; trace(L) = 3·L.b, trace(R) = 3·R.b, and trace(L·R) = 3·(L·R).b; L.b > 0 and R.b > 0; L.b < 2·L.d ≤ 2·L.b; R.b ≤ 2·R.d < 2·R.b; and L.b² + R.b² + (L·R).b² = 3·L.b·R.b·(L·R).b, all in ℕ."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.cohn_middle_injective",
+      "english": "For all Boolean lists ps₁ and ps₂, let (L₁, R₁) = cohnFrom cohnA cohnB ps₁ and (L₂, R₂) = cohnFrom cohnA cohnB ps₂. If the matrix products L₁·R₁ and L₂·R₂ are equal as Mat2 values (all four entries equal), then ps₁ = ps₂. So the map ps ↦ L·R is injective on Boolean lists. The hypothesis is equality of whole matrices, not merely of their top-right entries."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.cohn_node_charRoot",
+      "english": "For every Boolean list ps, let (L, R) = cohnFrom cohnA cohnB ps, M = L·R, and u = M.b − M.d computed with truncated natural subtraction. Then 0 < 2u, 2u < M.b, M.b divides u² + 1 (u² + 1 ≡ 0 mod M.b), and R.b ≡ u·L.b (mod M.b). Because 0 < 2u is part of the conclusion, the theorem also certifies M.d < M.b, so u is the genuine difference M.b − M.d ≥ 1 and never a truncated 0."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.corollary1_1_even",
+      "english": "Assuming MarkovUniqueUpTo10Pow300 (every natural z ≤ 10^300 is the largest entry of at most one ordered Markov triple), which is a hypothesis of the theorem and is not proved: for all natural numbers c, p, k with p prime, p ≠ 2, k ≥ 1, and 1 ≤ c ≤ 2·10^75, IsUniqueMarkov (2·c·p^k) holds. The conclusion is conditional on that hypothesis."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.corollary1_1_odd",
+      "english": "Assuming MarkovUniqueUpTo10Pow300 (every natural z ≤ 10^300 is the largest entry of at most one ordered Markov triple), which is a hypothesis and is not proved: for all natural numbers c, p, k with p prime, p ≠ 2, k ≥ 1, 1 ≤ c ≤ 2·10^75, and (c·p^k) mod 2 = 1, IsUniqueMarkov (c·p^k) holds. Since p is an odd prime and k ≥ 1, the oddness hypothesis is equivalent to c being odd. The conclusion is conditional on the 10^300 hypothesis."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.genMarkov_rescale_iff",
+      "english": "For every nonzero integer a and all integers b, x, y, z: x² + y² + z² = a·x·y·z + b holds if and only if (a·x)² + (a·y)² + (a·z)² = 1·(a·x)·(a·y)·(a·z) + a²·b, over ℤ."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_charRoot_unique",
+      "english": "For all natural numbers x, y, z, u₁, u₂: if (x, y, z) is an ordered Markov triple (0 < x ≤ y ≤ z, x² + y² + z² = 3xyz), and both u₁ and u₂ satisfy IsCharRoot x y z (1 ≤ u, 2u < z, z ∣ u² + 1, and x ≡ u·y or y ≡ u·x mod z), then u₁ = u₂."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_collision_vieta_quadratic",
+      "english": "For all natural numbers x₁, y₁, x₂, y₂, z: suppose (x₁, y₁, z) and (x₂, y₂, z) are both ordered Markov triples with the same largest entry z and (x₁, y₁) ≠ (x₂, y₂), which is a hypothetical failure of unicity at z. Then z ≥ 5, and there exist naturals u₁, u₂ with IsCharRoot x₁ y₁ z u₁, IsCharRoot x₂ y₂ z u₂, and u₁ ≠ u₂, with the following properties. Write zt = oddPart2 z (z/2 if z is even, z if odd), R = gcd(zt, |u₁ − u₂|) with the difference taken in ℤ and then its absolute value (so no truncation), and S = gcd(zt, u₁ + u₂). Then R·S = zt, gcd(R, S) = 1, R > 1, S > 1; there exist naturals X₁ ≥ 1, r₁ ≥ 1 with R⁴ = X₁² + 3·z·r₁·X₁ + r₁²; and there exist naturals X₂ ≥ 1, r₂ ≥ 1 with S⁴ = X₂² + 3·z·r₂·X₂ + r₂². The statement is vacuous at every z where unicity holds."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_exists_charRoot",
+      "english": "For all natural numbers x, y, z: if (x, y, z) is an ordered Markov triple and z ≥ 5, there exists a natural u with IsCharRoot x y z u (1 ≤ u, 2u < z, z ∣ u² + 1, and x ≡ u·y or y ≡ u·x mod z)."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_exists_cohn",
+      "english": "For all natural numbers x, y, z: if (x, y, z) is an ordered Markov triple and z ≥ 5, there is a Boolean list ps with the following property. With (L, R) = cohnFrom cohnA cohnB ps, the top-right entry of L·R equals z, and either (L.b = x and R.b = y) or (L.b = y and R.b = x)."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_number_even_mod_32",
+      "english": "For every natural number z that is the largest entry of some ordered Markov triple (IsMarkovNumber z): if 2 divides z, then z mod 32 = 2."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_number_mod_four",
+      "english": "For every natural number z with IsMarkovNumber z (z is the largest entry of some ordered Markov triple), z mod 4 = 1 or z mod 4 = 2."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+      "english": "For all natural numbers x, y, z with (x, y, z) an ordered Markov triple, and every prime p with p ≠ 2: if p divides x, y or z, then p mod 4 = 1."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_pairwise_coprime",
+      "english": "For every ordered Markov triple (x, y, z) of naturals: gcd(x, y) = 1, gcd(x, z) = 1, and gcd(y, z) = 1."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_triple_unique_of_charRoot",
+      "english": "For all natural numbers x₁, y₁, x₂, y₂, z, u: if (x₁, y₁, z) and (x₂, y₂, z) are ordered Markov triples, z ≥ 5, and the single number u satisfies both IsCharRoot x₁ y₁ z u and IsCharRoot x₂ y₂ z u, then x₁ = x₂ and y₁ = y₂."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_unique_prime_pow",
+      "english": "For every prime p and every natural k, IsUniqueMarkov (p^k) holds: at most one ordered Markov triple has largest entry p^k. k = 0 is included (z = 1) and so is p = 2 (powers of 2). The theorem is unconditional; its only hypothesis is that p is prime."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.markov_unique_two_mul_prime_pow",
+      "english": "For every prime p and every natural k, IsUniqueMarkov (2·p^k) holds: at most one ordered Markov triple has largest entry 2·p^k. k = 0 is included (z = 2) and so is p = 2. The theorem is unconditional; its only hypothesis is that p is prime."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.nonFibNonPell_x_ge_five",
+      "english": "For all natural numbers x, y, z: if (x, y, z) is an ordered Markov triple, z ≥ 13, and IsNonFibNonPell z (no natural k with k² + 4 = 5z² and no natural k with k² + 1 = 2z²), then x ≥ 5, 14·y < z, and, if x ≥ 6, also 17·y < z."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "english": "For all natural numbers x₁, y₁, x₂, y₂, z: suppose (x₁, y₁, z) and (x₂, y₂, z) are ordered Markov triples with (x₁, y₁) ≠ (x₂, y₂), a hypothetical failure of unicity at z. Then z ≥ 5, and there exist naturals u₁, u₂ with IsCharRoot x₁ y₁ z u₁, IsCharRoot x₂ y₂ z u₂, and u₁ ≠ u₂, with the following properties. Write zt = oddPart2 z, R = gcd(zt, |u₁ − u₂|) with the difference taken in ℤ, and S = gcd(zt, u₁ + u₂). Then: R·S = zt; gcd(R, S) = 1; R > 1; S > 1; if z is odd, 27·z + 82 ≤ min(R, S)⁴; if z mod 48 ∈ {1, 5, 17, 37}, 72·z + 73 ≤ min(R, S)⁴; if z mod 48 ∈ {25, 41}, 63·z + 58 ≤ min(R, S)⁴; and if z is even, z mod 32 = 2, z mod 96 ∈ {2, 34}, 2·(R·S) = z, and 18·z + 13 ≤ min(R, S)⁴. Odd residues mod 48 outside the listed classes get only the generic bound 27z + 82. The whole statement is vacuous at every z where unicity holds."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem2_1_companion_bounds",
+      "english": "For all natural numbers x, y, z with (x, y, z) an ordered Markov triple and z ≥ 13, write Δ = companionD x y = 3·(y − x), M = companionM x y z = 3·x·y − z (both with truncated ℕ subtraction), and Σ = companionS x y = 3·(x + y). Then: (3z − 2)·(3M − 2) = Δ² + 4; 0 < 2Δ; 2Δ < 3z − 2; (3z + 2)·(3M + 2) = Σ² + 4; 0 < 2Σ; and 2Σ < 3z + 2. All subtractions are in ℕ, but none truncates in any case covered. z ≥ 13 makes 3z − 2 exact, and x ≤ y makes Δ exact (0 < 2Δ then certifies x < y). The first equation has right side ≥ 4, which forces 3M − 2 ≥ 1, hence M ≥ 1 and 3xy > z, so M and 3M − 2 are exact."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem2_2_companion_splits",
+      "english": "For all natural numbers x₁, y₁, x₂, y₂, z: suppose (x₁, y₁, z) and (x₂, y₂, z) are ordered Markov triples with (x₁, y₁) ≠ (x₂, y₂). Write Δᵢ = companionD xᵢ yᵢ = 3·(yᵢ − xᵢ) and Σᵢ = companionS xᵢ yᵢ = 3·(xᵢ + yᵢ). Then all of the following hold. (a) z ≥ 13, Δ₁ ≠ Δ₂, and Σ₁ ≠ Σ₂. (b) If z mod 2 = 1: there exist naturals R, S with R·S = 3z − 2, gcd(R, S) = 1, R > 1, S > 1, and max(R, S) ≤ Δ₁ + Δ₂; and there exist naturals R′, S′ with R′·S′ = 3z + 2, gcd(R′, S′) = 1, R′ > 1, S′ > 1, and max(R′, S′) ≤ Σ₁ + Σ₂. (c) If z mod 2 = 0: z ≥ 34; 4 divides 3z − 2; ⌊(3z − 2)/4⌋ mod 2 = 1; 2 divides Δ₁ and 2 divides Δ₂; 140·(⌊Δ₁/2⌋ + ⌊Δ₂/2⌋) < 99·z; 99·z < 140·⌊(3z − 2)/4⌋; and there exist naturals R, S with R·S = ⌊(3z − 2)/4⌋, gcd(R, S) = 1, R > 1, S > 1, and max(R, S) ≤ ⌊(Δ₁ + Δ₂)/2⌋. (d) If z ≥ 459 and IsNonFibNonPell z, then 5·(Σ₁ + Σ₂) < 3z + 2. All arithmetic is in ℕ. 3z − 2 is exact because z ≥ 13 is concluded, and Δᵢ is exact because xᵢ ≤ yᵢ. The floor divisions in (c) are exact because 4 ∣ 3z − 2, 2 ∣ Δ₁ and 2 ∣ Δ₂ are asserted in the same branch. The statement is vacuous at every z where unicity holds."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem2_3_minus_width_bound",
+      "english": "For all natural numbers x₁, y₁, x₂, y₂, z: if (x₁, y₁, z) and (x₂, y₂, z) are ordered Markov triples (they need not be distinct), z ≥ 13, and IsNonFibNonPell z, then, with Δᵢ = companionD xᵢ yᵢ = 3·(yᵢ − xᵢ): 7·(Δ₁ + Δ₂) < 3·z and 5·(Δ₁ + Δ₂) < 3·z − 2. The ℕ subtractions are exact, because xᵢ ≤ yᵢ and z ≥ 13."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+      "english": "For all natural numbers z, q, e: if z ≥ 459, z mod 2 = 1 (z odd), IsNonFibNonPell z, q is prime, q ≠ 2, e ≥ 1, and 3·z + 2 = 5·q^e, then IsUniqueMarkov z (at most one ordered Markov triple has largest entry z)."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "english": "For all natural numbers z, q, e: if z ≥ 13, z mod 2 = 1 (z odd), IsNonFibNonPell z, q is prime, q ≠ 2, e ≥ 1, and 3·z − 2 = 5·q^e (ℕ subtraction, exact because z ≥ 13), then IsUniqueMarkov z."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "english": "For every natural number n ≥ 5, let sols be the finite set of integer triples {(chebV j, chebV (n − j), chebV n) : j ∈ ℕ, 1 ≤ j ≤ ⌊(n − 1)/2⌋} (a Finset image). Then sols has exactly ⌊(n − 1)/2⌋ elements. Every t = (t₁, t₂, t₃) ∈ sols has t₃ = chebV n and satisfies IsStrictGenMarkov 1 4: 1 ≤ t₁ < t₂ < t₃ and t₁² + t₂² + t₃² = t₁·t₂·t₃ + 4. Hence x² + y² + z² = xyz + 4 has at least ⌊(n − 1)/2⌋ distinct strictly increasing positive integer solutions with largest entry chebV n. The subtractions n − 1 and n − j are exact in ℕ (n ≥ 5 and j ≤ (n − 1)/2 < n), and (n − 1)/2 is floor division."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_1_single_tree_123",
+      "english": "A closed numerical statement over ℤ. chebV 5 = 123. Both (3, 47, 123) and (7, 18, 123) satisfy 1 ≤ x < y < z and x² + y² + z² = xyz + 4, and (3, 47, 123) ≠ (7, 18, 123). With a = 1, (3, 47, 123) reaches (2, 3, 3) by a finite, possibly empty, chain of sum-decreasing Vieta flip steps (VietaDescends 1), and so does (7, 18, 123). Finally (2, 3, 3) admits no sum-decreasing Vieta flip step with a = 1 (IsVietaRoot 1 (2, 3, 3))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_all_descend",
+      "english": "For all integers x, y, z with 1 ≤ x ≤ y ≤ z and x² + y² + z² = x·y·z + 5 (IsPosOrderedGenMarkov 1 5), VietaDescends 1 (x, y, z) (1, 2, 2) holds: (1, 2, 2) is reached from (x, y, z) by a finite, possibly empty, chain of sum-decreasing Vieta flip steps with a = 1."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_single_root",
+      "english": "For every integer y ≥ 4, with z = y·(y + 1) − 2 in ℤ: (2, z − 1, z) and (y, y + 1, z) both satisfy first ≥ 1, first < second < third, and first² + second² + third² = first·second·third + 5 (IsStrictGenMarkov 1 5). The two triples are different, both reach (1, 2, 2) under VietaDescends 1, and (1, 2, 2) admits no sum-decreasing Vieta flip step with a = 1 (IsVietaRoot 1 (1, 2, 2))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_unique_vieta_root",
+      "english": "For all integers x, y, z with 1 ≤ x ≤ y ≤ z and x² + y² + z² = x·y·z + 5: if (x, y, z) admits no sum-decreasing Vieta flip step with a = 1 (IsVietaRoot 1 (x, y, z)), then x = 1, y = 2, and z = 2."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_2_parabolic_family",
+      "english": "For all integers m ≥ 1 and y ≥ m + 3, with z = y·(y + m) − 2 in ℤ: (2, z − m, z) and (y, y + m, z) both satisfy first ≥ 1, first < second < third, and first² + second² + third² = first·second·third + (4 + m²) (IsStrictGenMarkov 1 (4 + m²)), and (2, z − m, z) ≠ (y, y + m, z). Nothing about Vieta descent or roots is asserted."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_a3_infinite_primitive",
+      "english": "For every natural number n ≥ 1, write k = 6·n + 1 in ℤ (n cast to ℤ), b = bA3 n, and z = zA3 n = 216n⁴ + 216n³ + 90n² + 18n + 2. Then (1, k² + k + 2, z) and (k, k + 1, z) both satisfy first ≥ 1, first < second < third, and first² + second² + third² = 3·first·second·third + b (IsStrictGenMarkov 3 b), and the two triples are different. Also Int.gcd(Int.gcd(1, k² + k + 2) cast to ℤ, z) = 1 and Int.gcd(Int.gcd(k, k + 1) cast to ℤ, z) = 1, so each triple has overall gcd 1. These two gcd conjuncts hold trivially, since gcd(1, ·) = 1 and gcd(k, k + 1) = 1. The statement is made separately for each n. It does not assert that the values bA3 n are pairwise distinct or that infinitely many distinct b occur, despite the word infinite in the name, and it does not assert b > 0 (that is theorem3_3_bA3_pos)."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_bA3_pos",
+      "english": "For every natural number n ≥ 1, 0 < bA3 n as an integer."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg132",
+      "english": "A closed numerical statement over ℤ. (2, 133, 775) and (7, 37, 775) both satisfy 1 ≤ x < y < z and x² + y² + z² = 3·x·y·z − 132 (IsStrictGenMarkov 3 (−132)), and they are distinct. With a = 3, both reach (2, 5, 7) by a finite chain of sum-decreasing Vieta flip steps (VietaDescends 3). (2, 5, 7) admits no sum-decreasing Vieta flip step with a = 3 (IsVietaRoot 3 (2, 5, 7))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg30",
+      "english": "A closed numerical statement over ℤ. (1, 128, 335) and (7, 16, 335) both satisfy 1 ≤ x < y < z and x² + y² + z² = 3·x·y·z − 30 (IsStrictGenMarkov 3 (−30)), and they are distinct. With a = 3, both reach (1, 5, 7) by a finite chain of sum-decreasing Vieta flip steps (VietaDescends 3). (1, 5, 7) admits no sum-decreasing Vieta flip step with a = 3 (IsVietaRoot 3 (1, 5, 7))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494",
+      "english": "A closed numerical statement over ℤ. (331, 10619, 10544656) and (11, 319829, 10544656) both satisfy 1 ≤ x < y < z and x² + y² + z² = 3·x·y·z − 3118494 (IsStrictGenMarkov 3 (−3118494)), and they are distinct. With a = 3, both reach (11, 304, 331) by a finite chain of sum-decreasing Vieta flip steps (VietaDescends 3). (11, 304, 331) admits no sum-decreasing Vieta flip step with a = 3 (IsVietaRoot 3 (11, 304, 331))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14",
+      "english": "A closed numerical statement. (1, 3, 4) and (1, 1, 4) both satisfy 1 ≤ x ≤ y ≤ z and x² + y² + z² = x·y·z + 14 (IsPosOrderedGenMarkov 1 14). Next, 1·1·3 − 4 < 1: this is the third-coordinate flip value a·x·y − z of (1, 3, 4) with a = 1, which equals −1, so that flip is unavailable. The packet lists no ℕ-subtraction footgun for this declaration, so the subtraction is read in ℤ (−1 < 1); under ℕ truncation it would read 0 < 1, also true. VietaDescendStep 1 (1, 3, 4) (1, 1, 4) holds: a single sum-decreasing flip of the middle coordinate, 1·1·4 − 3 = 1, with sum 6 < 8. Also VietaDescends 1 (1, 3, 4) (1, 1, 4), and (1, 1, 4) admits no sum-decreasing Vieta flip step with a = 1 (IsVietaRoot 1 (1, 1, 4))."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.vietaDescends_preserves",
+      "english": "For all integers a, b and integer triples t₁ = (x₁, y₁, z₁) and t₂ = (x₂, y₂, z₂): if 1 ≤ x₁ ≤ y₁ ≤ z₁ and x₁² + y₁² + z₁² = a·x₁·y₁·z₁ + b (IsPosOrderedGenMarkov a b), and t₂ is reached from t₁ by zero or more sum-decreasing Vieta flip steps with coefficient a (VietaDescends a t₁ t₂), then 1 ≤ x₂ ≤ y₂ ≤ z₂ and x₂² + y₂² + z₂² = a·x₂·y₂·z₂ + b, with the same a and b."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.witness_1325_triple_escapee",
+      "english": "A closed numerical statement over ℕ. (13, 34, 1325) is an ordered Markov triple: 0 < 13 ≤ 34 ≤ 1325 and 13² + 34² + 1325² = 3·13·34·1325. Also 1325 = 5²·53 with 5 and 53 prime; 3·1325 − 2 = 29·137 (ℕ subtraction, exact: 3973) with 29 and 137 prime; and 3·1325 + 2 = 41·97 with 41 and 97 prime. Only these facts are asserted. The statement says nothing about whether 1325 escapes any criterion and nothing about uniqueness of the Markov triple with largest entry 1325."
+    },
+    {
+      "lean_theorem": "MarkovUnicity.witness_14701_theorem2_3",
+      "english": "A closed numerical statement over ℕ. (29, 169, 14701) is an ordered Markov triple (0 < 29 ≤ 169 ≤ 14701 and 29² + 169² + 14701² = 3·29·169·14701). IsNonFibNonPell 14701 holds: no natural k has k² + 4 = 5·14701², and no natural k has k² + 1 = 2·14701². IsUniqueMarkov 14701 holds: at most one ordered Markov triple has largest entry 14701, so together with the first conjunct exactly one, namely (29, 169, 14701)."
+    }
+  ],
+  "footgun_notes": [
+    {
+      "declaration": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+      "kind": "modulo_operator",
+      "assessment": "The only % is c * p ^ k % 2 = 1, which parses as (c·p^k) mod 2 = 1, since * and % share precedence and associate left. The divisor is the literal 2, so there is no mod-by-zero case and it is plain parity: c·p^k is odd. That forces c odd, and forces p odd unless k = 0. Nothing behaves unexpectedly."
+    },
+    {
+      "declaration": "MarkovUnicity.cohn_node_charRoot",
+      "kind": "nat_truncating_sub",
+      "assessment": "u = M.b − M.d is truncated ℕ subtraction and no hypothesis guards it. However, the conclusion itself asserts 0 < 2u, so for every Cohn node the theorem certifies M.d < M.b and u ≥ 1. A truncated u = 0 would falsify the first conjunct, so the theorem cannot be holding vacuously through truncation. The modulus M.b is ≥ 3 because 2u < M.b is also asserted, so there is no MOD 0 degeneracy."
+    },
+    {
+      "declaration": "MarkovUnicity.companionD",
+      "kind": "nat_truncating_sub",
+      "assessment": "3·(y − x) truncates to 0 whenever y ≤ x, and the definition itself has no guard. In every theorem that uses it, the argument comes from IsMarkovTriple, which has x ≤ y, so the subtraction is exact there. The case x = y (value 0) arises only for the triples (1, 1, 1) and (1, 1, 2), which every using theorem excludes, by z ≥ 13 in theorem2_1 and theorem2_3 or by the concluded z ≥ 13 in theorem2_2. Anyone reusing companionD with x > y would silently get 0."
+    },
+    {
+      "declaration": "MarkovUnicity.companionM",
+      "kind": "nat_truncating_sub",
+      "assessment": "3·x·y − z truncates to 0 when z ≥ 3xy, and the definition has no guard. Its only use is theorem2_1_companion_bounds. There the conclusion (3z − 2)·(3M − 2) = Δ² + 4 has right side ≥ 4, so M = 0 (which makes 3M − 2 = 0) would falsify it. The proved theorem therefore certifies 3xy − z ≥ 1 exactly, the Vieta conjugate, for every Markov triple with z ≥ 13. Used elsewhere, the truncation could silently produce 0."
+    },
+    {
+      "declaration": "MarkovUnicity.corollary1_1_odd",
+      "kind": "modulo_operator",
+      "assessment": "c * p ^ k % 2 = 1 means (c·p^k) mod 2 = 1, with the literal divisor 2 and plain parity. With the hypotheses p prime, p ≠ 2 and k ≥ 1, it is equivalent to c being odd. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_number_even_mod_32",
+      "kind": "modulo_operator",
+      "assessment": "z % 32 = 2 uses the literal divisor 32 in ℕ, so it is the ordinary residue. z = 0 cannot slip through, because IsMarkovNumber 0 is false (it needs 0 < x ≤ y ≤ z). The divisibility hypothesis 2 ∣ z is ordinary ℕ divisibility. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_number_mod_four",
+      "kind": "modulo_operator",
+      "assessment": "z % 4 ∈ {1, 2} uses the literal divisor 4 in ℕ, so it is the ordinary residue. IsMarkovNumber excludes z = 0. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+      "kind": "modulo_operator",
+      "assessment": "p % 4 = 1 uses the literal divisor 4. p is prime and p ≠ 2, so p is odd and the residue is 1 or 3. The theorem says 1. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.oddPart2",
+      "kind": "division_operator",
+      "assessment": "z / 2 is ℕ floor division by the literal 2, evaluated only in the branch z % 2 = 0, so it is always exact. The semantic footgun is the name. Only one factor of 2 is removed (oddPart2 4 = 2, oddPart2 8 = 4, oddPart2 0 = 0), so the result is odd only when z is odd or z ≡ 2 mod 4. For Markov numbers, even z ≡ 2 mod 32 (markov_number_even_mod_32), so on them it coincides with the true odd part. In theorem1_unitary_collision_bounds, zt = oddPart2 z = z/2 for even z, and 2·(R·S) = z is asserted consistently."
+    },
+    {
+      "declaration": "MarkovUnicity.oddPart2",
+      "kind": "modulo_operator",
+      "assessment": "z % 2 = 0 is a parity test with the literal divisor 2. No edge case; z = 0 takes the even branch and returns 0."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "kind": "modulo_operator",
+      "assessment": "The residues z % 2, z % 48, z % 32 and z % 96 all have literal nonzero divisors and are ordinary ℕ residues. The mod-48 implications cover only the classes {1, 5, 17, 37} and {25, 41}. Other odd classes (for example 13 or 29) get only the generic bound 27z + 82, because those implications are vacuously true for them. The even branch asserts z % 32 = 2 and z % 96 ∈ {2, 34}. None of this hides a degenerate case. The whole theorem assumes a collision (two distinct ordered Markov triples with the same z), so it is vacuous wherever unicity holds."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_1_companion_bounds",
+      "kind": "nat_truncating_sub",
+      "assessment": "The ℕ subtractions are 3z − 2, 3M − 2, M = 3xy − z (inside companionM) and Δ = 3(y − x) (inside companionD). The explicit hypothesis z ≥ 13 makes 3z − 2 ≥ 37 exact. The IsMarkovTriple hypothesis gives x ≤ y, so Δ is exact, and the asserted 0 < 2Δ shows x < y. The asserted equation (3z − 2)(3M − 2) = Δ² + 4 ≥ 4 rules out M = 0, so 3xy − z ≥ 1 and 3M − 2 ≥ 1 are exact. Every truncation is either guarded by a hypothesis or ruled out by the conclusion itself."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "division_operator",
+      "assessment": "The divisions are (3z − 2)/4, Δ₁/2, Δ₂/2 and (Δ₁ + Δ₂)/2, all ℕ floor divisions by literals and all in the even-z branch. The same branch asserts 4 ∣ 3z − 2, 2 ∣ Δ₁ and 2 ∣ Δ₂, so every division is exact: (Δ₁ + Δ₂)/2 = Δ₁/2 + Δ₂/2, and R·S = (3z − 2)/4 is a true quotient. Floor behaviour cannot distort these claims. They hold only within this branch, where the divisibility is proved alongside."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "modulo_operator",
+      "assessment": "z % 2 = 1 and z % 2 = 0 select the parity branches, and (3z − 2) / 4 % 2 = 1 parses as (⌊(3z − 2)/4⌋) mod 2 = 1, since / and % share precedence and associate left. It asserts that the exact quotient (3z − 2)/4 is odd. All divisors are literal and nonzero. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "nat_truncating_sub",
+      "assessment": "3z − 2 appears in both branches. z ≥ 13 is not a hypothesis but the first conjunct of the conclusion, derived from the collision hypotheses, so 3z − 2 ≥ 37 is exact in every case the theorem covers. Δᵢ = 3(yᵢ − xᵢ) is exact because IsMarkovTriple gives xᵢ ≤ yᵢ. No hidden truncation."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_minus_width_bound",
+      "kind": "nat_truncating_sub",
+      "assessment": "3z − 2 is exact by the explicit hypothesis z ≥ 13. Δᵢ = 3(yᵢ − xᵢ) is exact by xᵢ ≤ yᵢ from IsMarkovTriple. The two triples need not be distinct; when they are equal, the bounds read 14·Δ < 3z and 10·Δ < 3z − 2. No truncation edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+      "kind": "modulo_operator",
+      "assessment": "The hypothesis z % 2 = 1 is plain oddness with the literal divisor 2. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "kind": "modulo_operator",
+      "assessment": "The hypothesis z % 2 = 1 is plain oddness with the literal divisor 2. No edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "kind": "nat_truncating_sub",
+      "assessment": "The hypothesis 3z − 2 = 5·q^e uses ℕ subtraction, which the explicit hypothesis z ≥ 13 guards (3z − 2 ≥ 37), so it is the genuine integer equation 3z − 2 = 5q^e. No truncation edge case."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "kind": "division_operator",
+      "assessment": "(n − 1)/2 is ℕ floor division by the literal 2. For odd n it equals (n − 1)/2 exactly; for even n it equals (n − 2)/2. Both the index range Icc 1 ((n − 1)/2) and the claimed cardinality use the same floor, so the count is ⌊(n − 1)/2⌋, the number of j with 1 ≤ j and 2j < n. This floor is the natural meaning, not an accident, and nothing is hidden."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "kind": "nat_truncating_sub",
+      "assessment": "n − 1 is exact because the hypothesis n ≥ 5 holds. n − j is exact because j ≤ ⌊(n − 1)/2⌋ < n for every j in the index set. Truncation never occurs. The recursion inside chebV (3·chebV(n + 1) − chebV n) is integer subtraction, not ℕ."
+    },
+    {
+      "declaration": "MarkovUnicity.witness_1325_triple_escapee",
+      "kind": "nat_truncating_sub",
+      "assessment": "3·1325 − 2 is a closed ℕ numeral computation: 3975 − 2 = 3973 = 29·137. The minuend exceeds the subtrahend, so there is no truncation."
+    }
+  ]
+}

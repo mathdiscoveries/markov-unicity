@@ -1,0 +1,3279 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "pure_init_fast_path": false,
+  "verify_file": "MarkovUnicity/Verify.lean",
+  "declarations_verified": 167,
+  "axioms_stdout_sha256": "70cbe044ecd24e3384df051abf14bf1de9c582bb418298a2f5c30060c5f6a562",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 187,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.bA3",
+      "snippet": "1 + (k ^ 2 + k + 2) ^ 2 + (zA3 n) ^ 2 - 3 * 1 * (k ^ 2 + k + 2) * (zA3 n)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 178,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.chebV",
+      "snippet": "| n + 2 => 3 * chebV (n + 1) - chebV n",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.cohn_node_charRoot",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 125,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.companionD",
+      "snippet": "def companionD (x y : ℕ) : ℕ := 3 * (y - x)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 122,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.companionM",
+      "snippet": "def companionM (x y z : ℕ) : ℕ := 3 * x * y - z",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.corollary1_1_odd",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 263,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.markov_collision_vieta_quadratic",
+      "snippet": "let R := Nat.gcd zt (Int.natAbs ((u₁ : ℤ) - u₂))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.markov_number_even_mod_32",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.markov_number_mod_four",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 56,
+      "kind": "division_operator",
+      "declaration": "MarkovUnicity.oddPart2",
+      "snippet": "if z % 2 = 0 then z / 2 else z",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.oddPart2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 277,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "snippet": "let R := Nat.gcd zt (Int.natAbs ((u₁ : ℤ) - u₂))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 316,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem2_1_companion_bounds",
+      "snippet": "(3 * z - 2) * (3 * companionM x y z - 2) = (companionD x y) ^ 2 + 4 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 334,
+      "kind": "division_operator",
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "snippet": "34 ≤ z ∧ 4 ∣ 3 * z - 2 ∧ ((3 * z - 2) / 4) % 2 = 1 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 329,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "snippet": "(∃ R S : ℕ, R * S = 3 * z - 2 ∧ Nat.Coprime R S ∧ 1 < R ∧ 1 < S ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 353,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem2_3_minus_width_bound",
+      "snippet": "5 * (companionD x₁ y₁ + companionD x₂ y₂) < 3 * z - 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 358,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "snippet": "(hq : Nat.Prime q) (hq2 : q ≠ 2) (he : 1 ≤ e) (hfac : 3 * z - 2 = 5 * q ^ e) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 391,
+      "kind": "division_operator",
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "snippet": "let sols := (Finset.Icc 1 ((n - 1) / 2)).image (fun j => (chebV j, chebV (n - j), chebV n))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 391,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "snippet": "let sols := (Finset.Icc 1 ((n - 1) / 2)).image (fun j => (chebV j, chebV (n - j), chebV n))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 375,
+      "kind": "nat_truncating_sub",
+      "declaration": "MarkovUnicity.witness_1325_triple_escapee",
+      "snippet": "(3 * 1325 - 2 = 29 * 137 ∧ Nat.Prime 29 ∧ Nat.Prime 137) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 43,
+    "exact_lean_claims": 41,
+    "lean_coverage_pct": 95.3,
+    "counts_by_fidelity": {
+      "exact": 41,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 2
+    },
+    "g11_summary": "41 of 43 claims exact in Lean: 38 witnessed, 3 conditional on a counterexample to MarkovUnicity.FrobeniusMarkovUnicity; the open problem itself is not proved and not counted",
+    "auditors_count": 1,
+    "errors": [],
+    "unformalized_claims": [
+      {
+        "claim_id": "C42",
+        "fidelity": "unformalized",
+        "outside_lean_class": "external_compute_scale",
+        "outside_lean_barrier": "Exhaustive finite Markov tree enumerations (z <= 10^300: 86,518 ~1,000-bit triples; z <= 10^320: 98,406 triples; depth-14 Cohn tree: 32,769 triples up to 3,337 bits / 1,005 digits; and 150-triple prime-factorization escapee census for 5 <= z <= 10^12) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f, tree counts independently recounted by this seat) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+      },
+      {
+        "claim_id": "C43",
+        "fidelity": "unformalized",
+        "outside_lean_class": "external_compute_scale",
+        "outside_lean_barrier": "Exhaustive finite integer-box search over 1 <= x <= y <= z <= 250 across 140 and 306 generalized Markov (a, b) cells (~10^7 candidates with full 3-coordinate positive Vieta-flip BFS classification) plus depth-6 Gyoda k-Markov tree checks (1 <= k <= 5, 129 triples each) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+      }
+    ],
+    "nonvacuity_counts": {
+      "witnessed": 38,
+      "conditional-on-open-problem": 3,
+      "unbound": 0
+    },
+    "conditional_claims": [
+      {
+        "claim_id": "C14",
+        "lean_theorem": "MarkovUnicity.markov_collision_vieta_quadratic",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true,
+        "counted": true
+      },
+      {
+        "claim_id": "C15",
+        "lean_theorem": "MarkovUnicity.theorem1_unitary_collision_bounds",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true,
+        "counted": true
+      },
+      {
+        "claim_id": "C21",
+        "lean_theorem": "MarkovUnicity.theorem2_2_companion_splits",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true,
+        "counted": true
+      }
+    ],
+    "open_problems": [
+      "MarkovUnicity.FrobeniusMarkovUnicity"
+    ]
+  },
+  "fidelity_evidence_sha256": "39d337f6df142d2c55056eae26217b0104d2937f700cab488a351802e456f93f",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "MarkovUnicity.oddPart2": "Nat → Nat",
+      "MarkovUnicity.Mat2": "Type",
+      "MarkovUnicity.Mat2.mul": "MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → MarkovUnicity.Mat2",
+      "MarkovUnicity.Mat2.tr": "MarkovUnicity.Mat2 → Nat",
+      "MarkovUnicity.Mat2.IsSL2": "MarkovUnicity.Mat2 → Prop",
+      "MarkovUnicity.Mat2.one": "MarkovUnicity.Mat2",
+      "MarkovUnicity.Mat2.cohnA": "MarkovUnicity.Mat2",
+      "MarkovUnicity.Mat2.cohnB": "MarkovUnicity.Mat2",
+      "MarkovUnicity.evalWord": "List Bool → MarkovUnicity.Mat2",
+      "MarkovUnicity.sbFrom": "Prod (Prod Nat Nat) (Prod Nat Nat) → List Bool → Prod (Prod Nat Nat) (Prod Nat Nat)",
+      "MarkovUnicity.sbMid": "Prod (Prod Nat Nat) (Prod Nat Nat) → Prod Nat Nat",
+      "MarkovUnicity.cohnFrom": "MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → List Bool → Prod MarkovUnicity.Mat2 MarkovUnicity.Mat2",
+      "MarkovUnicity.wordFrom": "List Bool → List Bool → List Bool → Prod (List Bool) (List Bool)",
+      "MarkovUnicity.abelianize": "List Bool → Prod Nat Nat",
+      "MarkovUnicity.checkMod48Range": "Nat → Nat → Nat → Bool",
+      "MarkovUnicity.companionM": "Nat → Nat → Nat → Nat",
+      "MarkovUnicity.companionD": "Nat → Nat → Nat",
+      "MarkovUnicity.companionS": "Nat → Nat → Nat",
+      "MarkovUnicity.sortTriple": "Int → Int → Int → Prod Int (Prod Int Int)",
+      "MarkovUnicity.VietaFlipStep": "Int → Prod Int (Prod Int Int) → Prod Int (Prod Int Int) → Prop",
+      "MarkovUnicity.VietaDescendStep": "Int → Prod Int (Prod Int Int) → Prod Int (Prod Int Int) → Prop",
+      "MarkovUnicity.VietaDescends": "Int → Prod Int (Prod Int Int) → Prod Int (Prod Int Int) → Prop",
+      "MarkovUnicity.IsVietaRoot": "Int → Prod Int (Prod Int Int) → Prop",
+      "MarkovUnicity.chebV": "Nat → Int",
+      "MarkovUnicity.IsMarkovTriple": "Nat → Nat → Nat → Prop",
+      "MarkovUnicity.IsMarkovNumber": "Nat → Prop",
+      "MarkovUnicity.IsUniqueMarkov": "Nat → Prop",
+      "MarkovUnicity.FrobeniusMarkovUnicity": "Prop",
+      "MarkovUnicity.IsCharRoot": "Nat → Nat → Nat → Nat → Prop",
+      "MarkovUnicity.markov_pos": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → And (instLTNat.lt 0 x) (And (instLTNat.lt 0 y) (instLTNat.lt 0 z))",
+      "MarkovUnicity.markov_eq_one_iff": "∀ {x y : Nat}, Iff (MarkovUnicity.IsMarkovTriple x y 1) (And (Eq x 1) (Eq y 1))",
+      "MarkovUnicity.markov_eq_two_iff": "∀ {x y : Nat}, Iff (MarkovUnicity.IsMarkovTriple x y 2) (And (Eq x 1) (Eq y 1))",
+      "MarkovUnicity.markov_not_three": "Not (MarkovUnicity.IsMarkovNumber 3)",
+      "MarkovUnicity.markov_not_four": "Not (MarkovUnicity.IsMarkovNumber 4)",
+      "MarkovUnicity.markov_eq_five_iff": "∀ {x y : Nat}, Iff (MarkovUnicity.IsMarkovTriple x y 5) (And (Eq x 1) (Eq y 2))",
+      "MarkovUnicity.markov_ge_five_of_gt_two": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → instLTNat.lt 2 z → instLENat.le 5 z",
+      "MarkovUnicity.markov_eq_xy_cases": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     Eq x y → Or (And (Eq x 1) (And (Eq y 1) (Eq z 1))) (And (Eq x 1) (And (Eq y 1) (Eq z 2)))",
+      "MarkovUnicity.markov_eq_yz_cases": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → Eq y z → And (Eq x 1) (And (Eq y 1) (Eq z 1))",
+      "MarkovUnicity.markov_strict_of_ge_five": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 5 z → And (instLENat.le 1 x) (And (instLTNat.lt x y) (instLTNat.lt y z))",
+      "MarkovUnicity.markov_vieta_descend": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 5 z →       And (instLTNat.lt z (instHMul.hMul (instHMul.hMul 3 x) y))         (And (instLTNat.lt 0 (instHSub.hSub (instHMul.hMul (instHMul.hMul 3 x) y) z))           (And (instLTNat.lt (instHSub.hSub (instHMul.hMul (instHMul.hMul 3 x) y) z) y)             (MarkovUnicity.IsMarkovTriple (instMinNat.min x (instHSub.hSub (instHMul.hMul (instHMul.hMul 3 x) y) z))               (Nat.instMax.max x (instHSub.hSub (instHMul.hMul (instHMul.hMul 3 x) y) z)) y)))",
+      "MarkovUnicity.markov_y_ge_five_of_gt_five": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → instLTNat.lt 5 z → instLENat.le 5 y",
+      "MarkovUnicity.markov_pairwise_coprime": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → And (x.Coprime y) (And (x.Coprime z) (y.Coprime z))",
+      "MarkovUnicity.markov_not_dvd_three": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     And (Not (Nat.instDvd.dvd 3 x)) (And (Not (Nat.instDvd.dvd 3 y)) (Not (Nat.instDvd.dvd 3 z)))",
+      "MarkovUnicity.markov_number_not_dvd_three": "∀ {z : Nat}, MarkovUnicity.IsMarkovNumber z → Not (Nat.instDvd.dvd 3 z)",
+      "MarkovUnicity.markov_not_dvd_four": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     And (Not (Nat.instDvd.dvd 4 x)) (And (Not (Nat.instDvd.dvd 4 y)) (Not (Nat.instDvd.dvd 4 z)))",
+      "MarkovUnicity.markov_number_not_dvd_four": "∀ {z : Nat}, MarkovUnicity.IsMarkovNumber z → Not (Nat.instDvd.dvd 4 z)",
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     ∀ {p : Nat},       Nat.Prime p →         Ne p 2 → Or (Nat.instDvd.dvd p x) (Or (Nat.instDvd.dvd p y) (Nat.instDvd.dvd p z)) → Eq (instHMod.hMod p 4) 1",
+      "MarkovUnicity.markov_coord_mod_four": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     And (Or (Eq (instHMod.hMod x 4) 1) (Eq (instHMod.hMod x 4) 2))       (And (Or (Eq (instHMod.hMod y 4) 1) (Eq (instHMod.hMod y 4) 2))         (Or (Eq (instHMod.hMod z 4) 1) (Eq (instHMod.hMod z 4) 2)))",
+      "MarkovUnicity.markov_number_mod_four": "∀ {z : Nat}, MarkovUnicity.IsMarkovNumber z → Or (Eq (instHMod.hMod z 4) 1) (Eq (instHMod.hMod z 4) 2)",
+      "MarkovUnicity.markov_even_xy_mod_four": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z → Nat.instDvd.dvd 2 z → And (Eq (instHMod.hMod x 4) 1) (Eq (instHMod.hMod y 4) 1)",
+      "MarkovUnicity.markov_even_mod_32": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → Nat.instDvd.dvd 2 z → Eq (instHMod.hMod z 32) 2",
+      "MarkovUnicity.markov_number_even_mod_32": "∀ {z : Nat}, MarkovUnicity.IsMarkovNumber z → Nat.instDvd.dvd 2 z → Eq (instHMod.hMod z 32) 2",
+      "MarkovUnicity.oddPart2_odd_and_mul": "∀ {z : Nat},   MarkovUnicity.IsMarkovNumber z →     And (Eq (instHMod.hMod (MarkovUnicity.oddPart2 z) 2) 1)       (Eq (instHMul.hMul (ite (Eq (instHMod.hMod z 2) 0) 2 1) (MarkovUnicity.oddPart2 z)) z)",
+      "MarkovUnicity.Mat2.mul_assoc": "∀ (L M N : MarkovUnicity.Mat2), Eq ((L.mul M).mul N) (L.mul (M.mul N))",
+      "MarkovUnicity.Mat2.mul_one": "∀ (M : MarkovUnicity.Mat2), Eq (M.mul MarkovUnicity.Mat2.one) M",
+      "MarkovUnicity.Mat2.one_mul": "∀ (M : MarkovUnicity.Mat2), Eq (MarkovUnicity.Mat2.one.mul M) M",
+      "MarkovUnicity.Mat2.isSL2_mul": "∀ {M N : MarkovUnicity.Mat2}, M.IsSL2 → N.IsSL2 → (M.mul N).IsSL2",
+      "MarkovUnicity.evalWord_append": "∀ (w₁ w₂ : List Bool),   Eq (MarkovUnicity.evalWord (instHAppendOfAppend.hAppend w₁ w₂))     ((MarkovUnicity.evalWord w₁).mul (MarkovUnicity.evalWord w₂))",
+      "MarkovUnicity.evalWord_nonempty_pos": "∀ {w : List Bool},   Ne w List.nil →     And (instLTNat.lt 0 (MarkovUnicity.evalWord w).a)       (And (instLTNat.lt 0 (MarkovUnicity.evalWord w).b)         (And (instLTNat.lt 0 (MarkovUnicity.evalWord w).c) (instLTNat.lt 0 (MarkovUnicity.evalWord w).d)))",
+      "MarkovUnicity.evalWord_injective": "Function.Injective MarkovUnicity.evalWord",
+      "MarkovUnicity.sbMid_sbFrom_bounds": "∀ (a b c d : Nat),   instLTNat.lt (instHMul.hMul b c) (instHMul.hMul a d) →     ∀ (ps : List Bool),       have m :=         MarkovUnicity.sbMid (MarkovUnicity.sbFrom { fst := { fst := a, snd := b }, snd := { fst := c, snd := d } } ps);       And (instLTNat.lt (instHMul.hMul b m.fst) (instHMul.hMul a m.snd))         (instLTNat.lt (instHMul.hMul m.snd c) (instHMul.hMul m.fst d))",
+      "MarkovUnicity.sbMid_sbFrom_injective": "∀ (a b c d : Nat),   instLTNat.lt (instHMul.hMul b c) (instHMul.hMul a d) →     Function.Injective fun ps =>       MarkovUnicity.sbMid (MarkovUnicity.sbFrom { fst := { fst := a, snd := b }, snd := { fst := c, snd := d } } ps)",
+      "MarkovUnicity.abelianize_append": "∀ (w₁ w₂ : List Bool),   Eq (MarkovUnicity.abelianize (instHAppendOfAppend.hAppend w₁ w₂))     { fst := instHAdd.hAdd (MarkovUnicity.abelianize w₁).fst (MarkovUnicity.abelianize w₂).fst,       snd := instHAdd.hAdd (MarkovUnicity.abelianize w₁).snd (MarkovUnicity.abelianize w₂).snd }",
+      "MarkovUnicity.cohnFrom_append": "∀ (L R : MarkovUnicity.Mat2) (ps qs : List Bool),   Eq (MarkovUnicity.cohnFrom L R (instHAppendOfAppend.hAppend ps qs))     (MarkovUnicity.cohnFrom (MarkovUnicity.cohnFrom L R ps).fst (MarkovUnicity.cohnFrom L R ps).snd qs)",
+      "MarkovUnicity.evalWord_wordFrom": "∀ (wL wR ps : List Bool),   MarkovUnicity.evalWord_wordFrom.match_1 (fun x => Prop) (MarkovUnicity.wordFrom wL wR ps) fun uL uR =>     Eq { fst := MarkovUnicity.evalWord uL, snd := MarkovUnicity.evalWord uR }       (MarkovUnicity.cohnFrom (MarkovUnicity.evalWord wL) (MarkovUnicity.evalWord wR) ps)",
+      "MarkovUnicity.abelianize_wordFrom": "∀ (wL wR ps : List Bool),   MarkovUnicity.evalWord_wordFrom.match_1 (fun x => Prop) (MarkovUnicity.wordFrom wL wR ps) fun uL uR =>     Eq { fst := MarkovUnicity.abelianize uL, snd := MarkovUnicity.abelianize uR }       (MarkovUnicity.sbFrom { fst := MarkovUnicity.abelianize wL, snd := MarkovUnicity.abelianize wR } ps)",
+      "MarkovUnicity.CohnInv": "MarkovUnicity.Mat2 → MarkovUnicity.Mat2 → Prop",
+      "MarkovUnicity.cohnInv_base": "MarkovUnicity.CohnInv MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB",
+      "MarkovUnicity.cohn_middle_relations": "∀ {L R : MarkovUnicity.Mat2},   MarkovUnicity.CohnInv L R →     have M := L.mul R;     And M.IsSL2       (And (Eq (instHMul.hMul L.d M.b) (instHAdd.hAdd (instHMul.hMul L.b M.d) R.b))         (And (Eq (instHMul.hMul M.d R.b) (instHAdd.hAdd (instHMul.hMul R.d M.b) L.b))           (And (instLTNat.lt M.b (instHMul.hMul 2 M.d))             (And (instLTNat.lt (instHMul.hMul 2 M.d) (instHMul.hMul 2 M.b))               (And (Eq (instHAdd.hAdd (L.mul M).b R.b) (instHMul.hMul (instHMul.hMul 3 L.b) M.b))                 (Eq (instHAdd.hAdd (M.mul R).b L.b) (instHMul.hMul (instHMul.hMul 3 R.b) M.b)))))))",
+      "MarkovUnicity.cohnInv_left": "∀ {L R : MarkovUnicity.Mat2}, MarkovUnicity.CohnInv L R → MarkovUnicity.CohnInv L (L.mul R)",
+      "MarkovUnicity.cohnInv_right": "∀ {L R : MarkovUnicity.Mat2}, MarkovUnicity.CohnInv L R → MarkovUnicity.CohnInv (L.mul R) R",
+      "MarkovUnicity.cohnFrom_inv": "∀ (ps : List Bool),   MarkovUnicity.cohnFrom_inv.match_1 (fun x => Prop)     (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps) fun L R => MarkovUnicity.CohnInv L R",
+      "MarkovUnicity.markov_exists_cohn": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 5 z →       Exists fun ps =>         MarkovUnicity.cohnFrom_inv.match_1 (fun x => Prop)           (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps) fun L R =>           And (Eq (L.mul R).b z) (Or (And (Eq L.b x) (Eq R.b y)) (And (Eq L.b y) (Eq R.b x)))",
+      "MarkovUnicity.cohn_middle_injective": "∀ {ps₁ ps₂ : List Bool},   Eq       ((MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).fst.mul         (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).snd)       ((MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).fst.mul         (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).snd) →     Eq ps₁ ps₂",
+      "MarkovUnicity.cohn_node_charRoot": "∀ {ps : List Bool},   MarkovUnicity.cohnFrom_inv.match_1 (fun x => Prop)     (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps) fun L R =>     have M := L.mul R;     have u := instHSub.hSub M.b M.d;     And (instLTNat.lt 0 (instHMul.hMul 2 u))       (And (instLTNat.lt (instHMul.hMul 2 u) M.b)         (And (M.b.ModEq (instHAdd.hAdd (instHPow.hPow u 2) 1) 0) (M.b.ModEq R.b (instHMul.hMul u L.b))))",
+      "MarkovUnicity.markov_exists_charRoot": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z → instLENat.le 5 z → Exists fun u => MarkovUnicity.IsCharRoot x y z u",
+      "MarkovUnicity.markov_charRoot_unique": "∀ {x y z u₁ u₂ : Nat},   MarkovUnicity.IsMarkovTriple x y z → MarkovUnicity.IsCharRoot x y z u₁ → MarkovUnicity.IsCharRoot x y z u₂ → Eq u₁ u₂",
+      "MarkovUnicity.markov_triple_unique_of_charRoot": "∀ {x₁ y₁ x₂ y₂ z u : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       instLENat.le 5 z →         MarkovUnicity.IsCharRoot x₁ y₁ z u → MarkovUnicity.IsCharRoot x₂ y₂ z u → And (Eq x₁ x₂) (Eq y₁ y₂)",
+      "MarkovUnicity.dvd_gcd_mul_gcd_of_dvd_mul": "∀ {z a b : Nat}, Nat.instDvd.dvd z (instHMul.hMul a b) → Nat.instDvd.dvd z (instHMul.hMul (z.gcd a) (z.gcd b))",
+      "MarkovUnicity.markov_collision_unitary_split": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         And (instLENat.le 5 z)           (Exists fun u₁ =>             Exists fun u₂ =>               And (MarkovUnicity.IsCharRoot x₁ y₁ z u₁)                 (And (MarkovUnicity.IsCharRoot x₂ y₂ z u₂)                   (And (Ne u₁ u₂)                     (have zt := MarkovUnicity.oddPart2 z;                     have R := zt.gcd (instHSub.hSub u₁.cast u₂.cast).natAbs;                     have S := zt.gcd (instHAdd.hAdd u₁ u₂);                     And (Eq (instHMul.hMul R S) zt) (And (R.Coprime S) (And (instLTNat.lt 1 R) (instLTNat.lt 1 S)))))))",
+      "MarkovUnicity.no_nontrivial_coprime_split_prime_pow": "∀ {p k R S : Nat},   Nat.Prime p → Eq (instHMul.hMul R S) (instHPow.hPow p k) → R.Coprime S → instLTNat.lt 1 R → instLTNat.lt 1 S → False",
+      "MarkovUnicity.markov_unique_prime_pow": "∀ {p k : Nat}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (instHPow.hPow p k)",
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": "∀ {p k : Nat}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (instHMul.hMul 2 (instHPow.hPow p k))",
+      "MarkovUnicity.omegaNorm": "Int → Int → Int → Int",
+      "MarkovUnicity.omegaNorm_mul": "∀ (z a₁ b₁ a₂ b₂ : Int),   Eq     (MarkovUnicity.omegaNorm z (instHSub.hSub (instHMul.hMul a₁ a₂) (instHMul.hMul b₁ b₂))       (instHSub.hSub (instHAdd.hAdd (instHMul.hMul a₁ b₂) (instHMul.hMul a₂ b₁))         (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) b₁) b₂)))     (instHMul.hMul (MarkovUnicity.omegaNorm z a₁ b₁) (MarkovUnicity.omegaNorm z a₂ b₂))",
+      "MarkovUnicity.markov_hensel_quad": "∀ {a b z : Nat} {b_inv : Int},   Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a 2) (instHPow.hPow b 2)) (instHPow.hPow z 2))       (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 a) b) z) →     Nat.instDvd.dvd (MarkovUnicity.oddPart2 z) z →       (instHPow.hPow (MarkovUnicity.oddPart2 z).cast 2).ModEq (instHMul.hMul b.cast b_inv) 1 →         have t := instHMul.hMul a.cast b_inv;         (instHPow.hPow (MarkovUnicity.oddPart2 z).cast 2).ModEq           (instHAdd.hAdd (instHSub.hSub (instHPow.hPow t 2) (instHMul.hMul (instHMul.hMul 3 z.cast) t)) 1) 0",
+      "MarkovUnicity.exists_markov_ordered_charRoot": "∀ {x y z u : Nat},   MarkovUnicity.IsCharRoot x y z u →     Exists fun a =>       Exists fun b =>         And (Or (And (Eq a x) (Eq b y)) (And (Eq a y) (Eq b x))) (z.cast.ModEq a.cast (instHMul.hMul u.cast b.cast))",
+      "MarkovUnicity.collision_sq_congruences": "∀ {a₁ b₁ a₂ b₂ z S : Nat} {v₁ v₂ : Int},   Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a₁ 2) (instHPow.hPow b₁ 2)) (instHPow.hPow z 2))       (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 a₁) b₁) z) →     Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a₂ 2) (instHPow.hPow b₂ 2)) (instHPow.hPow z 2))         (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 a₂) b₂) z) →       b₁.Coprime z →         b₂.Coprime z →           Eq (instHMod.hMod S 2) 1 →             Nat.instDvd.dvd S z →               Int.instDvd.dvd z.cast (instHAdd.hAdd (instHPow.hPow v₁ 2) 1) →                 z.cast.ModEq a₁.cast (instHMul.hMul v₁ b₁.cast) →                   z.cast.ModEq a₂.cast (instHMul.hMul v₂ b₂.cast) →                     Int.instDvd.dvd S.cast (instHAdd.hAdd v₁ v₂) →                       And                         (Int.instDvd.dvd (instHPow.hPow S.cast 2)                           (instHSub.hSub (instHAdd.hAdd (instHMul.hMul a₁.cast b₂.cast) (instHMul.hMul a₂.cast b₁.cast))                             (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z.cast) b₁.cast) b₂.cast)))                         (Int.instDvd.dvd (instHPow.hPow S.cast 2)                           (instHSub.hSub (instHMul.hMul a₁.cast a₂.cast) (instHMul.hMul b₁.cast b₂.cast)))",
+      "MarkovUnicity.collision_reduced_norm": "∀ {a₁ b₁ a₂ b₂ z R S : Nat} {v₁ v₂ : Int},   instLTNat.lt 0 a₁ →     instLTNat.lt 0 b₁ →       instLTNat.lt 0 a₂ →         instLTNat.lt 0 b₂ →           instLTNat.lt a₁ z →             instLTNat.lt b₁ z →               instLTNat.lt a₂ z →                 instLTNat.lt b₂ z →                   Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a₁ 2) (instHPow.hPow b₁ 2)) (instHPow.hPow z 2))                       (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 a₁) b₁) z) →                     Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a₂ 2) (instHPow.hPow b₂ 2)) (instHPow.hPow z 2))                         (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 a₂) b₂) z) →                       a₁.Coprime b₁ →                         a₂.Coprime b₂ →                           b₁.Coprime z →                             b₂.Coprime z →                               Or (Ne a₁ b₂) (Ne b₁ a₂) →                                 And (Eq (instHMod.hMod (MarkovUnicity.oddPart2 z) 2) 1)                                     (Eq (instHMul.hMul (ite (Eq (instHMod.hMod z 2) 0) 2 1) (MarkovUnicity.oddPart2 z))                                       z) →                                   (Nat.instDvd.dvd 2 z →                                       And (Eq (instHMod.hMod a₁ 4) 1)                                         (And (Eq (instHMod.hMod b₁ 4) 1)                                           (And (Eq (instHMod.hMod a₂ 4) 1)                                             (And (Eq (instHMod.hMod b₂ 4) 1) (Eq (instHMod.hMod z 32) 2))))) →                                     Eq (instHMul.hMul R S) (MarkovUnicity.oddPart2 z) →                                       instLTNat.lt 1 S →                                         Int.instDvd.dvd z.cast (instHAdd.hAdd (instHPow.hPow v₁ 2) 1) →                                           z.cast.ModEq a₁.cast (instHMul.hMul v₁ b₁.cast) →                                             z.cast.ModEq a₂.cast (instHMul.hMul v₂ b₂.cast) →                                               Int.instDvd.dvd S.cast (instHAdd.hAdd v₁ v₂) →                                                 Exists fun U =>                                                   Exists fun W =>                                                     And                                                       (Eq (MarkovUnicity.omegaNorm z.cast U W) (instHPow.hPow R.cast 4))                                                       (And (Ne U 0)                                                         (And (Ne W 0)                                                           (Not                                                             (And (Int.instDvd.dvd (instHPow.hPow R.cast 2) U)                                                               (Int.instDvd.dvd (instHPow.hPow R.cast 2) W)))))",
+      "MarkovUnicity.omegaNorm_vieta_descent": "∀ {z R : Nat} {U W : Int},   instLENat.le 1 R →     Eq (MarkovUnicity.omegaNorm z.cast U W) (instHPow.hPow R.cast 4) →       Ne U 0 →         Ne W 0 →           Not (And (Int.instDvd.dvd (instHPow.hPow R.cast 2) U) (Int.instDvd.dvd (instHPow.hPow R.cast 2) W)) →             Exists fun X₀ =>               Exists fun r =>                 And (instLENat.le 1 X₀)                   (And (instLENat.le 1 r)                     (Eq (instHPow.hPow R 4)                       (instHAdd.hAdd                         (instHAdd.hAdd (instHPow.hPow X₀ 2) (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) r) X₀))                         (instHPow.hPow r 2))))",
+      "MarkovUnicity.markov_collision_vieta_quadratic": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         And (instLENat.le 5 z)           (Exists fun u₁ =>             Exists fun u₂ =>               And (MarkovUnicity.IsCharRoot x₁ y₁ z u₁)                 (And (MarkovUnicity.IsCharRoot x₂ y₂ z u₂)                   (And (Ne u₁ u₂)                     (have zt := MarkovUnicity.oddPart2 z;                     have R := zt.gcd (instHSub.hSub u₁.cast u₂.cast).natAbs;                     have S := zt.gcd (instHAdd.hAdd u₁ u₂);                     And (Eq (instHMul.hMul R S) zt)                       (And (R.Coprime S)                         (And (instLTNat.lt 1 R)                           (And (instLTNat.lt 1 S)                             (And                               (Exists fun X₁ =>                                 Exists fun r₁ =>                                   And (instLENat.le 1 X₁)                                     (And (instLENat.le 1 r₁)                                       (Eq (instHPow.hPow R 4)                                         (instHAdd.hAdd                                           (instHAdd.hAdd (instHPow.hPow X₁ 2)                                             (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) r₁) X₁))                                           (instHPow.hPow r₁ 2)))))                               (Exists fun X₂ =>                                 Exists fun r₂ =>                                   And (instLENat.le 1 X₂)                                     (And (instLENat.le 1 r₂)                                       (Eq (instHPow.hPow S 4)                                         (instHAdd.hAdd                                           (instHAdd.hAdd (instHPow.hPow X₂ 2)                                             (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) r₂) X₂))                                           (instHPow.hPow r₂ 2)))))))))))))",
+      "MarkovUnicity.pow_four_mod_48_of_coprime_six": "∀ {R : Nat}, Not (Nat.instDvd.dvd 2 R) → Not (Nat.instDvd.dvd 3 R) → Eq (instHMod.hMod (instHPow.hPow R 4) 48) 1",
+      "MarkovUnicity.markov_odd_mod_48_admissible": "∀ {z : Nat},   MarkovUnicity.IsMarkovNumber z →     Eq (instHMod.hMod z 2) 1 →       Or (Eq (instHMod.hMod z 48) 1)         (Or (Eq (instHMod.hMod z 48) 5)           (Or (Eq (instHMod.hMod z 48) 13)             (Or (Eq (instHMod.hMod z 48) 17)               (Or (Eq (instHMod.hMod z 48) 25)                 (Or (Eq (instHMod.hMod z 48) 29) (Or (Eq (instHMod.hMod z 48) 37) (Eq (instHMod.hMod z 48) 41)))))))",
+      "MarkovUnicity.markov_even_mod_96_admissible": "∀ {z : Nat},   MarkovUnicity.IsMarkovNumber z →     Eq (instHMod.hMod z 2) 0 → Or (Eq (instHMod.hMod z 96) 2) (Eq (instHMod.hMod z 96) 34)",
+      "MarkovUnicity.mod48_quad_lower_bound": "∀ {z X₀ r A B : Nat},   instLENat.le 1 z →     instLENat.le 1 X₀ →       instLENat.le 1 r →         instLENat.le A 90 →           instLENat.le B 901 →             Eq (MarkovUnicity.checkMod48Range (instHMod.hMod z 48) A B) Bool.true →               Eq                   (instHMod.hMod                     (instHAdd.hAdd                       (instHAdd.hAdd (instHPow.hPow X₀ 2) (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) r) X₀))                       (instHPow.hPow r 2))                     48)                   1 →                 instLENat.le (instHAdd.hAdd (instHMul.hMul A z) B)                   (instHAdd.hAdd                     (instHAdd.hAdd (instHPow.hPow X₀ 2) (instHMul.hMul (instHMul.hMul (instHMul.hMul 3 z) r) X₀))                     (instHPow.hPow r 2))",
+      "MarkovUnicity.theorem1_odd_residue_72_73": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Or (Eq (instHMod.hMod z 48) 1)             (Or (Eq (instHMod.hMod z 48) 5) (Or (Eq (instHMod.hMod z 48) 17) (Eq (instHMod.hMod z 48) 37))) →           Exists fun R =>             Exists fun S =>               And (Eq (instHMul.hMul R S) z)                 (And (R.Coprime S)                   (And (instLTNat.lt 1 R)                     (And (instLTNat.lt 1 S)                       (instLENat.le (instHAdd.hAdd (instHMul.hMul 72 z) 73) (instHPow.hPow (instMinNat.min R S) 4)))))",
+      "MarkovUnicity.theorem1_odd_residue_63_58": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Or (Eq (instHMod.hMod z 48) 25) (Eq (instHMod.hMod z 48) 41) →           Exists fun R =>             Exists fun S =>               And (Eq (instHMul.hMul R S) z)                 (And (R.Coprime S)                   (And (instLTNat.lt 1 R)                     (And (instLTNat.lt 1 S)                       (instLENat.le (instHAdd.hAdd (instHMul.hMul 63 z) 58) (instHPow.hPow (instMinNat.min R S) 4)))))",
+      "MarkovUnicity.theorem1_odd_unitary_bound": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 1 →           Exists fun R =>             Exists fun S =>               And (Eq (instHMul.hMul R S) z)                 (And (R.Coprime S)                   (And (instLTNat.lt 1 R)                     (And (instLTNat.lt 1 S)                       (instLENat.le (instHAdd.hAdd (instHMul.hMul 27 z) 82) (instHPow.hPow (instMinNat.min R S) 4)))))",
+      "MarkovUnicity.theorem1_even_unitary_bound": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 0 →           And (Eq (instHMod.hMod z 32) 2)             (And (Or (Eq (instHMod.hMod z 96) 2) (Eq (instHMod.hMod z 96) 34))               (Exists fun R =>                 Exists fun S =>                   And (Eq (instHMul.hMul 2 (instHMul.hMul R S)) z)                     (And (R.Coprime S)                       (And (instLTNat.lt 1 R)                         (And (instLTNat.lt 1 S)                           (instLENat.le (instHAdd.hAdd (instHMul.hMul 18 z) 13)                             (instHPow.hPow (instMinNat.min R S) 4)))))))",
+      "MarkovUnicity.theorem1_unitary_collision_bounds": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         And (instLENat.le 5 z)           (Exists fun u₁ =>             Exists fun u₂ =>               And (MarkovUnicity.IsCharRoot x₁ y₁ z u₁)                 (And (MarkovUnicity.IsCharRoot x₂ y₂ z u₂)                   (And (Ne u₁ u₂)                     (have zt := MarkovUnicity.oddPart2 z;                     have R := zt.gcd (instHSub.hSub u₁.cast u₂.cast).natAbs;                     have S := zt.gcd (instHAdd.hAdd u₁ u₂);                     And (Eq (instHMul.hMul R S) zt)                       (And (R.Coprime S)                         (And (instLTNat.lt 1 R)                           (And (instLTNat.lt 1 S)                             (And                               (Eq (instHMod.hMod z 2) 1 →                                 instLENat.le (instHAdd.hAdd (instHMul.hMul 27 z) 82)                                   (instHPow.hPow (instMinNat.min R S) 4))                               (And                                 (Or (Eq (instHMod.hMod z 48) 1)                                     (Or (Eq (instHMod.hMod z 48) 5)                                       (Or (Eq (instHMod.hMod z 48) 17) (Eq (instHMod.hMod z 48) 37))) →                                   instLENat.le (instHAdd.hAdd (instHMul.hMul 72 z) 73)                                     (instHPow.hPow (instMinNat.min R S) 4))                                 (And                                   (Or (Eq (instHMod.hMod z 48) 25) (Eq (instHMod.hMod z 48) 41) →                                     instLENat.le (instHAdd.hAdd (instHMul.hMul 63 z) 58)                                       (instHPow.hPow (instMinNat.min R S) 4))                                   (Eq (instHMod.hMod z 2) 0 →                                     And (Eq (instHMod.hMod z 32) 2)                                       (And (Or (Eq (instHMod.hMod z 96) 2) (Eq (instHMod.hMod z 96) 34))                                         (And (Eq (instHMul.hMul 2 (instHMul.hMul R S)) z)                                           (instLENat.le (instHAdd.hAdd (instHMul.hMul 18 z) 13)                                             (instHPow.hPow (instMinNat.min R S) 4)))))))))))))))",
+      "MarkovUnicity.MarkovUniqueUpTo": "Nat → Prop",
+      "MarkovUnicity.MarkovUniqueUpTo10Pow300": "Prop",
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": "∀ {Zmax Cmax : Nat},   MarkovUnicity.MarkovUniqueUpTo Zmax →     instLTNat.lt (instHPow.hPow Cmax 4) (instHAdd.hAdd (instHMul.hMul 27 Zmax) 82) →       ∀ {c p k : Nat},         Nat.Prime p →           instLENat.le 1 c →             instLENat.le c Cmax →               Eq (instHMod.hMod (instHMul.hMul c (instHPow.hPow p k)) 2) 1 →                 MarkovUnicity.IsUniqueMarkov (instHMul.hMul c (instHPow.hPow p k))",
+      "MarkovUnicity.cofactor_unicity_of_bound_even": "∀ {Zmax Cmax : Nat},   MarkovUnicity.MarkovUniqueUpTo Zmax →     instLTNat.lt (instHPow.hPow Cmax 4) (instHAdd.hAdd (instHMul.hMul 18 Zmax) 13) →       ∀ {c p k : Nat},         Nat.Prime p →           instLENat.le 1 c →             instLENat.le c Cmax → MarkovUnicity.IsUniqueMarkov (instHMul.hMul (instHMul.hMul 2 c) (instHPow.hPow p k))",
+      "MarkovUnicity.corollary1_1_odd": "MarkovUnicity.MarkovUniqueUpTo10Pow300 →   ∀ {c p k : Nat},     Nat.Prime p →       Ne p 2 →         instLENat.le 1 k →           instLENat.le 1 c →             instLENat.le c (instHMul.hMul 2 (instHPow.hPow 10 75)) →               Eq (instHMod.hMod (instHMul.hMul c (instHPow.hPow p k)) 2) 1 →                 MarkovUnicity.IsUniqueMarkov (instHMul.hMul c (instHPow.hPow p k))",
+      "MarkovUnicity.corollary1_1_even": "MarkovUnicity.MarkovUniqueUpTo10Pow300 →   ∀ {c p k : Nat},     Nat.Prime p →       Ne p 2 →         instLENat.le 1 k →           instLENat.le 1 c →             instLENat.le c (instHMul.hMul 2 (instHPow.hPow 10 75)) →               MarkovUnicity.IsUniqueMarkov (instHMul.hMul (instHMul.hMul 2 c) (instHPow.hPow p k))",
+      "MarkovUnicity.IsNonFibNonPell": "Nat → Prop",
+      "MarkovUnicity.isNonFibNonPell_iff_not_isSquare": "∀ {z : Nat},   instLENat.le 1 z →     Iff (MarkovUnicity.IsNonFibNonPell z)       (And (Not (IsSquare (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow z 2)) 4)))         (Not (IsSquare (instHSub.hSub (instHMul.hMul 2 (instHPow.hPow z 2)) 1))))",
+      "MarkovUnicity.markov_y_unique_of_x_z": "∀ {x y₁ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x y₁ z → MarkovUnicity.IsMarkovTriple x y₂ z → instLENat.le 5 z → Eq y₁ y₂",
+      "MarkovUnicity.companion_identities": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 5 z →       And (instLENat.le 1 (MarkovUnicity.companionM x y z))         (And (instLTNat.lt (MarkovUnicity.companionM x y z) y)           (And             (Eq               (instHMul.hMul (instHSub.hSub (instHMul.hMul 3 z) 2)                 (instHSub.hSub (instHMul.hMul 3 (MarkovUnicity.companionM x y z)) 2))               (instHAdd.hAdd (instHPow.hPow (MarkovUnicity.companionD x y) 2) 4))             (Eq               (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 3 z) 2)                 (instHAdd.hAdd (instHMul.hMul 3 (MarkovUnicity.companionM x y z)) 2))               (instHAdd.hAdd (instHPow.hPow (MarkovUnicity.companionS x y) 2) 4))))",
+      "MarkovUnicity.markov_slope_x_eq_1": "∀ {y z : Nat},   MarkovUnicity.IsMarkovTriple 1 y z → instLENat.le 13 z → instLTNat.lt (instHMul.hMul 5 y) (instHMul.hMul 2 z)",
+      "MarkovUnicity.markov_slope_x_eq_2": "∀ {y z : Nat}, MarkovUnicity.IsMarkovTriple 2 y z → instLENat.le 13 z → instLTNat.lt (instHMul.hMul 5 y) z",
+      "MarkovUnicity.markov_z_gt_15_mul_x": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → instLENat.le 5 x → instLTNat.lt (instHMul.hMul 15 x) z",
+      "MarkovUnicity.markov_slope_x_ge_5": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → instLENat.le 5 x → instLTNat.lt (instHMul.hMul 14 y) z",
+      "MarkovUnicity.markov_slope_x_ge_6": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → instLENat.le 6 x → instLTNat.lt (instHMul.hMul 17 y) z",
+      "MarkovUnicity.markov_slope_x_ge_15": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z → instLENat.le 15 x → instLTNat.lt (instHMul.hMul 45 y) (instHMul.hMul 2 z)",
+      "MarkovUnicity.markov_x_cases": "∀ {x y z : Nat}, MarkovUnicity.IsMarkovTriple x y z → Or (Eq x 1) (Or (Eq x 2) (instLENat.le 5 x))",
+      "MarkovUnicity.theorem2_1_companion_bounds": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 13 z →       And         (Eq           (instHMul.hMul (instHSub.hSub (instHMul.hMul 3 z) 2)             (instHSub.hSub (instHMul.hMul 3 (MarkovUnicity.companionM x y z)) 2))           (instHAdd.hAdd (instHPow.hPow (MarkovUnicity.companionD x y) 2) 4))         (And (instLTNat.lt 0 (instHMul.hMul 2 (MarkovUnicity.companionD x y)))           (And (instLTNat.lt (instHMul.hMul 2 (MarkovUnicity.companionD x y)) (instHSub.hSub (instHMul.hMul 3 z) 2))             (And               (Eq                 (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 3 z) 2)                   (instHAdd.hAdd (instHMul.hMul 3 (MarkovUnicity.companionM x y z)) 2))                 (instHAdd.hAdd (instHPow.hPow (MarkovUnicity.companionS x y) 2) 4))               (And (instLTNat.lt 0 (instHMul.hMul 2 (MarkovUnicity.companionS x y)))                 (instLTNat.lt (instHMul.hMul 2 (MarkovUnicity.companionS x y))                   (instHAdd.hAdd (instHMul.hMul 3 z) 2))))))",
+      "MarkovUnicity.companionD_ne_of_collision": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       instLENat.le 5 z →         Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →           Ne (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂)",
+      "MarkovUnicity.companionS_ne_of_collision": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       instLENat.le 5 z →         Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →           Ne (MarkovUnicity.companionS x₁ y₁) (MarkovUnicity.companionS x₂ y₂)",
+      "MarkovUnicity.theorem2_2_even_sum_bridge": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 0 →           instLENat.le 34 z →             And (Nat.instDvd.dvd 4 (instHSub.hSub (instHMul.hMul 3 z) 2))               (And (Eq (instHMod.hMod (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4) 2) 1)                 (And (Nat.instDvd.dvd 2 (MarkovUnicity.companionD x₁ y₁))                   (And (Nat.instDvd.dvd 2 (MarkovUnicity.companionD x₂ y₂))                     (And                       (instLTNat.lt                         (instHMul.hMul 140                           (instHAdd.hAdd (instHDiv.hDiv (MarkovUnicity.companionD x₁ y₁) 2)                             (instHDiv.hDiv (MarkovUnicity.companionD x₂ y₂) 2)))                         (instHMul.hMul 99 z))                       (And                         (instLTNat.lt (instHMul.hMul 99 z)                           (instHMul.hMul 140 (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4)))                         (instLTNat.lt                           (instHAdd.hAdd (instHDiv.hDiv (MarkovUnicity.companionD x₁ y₁) 2)                             (instHDiv.hDiv (MarkovUnicity.companionD x₂ y₂) 2))                           (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4)))))))",
+      "MarkovUnicity.theorem2_2_odd_minus_split": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 1 →           instLENat.le 13 z →             Exists fun R =>               Exists fun S =>                 And (Eq (instHMul.hMul R S) (instHSub.hSub (instHMul.hMul 3 z) 2))                   (And (R.Coprime S)                     (And (instLTNat.lt 1 R)                       (And (instLTNat.lt 1 S)                         (instLENat.le (Nat.instMax.max R S)                           (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂))))))",
+      "MarkovUnicity.theorem2_2_even_minus_split": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 0 →           instLENat.le 34 z →             And (Nat.instDvd.dvd 4 (instHSub.hSub (instHMul.hMul 3 z) 2))               (And (Eq (instHMod.hMod (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4) 2) 1)                 (Exists fun R =>                   Exists fun S =>                     And (Eq (instHMul.hMul R S) (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4))                       (And (R.Coprime S)                         (And (instLTNat.lt 1 R)                           (And (instLTNat.lt 1 S)                             (instLENat.le (Nat.instMax.max R S)                               (instHDiv.hDiv                                 (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂))                                 2)))))))",
+      "MarkovUnicity.theorem2_2_odd_plus_split": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         Eq (instHMod.hMod z 2) 1 →           instLENat.le 13 z →             Exists fun R =>               Exists fun S =>                 And (Eq (instHMul.hMul R S) (instHAdd.hAdd (instHMul.hMul 3 z) 2))                   (And (R.Coprime S)                     (And (instLTNat.lt 1 R)                       (And (instLTNat.lt 1 S)                         (instLENat.le (Nat.instMax.max R S)                           (instHAdd.hAdd (MarkovUnicity.companionS x₁ y₁) (MarkovUnicity.companionS x₂ y₂))))))",
+      "MarkovUnicity.nonFibNonPell_x_ge_five": "∀ {x y z : Nat},   MarkovUnicity.IsMarkovTriple x y z →     instLENat.le 13 z →       MarkovUnicity.IsNonFibNonPell z →         And (instLENat.le 5 x)           (And (instLTNat.lt (instHMul.hMul 14 y) z) (instLENat.le 6 x → instLTNat.lt (instHMul.hMul 17 y) z))",
+      "MarkovUnicity.theorem2_3_minus_width_bound": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       instLENat.le 13 z →         MarkovUnicity.IsNonFibNonPell z →           And             (instLTNat.lt               (instHMul.hMul 7 (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂)))               (instHMul.hMul 3 z))             (instLTNat.lt               (instHMul.hMul 5 (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂)))               (instHSub.hSub (instHMul.hMul 3 z) 2))",
+      "MarkovUnicity.theorem2_3_plus_width_bound": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         instLENat.le 459 z →           MarkovUnicity.IsNonFibNonPell z →             instLTNat.lt               (instHMul.hMul 5 (instHAdd.hAdd (MarkovUnicity.companionS x₁ y₁) (MarkovUnicity.companionS x₂ y₂)))               (instHAdd.hAdd (instHMul.hMul 3 z) 2)",
+      "MarkovUnicity.theorem2_2_companion_splits": "∀ {x₁ y₁ x₂ y₂ z : Nat},   MarkovUnicity.IsMarkovTriple x₁ y₁ z →     MarkovUnicity.IsMarkovTriple x₂ y₂ z →       Ne { fst := x₁, snd := y₁ } { fst := x₂, snd := y₂ } →         And (instLENat.le 13 z)           (And (Ne (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂))             (And (Ne (MarkovUnicity.companionS x₁ y₁) (MarkovUnicity.companionS x₂ y₂))               (And                 (Eq (instHMod.hMod z 2) 1 →                   And                     (Exists fun R =>                       Exists fun S =>                         And (Eq (instHMul.hMul R S) (instHSub.hSub (instHMul.hMul 3 z) 2))                           (And (R.Coprime S)                             (And (instLTNat.lt 1 R)                               (And (instLTNat.lt 1 S)                                 (instLENat.le (Nat.instMax.max R S)                                   (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁) (MarkovUnicity.companionD x₂ y₂)))))))                     (Exists fun R =>                       Exists fun S =>                         And (Eq (instHMul.hMul R S) (instHAdd.hAdd (instHMul.hMul 3 z) 2))                           (And (R.Coprime S)                             (And (instLTNat.lt 1 R)                               (And (instLTNat.lt 1 S)                                 (instLENat.le (Nat.instMax.max R S)                                   (instHAdd.hAdd (MarkovUnicity.companionS x₁ y₁)                                     (MarkovUnicity.companionS x₂ y₂))))))))                 (And                   (Eq (instHMod.hMod z 2) 0 →                     And (instLENat.le 34 z)                       (And (Nat.instDvd.dvd 4 (instHSub.hSub (instHMul.hMul 3 z) 2))                         (And (Eq (instHMod.hMod (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4) 2) 1)                           (And (Nat.instDvd.dvd 2 (MarkovUnicity.companionD x₁ y₁))                             (And (Nat.instDvd.dvd 2 (MarkovUnicity.companionD x₂ y₂))                               (And                                 (instLTNat.lt                                   (instHMul.hMul 140                                     (instHAdd.hAdd (instHDiv.hDiv (MarkovUnicity.companionD x₁ y₁) 2)                                       (instHDiv.hDiv (MarkovUnicity.companionD x₂ y₂) 2)))                                   (instHMul.hMul 99 z))                                 (And                                   (instLTNat.lt (instHMul.hMul 99 z)                                     (instHMul.hMul 140 (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4)))                                   (Exists fun R =>                                     Exists fun S =>                                       And                                         (Eq (instHMul.hMul R S) (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 z) 2) 4))                                         (And (R.Coprime S)                                           (And (instLTNat.lt 1 R)                                             (And (instLTNat.lt 1 S)                                               (instLENat.le (Nat.instMax.max R S)                                                 (instHDiv.hDiv                                                   (instHAdd.hAdd (MarkovUnicity.companionD x₁ y₁)                                                     (MarkovUnicity.companionD x₂ y₂))                                                   2)))))))))))))                   (instLENat.le 459 z →                     MarkovUnicity.IsNonFibNonPell z →                       instLTNat.lt                         (instHMul.hMul 5                           (instHAdd.hAdd (MarkovUnicity.companionS x₁ y₁) (MarkovUnicity.companionS x₂ y₂)))                         (instHAdd.hAdd (instHMul.hMul 3 z) 2))))))",
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": "∀ {z q e : Nat},   instLENat.le 13 z →     Eq (instHMod.hMod z 2) 1 →       MarkovUnicity.IsNonFibNonPell z →         Nat.Prime q →           Ne q 2 →             instLENat.le 1 e →               Eq (instHSub.hSub (instHMul.hMul 3 z) 2) (instHMul.hMul 5 (instHPow.hPow q e)) →                 MarkovUnicity.IsUniqueMarkov z",
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": "∀ {z q e : Nat},   instLENat.le 459 z →     Eq (instHMod.hMod z 2) 1 →       MarkovUnicity.IsNonFibNonPell z →         Nat.Prime q →           Ne q 2 →             instLENat.le 1 e →               Eq (instHAdd.hAdd (instHMul.hMul 3 z) 2) (instHMul.hMul 5 (instHPow.hPow q e)) →                 MarkovUnicity.IsUniqueMarkov z",
+      "MarkovUnicity.witness_14701_theorem2_3": "And (MarkovUnicity.IsMarkovTriple 29 169 14701)   (And (MarkovUnicity.IsNonFibNonPell 14701) (MarkovUnicity.IsUniqueMarkov 14701))",
+      "MarkovUnicity.witness_1325_triple_escapee": "And (MarkovUnicity.IsMarkovTriple 13 34 1325)   (And (And (Eq 1325 (instHMul.hMul (instHPow.hPow 5 2) 53)) (And (Nat.Prime 5) (Nat.Prime 53)))     (And (And (Eq (instHSub.hSub (instHMul.hMul 3 1325) 2) (instHMul.hMul 29 137)) (And (Nat.Prime 29) (Nat.Prime 137)))       (And (Eq (instHAdd.hAdd (instHMul.hMul 3 1325) 2) (instHMul.hMul 41 97)) (And (Nat.Prime 41) (Nat.Prime 97)))))",
+      "MarkovUnicity.IsGenMarkov": "Int → Int → Int → Int → Int → Prop",
+      "MarkovUnicity.IsPosOrderedGenMarkov": "Int → Int → Int → Int → Int → Prop",
+      "MarkovUnicity.IsStrictGenMarkov": "Int → Int → Int → Int → Int → Prop",
+      "MarkovUnicity.genMarkov_rescale_iff": "∀ {a : Int},   Ne a 0 →     ∀ (b x y z : Int),       Iff (MarkovUnicity.IsGenMarkov a b x y z)         (MarkovUnicity.IsGenMarkov 1 (instHMul.hMul (instHPow.hPow a 2) b) (instHMul.hMul a x) (instHMul.hMul a y)           (instHMul.hMul a z))",
+      "MarkovUnicity.genMarkov_flip_x": "∀ {a b x y z : Int},   MarkovUnicity.IsGenMarkov a b x y z →     MarkovUnicity.IsGenMarkov a b (instHSub.hSub (instHMul.hMul (instHMul.hMul a y) z) x) y z",
+      "MarkovUnicity.genMarkov_flip_y": "∀ {a b x y z : Int},   MarkovUnicity.IsGenMarkov a b x y z →     MarkovUnicity.IsGenMarkov a b x (instHSub.hSub (instHMul.hMul (instHMul.hMul a x) z) y) z",
+      "MarkovUnicity.genMarkov_flip_z": "∀ {a b x y z : Int},   MarkovUnicity.IsGenMarkov a b x y z →     MarkovUnicity.IsGenMarkov a b x y (instHSub.hSub (instHMul.hMul (instHMul.hMul a x) y) z)",
+      "MarkovUnicity.sortTriple_ordered": "∀ (u v w : Int),   have t := MarkovUnicity.sortTriple u v w;   And (Int.instLEInt.le t.fst t.snd.fst) (Int.instLEInt.le t.snd.fst t.snd.snd)",
+      "MarkovUnicity.sortTriple_sum": "∀ (u v w : Int),   have t := MarkovUnicity.sortTriple u v w;   Eq (instHAdd.hAdd (instHAdd.hAdd t.fst t.snd.fst) t.snd.snd) (instHAdd.hAdd (instHAdd.hAdd u v) w)",
+      "MarkovUnicity.sortTriple_pos": "∀ {u v w : Int},   Int.instLEInt.le 1 u →     Int.instLEInt.le 1 v → Int.instLEInt.le 1 w → Int.instLEInt.le 1 (MarkovUnicity.sortTriple u v w).fst",
+      "MarkovUnicity.sortTriple_genMarkov": "∀ {a b u v w : Int},   MarkovUnicity.IsGenMarkov a b u v w →     have t := MarkovUnicity.sortTriple u v w;     MarkovUnicity.IsGenMarkov a b t.fst t.snd.fst t.snd.snd",
+      "MarkovUnicity.sortTriple_of_le": "∀ {u v w : Int},   Int.instLEInt.le u v →     Int.instLEInt.le v w → Eq (MarkovUnicity.sortTriple u v w) { fst := u, snd := { fst := v, snd := w } }",
+      "MarkovUnicity.sortTriple_rot_right": "∀ {u v w : Int},   Int.instLEInt.le w u →     Int.instLEInt.le u v → Eq (MarkovUnicity.sortTriple u v w) { fst := w, snd := { fst := u, snd := v } }",
+      "MarkovUnicity.vietaDescendStep_preserves": "∀ {a b : Int} {t₁ t₂ : Prod Int (Prod Int Int)},   MarkovUnicity.IsPosOrderedGenMarkov a b t₁.fst t₁.snd.fst t₁.snd.snd →     MarkovUnicity.VietaDescendStep a t₁ t₂ → MarkovUnicity.IsPosOrderedGenMarkov a b t₂.fst t₂.snd.fst t₂.snd.snd",
+      "MarkovUnicity.vietaDescends_preserves": "∀ {a b : Int} {t₁ t₂ : Prod Int (Prod Int Int)},   MarkovUnicity.IsPosOrderedGenMarkov a b t₁.fst t₁.snd.fst t₁.snd.snd →     MarkovUnicity.VietaDescends a t₁ t₂ → MarkovUnicity.IsPosOrderedGenMarkov a b t₂.fst t₂.snd.fst t₂.snd.snd",
+      "MarkovUnicity.chebV_ge_two_and_lt_succ": "∀ (n : Nat),   And (Int.instLEInt.le 2 (MarkovUnicity.chebV n))     (Int.instLTInt.lt (MarkovUnicity.chebV n) (MarkovUnicity.chebV (instHAdd.hAdd n 1)))",
+      "MarkovUnicity.chebV_strictMono": "StrictMono MarkovUnicity.chebV",
+      "MarkovUnicity.chebV_mul": "∀ (a d : Nat),   Eq (instHMul.hMul (MarkovUnicity.chebV a) (MarkovUnicity.chebV (instHAdd.hAdd a d)))     (instHAdd.hAdd (MarkovUnicity.chebV (instHAdd.hAdd (instHMul.hMul 2 a) d)) (MarkovUnicity.chebV d))",
+      "MarkovUnicity.chebV_genMarkov": "∀ (j m : Nat),   MarkovUnicity.IsGenMarkov 1 4 (MarkovUnicity.chebV j) (MarkovUnicity.chebV m)     (MarkovUnicity.chebV (instHAdd.hAdd j m))",
+      "MarkovUnicity.theorem3_1_chebyshev_strict": "∀ {n j : Nat},   instLENat.le 1 j →     instLTNat.lt (instHMul.hMul 2 j) n →       MarkovUnicity.IsStrictGenMarkov 1 4 (MarkovUnicity.chebV j) (MarkovUnicity.chebV (instHSub.hSub n j))         (MarkovUnicity.chebV n)",
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": "∀ {n : Nat},   instLENat.le 5 n →     have sols :=       Finset.image         (fun j =>           { fst := MarkovUnicity.chebV j,             snd := { fst := MarkovUnicity.chebV (instHSub.hSub n j), snd := MarkovUnicity.chebV n } })         (Finset.Icc 1 (instHDiv.hDiv (instHSub.hSub n 1) 2));     And (Eq sols.card (instHDiv.hDiv (instHSub.hSub n 1) 2))       (∀ (t : Prod Int (Prod Int Int)),         SetLike.instMembership.mem sols t →           And (Eq t.snd.snd (MarkovUnicity.chebV n)) (MarkovUnicity.IsStrictGenMarkov 1 4 t.fst t.snd.fst t.snd.snd))",
+      "MarkovUnicity.theorem3_1_single_tree_123": "And (Eq (MarkovUnicity.chebV 5) 123)   (And (MarkovUnicity.IsStrictGenMarkov 1 4 3 47 123)     (And (MarkovUnicity.IsStrictGenMarkov 1 4 7 18 123)       (And (Ne { fst := 3, snd := { fst := 47, snd := 123 } } { fst := 7, snd := { fst := 18, snd := 123 } })         (And           (MarkovUnicity.VietaDescends 1 { fst := 3, snd := { fst := 47, snd := 123 } }             { fst := 2, snd := { fst := 3, snd := 3 } })           (And             (MarkovUnicity.VietaDescends 1 { fst := 7, snd := { fst := 18, snd := 123 } }               { fst := 2, snd := { fst := 3, snd := 3 } })             (MarkovUnicity.IsVietaRoot 1 { fst := 2, snd := { fst := 3, snd := 3 } }))))))",
+      "MarkovUnicity.theorem3_2_parabolic_family": "∀ {m y : Int},   Int.instLEInt.le 1 m →     Int.instLEInt.le (instHAdd.hAdd m 3) y →       have z := instHSub.hSub (instHMul.hMul y (instHAdd.hAdd y m)) 2;       And (MarkovUnicity.IsStrictGenMarkov 1 (instHAdd.hAdd 4 (instHPow.hPow m 2)) 2 (instHSub.hSub z m) z)         (And (MarkovUnicity.IsStrictGenMarkov 1 (instHAdd.hAdd 4 (instHPow.hPow m 2)) y (instHAdd.hAdd y m) z)           (Ne { fst := 2, snd := { fst := instHSub.hSub z m, snd := z } }             { fst := y, snd := { fst := instHAdd.hAdd y m, snd := z } }))",
+      "MarkovUnicity.theorem3_2_b5_single_root": "∀ {y : Int},   Int.instLEInt.le 4 y →     have z := instHSub.hSub (instHMul.hMul y (instHAdd.hAdd y 1)) 2;     And (MarkovUnicity.IsStrictGenMarkov 1 5 2 (instHSub.hSub z 1) z)       (And (MarkovUnicity.IsStrictGenMarkov 1 5 y (instHAdd.hAdd y 1) z)         (And           (Ne { fst := 2, snd := { fst := instHSub.hSub z 1, snd := z } }             { fst := y, snd := { fst := instHAdd.hAdd y 1, snd := z } })           (And             (MarkovUnicity.VietaDescends 1 { fst := 2, snd := { fst := instHSub.hSub z 1, snd := z } }               { fst := 1, snd := { fst := 2, snd := 2 } })             (And               (MarkovUnicity.VietaDescends 1 { fst := y, snd := { fst := instHAdd.hAdd y 1, snd := z } }                 { fst := 1, snd := { fst := 2, snd := 2 } })               (MarkovUnicity.IsVietaRoot 1 { fst := 1, snd := { fst := 2, snd := 2 } })))))",
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": "∀ {x y z : Int},   MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z →     MarkovUnicity.IsVietaRoot 1 { fst := x, snd := { fst := y, snd := z } } → And (Eq x 1) (And (Eq y 2) (Eq z 2))",
+      "MarkovUnicity.theorem3_2_b5_all_descend": "∀ {x y z : Int},   MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z →     MarkovUnicity.VietaDescends 1 { fst := x, snd := { fst := y, snd := z } }       { fst := 1, snd := { fst := 2, snd := 2 } }",
+      "MarkovUnicity.zA3": "Nat → Int",
+      "MarkovUnicity.bA3": "Nat → Int",
+      "MarkovUnicity.zA3_six_mul": "∀ (n : Nat),   have k := instHAdd.hAdd (instHMul.hMul 6 n.cast) 1;   Eq (instHMul.hMul 6 (MarkovUnicity.zA3 n))     (instHAdd.hAdd       (instHAdd.hAdd         (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow k 4) (instHMul.hMul 2 (instHPow.hPow k 3)))           (instHMul.hMul 3 (instHPow.hPow k 2)))         (instHMul.hMul 2 k))       4)",
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": "∀ {n : Nat},   instLENat.le 1 n →     have k := instHAdd.hAdd (instHMul.hMul 6 n.cast) 1;     And       (MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) 1 (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow k 2) k) 2)         (MarkovUnicity.zA3 n))       (And (MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) k (instHAdd.hAdd k 1) (MarkovUnicity.zA3 n))         (And           (Ne             { fst := 1,               snd := { fst := instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow k 2) k) 2, snd := MarkovUnicity.zA3 n } }             { fst := k, snd := { fst := instHAdd.hAdd k 1, snd := MarkovUnicity.zA3 n } })           (And             (Eq ((Int.gcd 1 (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow k 2) k) 2)).cast.gcd (MarkovUnicity.zA3 n)) 1)             (Eq ((k.gcd (instHAdd.hAdd k 1)).cast.gcd (MarkovUnicity.zA3 n)) 1))))",
+      "MarkovUnicity.theorem3_3_bA3_pos": "∀ {n : Nat}, instLENat.le 1 n → Int.instLTInt.lt 0 (MarkovUnicity.bA3 n)",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": "And (MarkovUnicity.IsStrictGenMarkov 3 (-30) 1 128 335)   (And (MarkovUnicity.IsStrictGenMarkov 3 (-30) 7 16 335)     (And (Ne { fst := 1, snd := { fst := 128, snd := 335 } } { fst := 7, snd := { fst := 16, snd := 335 } })       (And         (MarkovUnicity.VietaDescends 3 { fst := 1, snd := { fst := 128, snd := 335 } }           { fst := 1, snd := { fst := 5, snd := 7 } })         (And           (MarkovUnicity.VietaDescends 3 { fst := 7, snd := { fst := 16, snd := 335 } }             { fst := 1, snd := { fst := 5, snd := 7 } })           (MarkovUnicity.IsVietaRoot 3 { fst := 1, snd := { fst := 5, snd := 7 } })))))",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": "And (MarkovUnicity.IsStrictGenMarkov 3 (-132) 2 133 775)   (And (MarkovUnicity.IsStrictGenMarkov 3 (-132) 7 37 775)     (And (Ne { fst := 2, snd := { fst := 133, snd := 775 } } { fst := 7, snd := { fst := 37, snd := 775 } })       (And         (MarkovUnicity.VietaDescends 3 { fst := 2, snd := { fst := 133, snd := 775 } }           { fst := 2, snd := { fst := 5, snd := 7 } })         (And           (MarkovUnicity.VietaDescends 3 { fst := 7, snd := { fst := 37, snd := 775 } }             { fst := 2, snd := { fst := 5, snd := 7 } })           (MarkovUnicity.IsVietaRoot 3 { fst := 2, snd := { fst := 5, snd := 7 } })))))",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": "And (MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 331 10619 10544656)   (And (MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 11 319829 10544656)     (And       (Ne { fst := 331, snd := { fst := 10619, snd := 10544656 } }         { fst := 11, snd := { fst := 319829, snd := 10544656 } })       (And         (MarkovUnicity.VietaDescends 3 { fst := 331, snd := { fst := 10619, snd := 10544656 } }           { fst := 11, snd := { fst := 304, snd := 331 } })         (And           (MarkovUnicity.VietaDescends 3 { fst := 11, snd := { fst := 319829, snd := 10544656 } }             { fst := 11, snd := { fst := 304, snd := 331 } })           (MarkovUnicity.IsVietaRoot 3 { fst := 11, snd := { fst := 304, snd := 331 } })))))",
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": "And (MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 3 4)   (And (MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 1 4)     (And (Int.instLTInt.lt (instHSub.hSub (instHMul.hMul (instHMul.hMul 1 1) 3) 4) 1)       (And         (MarkovUnicity.VietaDescendStep 1 { fst := 1, snd := { fst := 3, snd := 4 } }           { fst := 1, snd := { fst := 1, snd := 4 } })         (And           (MarkovUnicity.VietaDescends 1 { fst := 1, snd := { fst := 3, snd := 4 } }             { fst := 1, snd := { fst := 1, snd := 4 } })           (MarkovUnicity.IsVietaRoot 1 { fst := 1, snd := { fst := 1, snd := 4 } })))))"
+    },
+    "trusted_definition_surface": [
+      "MarkovUnicity.Mat2.a (MarkovUnicity.Basic)",
+      "MarkovUnicity.Mat2.b (MarkovUnicity.Basic)",
+      "MarkovUnicity.Mat2.c (MarkovUnicity.Basic)",
+      "MarkovUnicity.Mat2.d (MarkovUnicity.Basic)",
+      "MarkovUnicity.cohnFrom_inv.match_1 (MarkovUnicity.Basic)",
+      "MarkovUnicity.evalWord_wordFrom.match_1 (MarkovUnicity.Basic)"
+    ],
+    "custom_definition_count": 6,
+    "spec_comparator_checked": 83,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "MarkovUnicity.cohnFrom_inv": "∀ (ps : List Bool),\n  match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with\n  | (L, R) => MarkovUnicity.CohnInv L R",
+      "MarkovUnicity.markov_exists_cohn": "∀ {x y z : ℕ},\n  MarkovUnicity.IsMarkovTriple x y z →\n    5 ≤ z →\n      ∃ (ps : List Bool),\n        match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with\n        | (L, R) => (L.mul R).b = z ∧ (L.b = x ∧ R.b = y ∨ L.b = y ∧ R.b = x)",
+      "MarkovUnicity.cohn_middle_injective": "∀ {ps₁ ps₂ : List Bool}, (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).2 = (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).2 → ps₁ = ps₂",
+      "MarkovUnicity.cohn_node_charRoot": "∀ {ps : List Bool},\n  match MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps with\n  | (L, R) =>\n    have M := L.mul R;\n    have u := M.b - M.d;\n    0 < 2 * u ∧ 2 * u < M.b ∧ u ^ 2 + 1 ≡ 0 [MOD M.b] ∧ R.b ≡ u * L.b [MOD M.b]",
+      "MarkovUnicity.markov_exists_charRoot": "∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 5 ≤ z → ∃ (u : ℕ), MarkovUnicity.IsCharRoot x y z u",
+      "MarkovUnicity.markov_charRoot_unique": "∀ {x y z u₁ u₂ : ℕ}, MarkovUnicity.IsMarkovTriple x y z → MarkovUnicity.IsCharRoot x y z u₁ → MarkovUnicity.IsCharRoot x y z u₂ → u₁ = u₂",
+      "MarkovUnicity.markov_triple_unique_of_charRoot": "∀ {x₁ y₁ x₂ y₂ z u : ℕ}, MarkovUnicity.IsMarkovTriple x₁ y₁ z → MarkovUnicity.IsMarkovTriple x₂ y₂ z → 5 ≤ z → MarkovUnicity.IsCharRoot x₁ y₁ z u → MarkovUnicity.IsCharRoot x₂ y₂ z u → x₁ = x₂ ∧ y₁ = y₂",
+      "MarkovUnicity.markov_pairwise_coprime": "∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → x.Coprime y ∧ x.Coprime z ∧ y.Coprime z",
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": "∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → ∀ {p : ℕ}, Nat.Prime p → p ≠ 2 → p ∣ x ∨ p ∣ y ∨ p ∣ z → p % 4 = 1",
+      "MarkovUnicity.markov_number_mod_four": "∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → z % 4 = 1 ∨ z % 4 = 2",
+      "MarkovUnicity.markov_number_even_mod_32": "∀ {z : ℕ}, MarkovUnicity.IsMarkovNumber z → 2 ∣ z → z % 32 = 2",
+      "MarkovUnicity.markov_unique_prime_pow": "∀ {p k : ℕ}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (p ^ k)",
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": "∀ {p k : ℕ}, Nat.Prime p → MarkovUnicity.IsUniqueMarkov (2 * p ^ k)",
+      "MarkovUnicity.markov_collision_vieta_quadratic": "∀ {x₁ y₁ x₂ y₂ z : ℕ},\n  MarkovUnicity.IsMarkovTriple x₁ y₁ z →\n    MarkovUnicity.IsMarkovTriple x₂ y₂ z →\n      (x₁, y₁) ≠ (x₂, y₂) →\n        5 ≤ z ∧\n          ∃ (u₁ : ℕ) (u₂ : ℕ),\n            MarkovUnicity.IsCharRoot x₁ y₁ z u₁ ∧\n              MarkovUnicity.IsCharRoot x₂ y₂ z u₂ ∧\n                u₁ ≠ u₂ ∧\n                  have zt := MarkovUnicity.oddPart2 z;\n                  have R := zt.gcd (↑u₁ - ↑u₂).natAbs;\n                  have S := zt.gcd (u₁ + u₂);\n                  R * S = zt ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ (∃ (X₁ : ℕ) (r₁ : ℕ), 1 ≤ X₁ ∧ 1 ≤ r₁ ∧ R ^ 4 = X₁ ^ 2 + 3 * z * r₁ * X₁ + r₁ ^ 2) ∧ ∃ (X₂ : ℕ) (r₂ : ℕ), 1 ≤ X₂ ∧ 1 ≤ r₂ ∧ S ^ 4 = X₂ ^ 2 + 3 * z * r₂ * X₂ + r₂ ^ 2",
+      "MarkovUnicity.theorem1_unitary_collision_bounds": "∀ {x₁ y₁ x₂ y₂ z : ℕ},\n  MarkovUnicity.IsMarkovTriple x₁ y₁ z →\n    MarkovUnicity.IsMarkovTriple x₂ y₂ z →\n      (x₁, y₁) ≠ (x₂, y₂) →\n        5 ≤ z ∧\n          ∃ (u₁ : ℕ) (u₂ : ℕ),\n            MarkovUnicity.IsCharRoot x₁ y₁ z u₁ ∧\n              MarkovUnicity.IsCharRoot x₂ y₂ z u₂ ∧\n                u₁ ≠ u₂ ∧\n                  have zt := MarkovUnicity.oddPart2 z;\n                  have R := zt.gcd (↑u₁ - ↑u₂).natAbs;\n                  have S := zt.gcd (u₁ + u₂);\n                  R * S = zt ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ (z % 2 = 1 → 27 * z + 82 ≤ min R S ^ 4) ∧ (z % 48 = 1 ∨ z % 48 = 5 ∨ z % 48 = 17 ∨ z % 48 = 37 → 72 * z + 73 ≤ min R S ^ 4) ∧ (z % 48 = 25 ∨ z % 48 = 41 → 63 * z + 58 ≤ min R S ^ 4) ∧ (z % 2 = 0 → z % 32 = 2 ∧ (z % 96 = 2 ∨ z % 96 = 34) ∧ 2 * (R * S) = z ∧ 18 * z + 13 ≤ min R S ^ 4)",
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": "∀ {Zmax Cmax : ℕ}, MarkovUnicity.MarkovUniqueUpTo Zmax → Cmax ^ 4 < 27 * Zmax + 82 → ∀ {c p k : ℕ}, Nat.Prime p → 1 ≤ c → c ≤ Cmax → c * p ^ k % 2 = 1 → MarkovUnicity.IsUniqueMarkov (c * p ^ k)",
+      "MarkovUnicity.cofactor_unicity_of_bound_even": "∀ {Zmax Cmax : ℕ}, MarkovUnicity.MarkovUniqueUpTo Zmax → Cmax ^ 4 < 18 * Zmax + 13 → ∀ {c p k : ℕ}, Nat.Prime p → 1 ≤ c → c ≤ Cmax → MarkovUnicity.IsUniqueMarkov (2 * c * p ^ k)",
+      "MarkovUnicity.corollary1_1_odd": "MarkovUnicity.MarkovUniqueUpTo10Pow300 → ∀ {c p k : ℕ}, Nat.Prime p → p ≠ 2 → 1 ≤ k → 1 ≤ c → c ≤ 2 * 10 ^ 75 → c * p ^ k % 2 = 1 → MarkovUnicity.IsUniqueMarkov (c * p ^ k)",
+      "MarkovUnicity.corollary1_1_even": "MarkovUnicity.MarkovUniqueUpTo10Pow300 → ∀ {c p k : ℕ}, Nat.Prime p → p ≠ 2 → 1 ≤ k → 1 ≤ c → c ≤ 2 * 10 ^ 75 → MarkovUnicity.IsUniqueMarkov (2 * c * p ^ k)",
+      "MarkovUnicity.theorem2_1_companion_bounds": "∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 13 ≤ z → (3 * z - 2) * (3 * MarkovUnicity.companionM x y z - 2) = MarkovUnicity.companionD x y ^ 2 + 4 ∧ 0 < 2 * MarkovUnicity.companionD x y ∧ 2 * MarkovUnicity.companionD x y < 3 * z - 2 ∧ (3 * z + 2) * (3 * MarkovUnicity.companionM x y z + 2) = MarkovUnicity.companionS x y ^ 2 + 4 ∧ 0 < 2 * MarkovUnicity.companionS x y ∧ 2 * MarkovUnicity.companionS x y < 3 * z + 2",
+      "MarkovUnicity.theorem2_2_companion_splits": "∀ {x₁ y₁ x₂ y₂ z : ℕ}, MarkovUnicity.IsMarkovTriple x₁ y₁ z → MarkovUnicity.IsMarkovTriple x₂ y₂ z → (x₁, y₁) ≠ (x₂, y₂) → 13 ≤ z ∧ MarkovUnicity.companionD x₁ y₁ ≠ MarkovUnicity.companionD x₂ y₂ ∧ MarkovUnicity.companionS x₁ y₁ ≠ MarkovUnicity.companionS x₂ y₂ ∧ (z % 2 = 1 → (∃ (R : ℕ) (S : ℕ), R * S = 3 * z - 2 ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) ∧ ∃ (R : ℕ) (S : ℕ), R * S = 3 * z + 2 ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ max R S ≤ MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂) ∧ (z % 2 = 0 → 34 ≤ z ∧ 4 ∣ 3 * z - 2 ∧ (3 * z - 2) / 4 % 2 = 1 ∧ 2 ∣ MarkovUnicity.companionD x₁ y₁ ∧ 2 ∣ MarkovUnicity.companionD x₂ y₂ ∧ 140 * (MarkovUnicity.companionD x₁ y₁ / 2 + MarkovUnicity.companionD x₂ y₂ / 2) < 99 * z ∧ 99 * z < 140 * ((3 * z - 2) / 4) ∧ ∃ (R : ℕ) (S : ℕ), R * S = (3 * z - 2) / 4 ∧ R.Coprime S ∧ 1 < R ∧ 1 < S ∧ max R S ≤ (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) / 2) ∧ (459 ≤ z → MarkovUnicity.IsNonFibNonPell z → 5 * (MarkovUnicity.companionS x₁ y₁ + MarkovUnicity.companionS x₂ y₂) < 3 * z + 2)",
+      "MarkovUnicity.nonFibNonPell_x_ge_five": "∀ {x y z : ℕ}, MarkovUnicity.IsMarkovTriple x y z → 13 ≤ z → MarkovUnicity.IsNonFibNonPell z → 5 ≤ x ∧ 14 * y < z ∧ (6 ≤ x → 17 * y < z)",
+      "MarkovUnicity.theorem2_3_minus_width_bound": "∀ {x₁ y₁ x₂ y₂ z : ℕ}, MarkovUnicity.IsMarkovTriple x₁ y₁ z → MarkovUnicity.IsMarkovTriple x₂ y₂ z → 13 ≤ z → MarkovUnicity.IsNonFibNonPell z → 7 * (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) < 3 * z ∧ 5 * (MarkovUnicity.companionD x₁ y₁ + MarkovUnicity.companionD x₂ y₂) < 3 * z - 2",
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": "∀ {z q e : ℕ}, 13 ≤ z → z % 2 = 1 → MarkovUnicity.IsNonFibNonPell z → Nat.Prime q → q ≠ 2 → 1 ≤ e → 3 * z - 2 = 5 * q ^ e → MarkovUnicity.IsUniqueMarkov z",
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": "∀ {z q e : ℕ}, 459 ≤ z → z % 2 = 1 → MarkovUnicity.IsNonFibNonPell z → Nat.Prime q → q ≠ 2 → 1 ≤ e → 3 * z + 2 = 5 * q ^ e → MarkovUnicity.IsUniqueMarkov z",
+      "MarkovUnicity.witness_14701_theorem2_3": "MarkovUnicity.IsMarkovTriple 29 169 14701 ∧ MarkovUnicity.IsNonFibNonPell 14701 ∧ MarkovUnicity.IsUniqueMarkov 14701",
+      "MarkovUnicity.witness_1325_triple_escapee": "MarkovUnicity.IsMarkovTriple 13 34 1325 ∧ (1325 = 5 ^ 2 * 53 ∧ Nat.Prime 5 ∧ Nat.Prime 53) ∧ (3 * 1325 - 2 = 29 * 137 ∧ Nat.Prime 29 ∧ Nat.Prime 137) ∧ 3 * 1325 + 2 = 41 * 97 ∧ Nat.Prime 41 ∧ Nat.Prime 97",
+      "MarkovUnicity.genMarkov_rescale_iff": "∀ {a : ℤ}, a ≠ 0 → ∀ (b x y z : ℤ), MarkovUnicity.IsGenMarkov a b x y z ↔ MarkovUnicity.IsGenMarkov 1 (a ^ 2 * b) (a * x) (a * y) (a * z)",
+      "MarkovUnicity.vietaDescends_preserves": "∀ {a b : ℤ} {t₁ t₂ : ℤ × ℤ × ℤ}, MarkovUnicity.IsPosOrderedGenMarkov a b t₁.1 t₁.2.1 t₁.2.2 → MarkovUnicity.VietaDescends a t₁ t₂ → MarkovUnicity.IsPosOrderedGenMarkov a b t₂.1 t₂.2.1 t₂.2.2",
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": "∀ {n : ℕ},\n  5 ≤ n →\n    have sols := Finset.image (fun (j : ℕ) => (MarkovUnicity.chebV j, MarkovUnicity.chebV (n - j), MarkovUnicity.chebV n)) (Finset.Icc 1 ((n - 1) / 2));\n    sols.card = (n - 1) / 2 ∧ ∀ t ∈ sols, t.2.2 = MarkovUnicity.chebV n ∧ MarkovUnicity.IsStrictGenMarkov 1 4 t.1 t.2.1 t.2.2",
+      "MarkovUnicity.theorem3_1_single_tree_123": "MarkovUnicity.chebV 5 = 123 ∧ MarkovUnicity.IsStrictGenMarkov 1 4 3 47 123 ∧ MarkovUnicity.IsStrictGenMarkov 1 4 7 18 123 ∧ (3, 47, 123) ≠ (7, 18, 123) ∧ MarkovUnicity.VietaDescends 1 (3, 47, 123) (2, 3, 3) ∧ MarkovUnicity.VietaDescends 1 (7, 18, 123) (2, 3, 3) ∧ MarkovUnicity.IsVietaRoot 1 (2, 3, 3)",
+      "MarkovUnicity.theorem3_2_parabolic_family": "∀ {m y : ℤ},\n  1 ≤ m →\n    m + 3 ≤ y →\n      have z := y * (y + m) - 2;\n      MarkovUnicity.IsStrictGenMarkov 1 (4 + m ^ 2) 2 (z - m) z ∧ MarkovUnicity.IsStrictGenMarkov 1 (4 + m ^ 2) y (y + m) z ∧ (2, z - m, z) ≠ (y, y + m, z)",
+      "MarkovUnicity.theorem3_2_b5_single_root": "∀ {y : ℤ},\n  4 ≤ y →\n    have z := y * (y + 1) - 2;\n    MarkovUnicity.IsStrictGenMarkov 1 5 2 (z - 1) z ∧ MarkovUnicity.IsStrictGenMarkov 1 5 y (y + 1) z ∧ (2, z - 1, z) ≠ (y, y + 1, z) ∧ MarkovUnicity.VietaDescends 1 (2, z - 1, z) (1, 2, 2) ∧ MarkovUnicity.VietaDescends 1 (y, y + 1, z) (1, 2, 2) ∧ MarkovUnicity.IsVietaRoot 1 (1, 2, 2)",
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": "∀ {x y z : ℤ}, MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z → MarkovUnicity.IsVietaRoot 1 (x, y, z) → x = 1 ∧ y = 2 ∧ z = 2",
+      "MarkovUnicity.theorem3_2_b5_all_descend": "∀ {x y z : ℤ}, MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z → MarkovUnicity.VietaDescends 1 (x, y, z) (1, 2, 2)",
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": "∀ {n : ℕ},\n  1 ≤ n →\n    have k := 6 * ↑n + 1;\n    MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) 1 (k ^ 2 + k + 2) (MarkovUnicity.zA3 n) ∧ MarkovUnicity.IsStrictGenMarkov 3 (MarkovUnicity.bA3 n) k (k + 1) (MarkovUnicity.zA3 n) ∧ (1, k ^ 2 + k + 2, MarkovUnicity.zA3 n) ≠ (k, k + 1, MarkovUnicity.zA3 n) ∧ (↑(Int.gcd 1 (k ^ 2 + k + 2))).gcd (MarkovUnicity.zA3 n) = 1 ∧ (↑(k.gcd (k + 1))).gcd (MarkovUnicity.zA3 n) = 1",
+      "MarkovUnicity.theorem3_3_bA3_pos": "∀ {n : ℕ}, 1 ≤ n → 0 < MarkovUnicity.bA3 n",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": "MarkovUnicity.IsStrictGenMarkov 3 (-30) 1 128 335 ∧ MarkovUnicity.IsStrictGenMarkov 3 (-30) 7 16 335 ∧ (1, 128, 335) ≠ (7, 16, 335) ∧ MarkovUnicity.VietaDescends 3 (1, 128, 335) (1, 5, 7) ∧ MarkovUnicity.VietaDescends 3 (7, 16, 335) (1, 5, 7) ∧ MarkovUnicity.IsVietaRoot 3 (1, 5, 7)",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": "MarkovUnicity.IsStrictGenMarkov 3 (-132) 2 133 775 ∧ MarkovUnicity.IsStrictGenMarkov 3 (-132) 7 37 775 ∧ (2, 133, 775) ≠ (7, 37, 775) ∧ MarkovUnicity.VietaDescends 3 (2, 133, 775) (2, 5, 7) ∧ MarkovUnicity.VietaDescends 3 (7, 37, 775) (2, 5, 7) ∧ MarkovUnicity.IsVietaRoot 3 (2, 5, 7)",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": "MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 331 10619 10544656 ∧ MarkovUnicity.IsStrictGenMarkov 3 (-3118494) 11 319829 10544656 ∧ (331, 10619, 10544656) ≠ (11, 319829, 10544656) ∧ MarkovUnicity.VietaDescends 3 (331, 10619, 10544656) (11, 304, 331) ∧ MarkovUnicity.VietaDescends 3 (11, 319829, 10544656) (11, 304, 331) ∧ MarkovUnicity.IsVietaRoot 3 (11, 304, 331)",
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": "MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 3 4 ∧ MarkovUnicity.IsPosOrderedGenMarkov 1 14 1 1 4 ∧ 1 * 1 * 3 - 4 < 1 ∧ MarkovUnicity.VietaDescendStep 1 (1, 3, 4) (1, 1, 4) ∧ MarkovUnicity.VietaDescends 1 (1, 3, 4) (1, 1, 4) ∧ MarkovUnicity.IsVietaRoot 1 (1, 1, 4)"
+    },
+    "statement_sha256": {
+      "MarkovUnicity.cohnFrom_inv": "5eaa3e9e284a95b12a5802eafd175f398652e86b6c4b246c586a1143a6eb1118",
+      "MarkovUnicity.markov_exists_cohn": "04dd7b934f5f2041dbca91544c1dc73ff40a290dd7c575d65365d60cea1b9e23",
+      "MarkovUnicity.cohn_middle_injective": "3cf43388b5018d25b5eec713cfef4f971a8fcfba560182a6e29b38ef61a105e1",
+      "MarkovUnicity.cohn_node_charRoot": "8c49f5f3c66eb53a1f846ef3cd2805fe92668ae0595a842d92628bd19fa0f579",
+      "MarkovUnicity.markov_exists_charRoot": "553f0e7aa06920aafe7d11a3a7d995b9b0ced53eb4cd49cc9a171204cd38489e",
+      "MarkovUnicity.markov_charRoot_unique": "48389920b93462b8d2a841a965c0d7d255e81df0a2e9a3699984a27c44cee770",
+      "MarkovUnicity.markov_triple_unique_of_charRoot": "7f0b6b173cc00ad79ed4823e9a51a4c6ce7069f7bfb7e4304a72729236b6d0c7",
+      "MarkovUnicity.markov_pairwise_coprime": "548e2864028abd977601a9991c1d37691b74df3e8e3294e7065ca6d3e548cfee",
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": "dc43213fae7a96022008a3cf3d66ed54f0d78b0247ad2fc1eb88ab6db91b526d",
+      "MarkovUnicity.markov_number_mod_four": "003353f3631086cb7f4cfdd84f6d1cf824bea0d86298d9a9a1032bd30faaa3c8",
+      "MarkovUnicity.markov_number_even_mod_32": "d860172368004369368200266bf7f2b9686b256c3b926d36b9a522751cacb5c1",
+      "MarkovUnicity.markov_unique_prime_pow": "2273e82b4e1f767af01a9007cf0cc66fbb5ded34de3d02e9e5b52c891f83f822",
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": "1fa40c48232cf936bfd97394adc38fe9d9ec41017950fee9375cb7432ba2ae0e",
+      "MarkovUnicity.markov_collision_vieta_quadratic": "d03449891677091687828fe3dbcabeefc48064d428b29e1f276a9349557704e4",
+      "MarkovUnicity.theorem1_unitary_collision_bounds": "6e120dd9bf9f1f3423b439434965bf981b6ceff2270ca1bf1141ab59def97f0c",
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": "92b1fe83b8cc06e40f5b7bed5564bb4c35d66f8961a2cf5b460272bdaf251787",
+      "MarkovUnicity.cofactor_unicity_of_bound_even": "ced1e77caa6b10f87602893c5c0d55f427df55bc434519c1b49d898747a9ebe8",
+      "MarkovUnicity.corollary1_1_odd": "d80ed74dbe10b875e558f0e51dccfafd660ee94f6bec01d4f1971aba3ca475b9",
+      "MarkovUnicity.corollary1_1_even": "91a9ad8a96ed752e459478bde1914925a652b4e92dcf4beeb7768a9294890128",
+      "MarkovUnicity.theorem2_1_companion_bounds": "59f9714a8ba00f37404db2bb643fe3da98a3326314c9e598c3c3110d38e1d60e",
+      "MarkovUnicity.theorem2_2_companion_splits": "bf55f8502dcdd126f52a65a40ebad9c6a205f9deaa0f4ac25b0b8863bc8b799f",
+      "MarkovUnicity.nonFibNonPell_x_ge_five": "9264aae5be44f73fe11218a3c874bf4e44d4e4679dd16106232524351f0c7d2f",
+      "MarkovUnicity.theorem2_3_minus_width_bound": "d46ca6cd9d3a0456be33fb65899eb3e04c6d5fd8c2bc83c4c9b08dce1d439870",
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": "abd515d2e24a854859ebb6a5b37d674fbd846eb3cca181f74770b8aaafbb8510",
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": "f3728bfa9f84ae8d331c8b18433bf0bf2ad9aca6586fb0e5a55f018e8970c9a0",
+      "MarkovUnicity.witness_14701_theorem2_3": "727e818d5823f857e91a8b81a8b9db865f423dc0b7a8cb0e26d265d0273c8a57",
+      "MarkovUnicity.witness_1325_triple_escapee": "70b07ce2d66c88047eb2d6d1b91bd7cf9a33e0e9854b4e99abbefbeba07f0796",
+      "MarkovUnicity.genMarkov_rescale_iff": "c2bbf1e96c13689a0afef6fca25bd6785aadb652cd4fc5aa827c10a9006a6ef0",
+      "MarkovUnicity.vietaDescends_preserves": "b13eff98974cbb1523fcf4ec14212e7ba46602751d8c8ad6ba883c20e02e7efb",
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": "a154aa813d14d74eecec30b96741563f778e09af93c0125b8f41d1f2418c0a3a",
+      "MarkovUnicity.theorem3_1_single_tree_123": "de3a5bbe3d339910f6e1f67e6138de5eab7b57d264cbf0fc0f3ad3b104edd350",
+      "MarkovUnicity.theorem3_2_parabolic_family": "e7ec8aa3a53626723f12b19ba94772b51a92b4cdff17e484dc0692851eeb7d3e",
+      "MarkovUnicity.theorem3_2_b5_single_root": "e45cd57d53534d5f5b63b07b24034018c601d3f38c67caecfe0300312612acdc",
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": "7d8abcad66ed09bbe980c885b7b5b0dfc4f9bb1fc003e3ac34a6c0513ece1a72",
+      "MarkovUnicity.theorem3_2_b5_all_descend": "702115f31bfb8179407c45054bec96ba058df1209715aa52ea695b35bb39f10f",
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": "3c5fad54c1cb0a378444fa5cd9583794f4df504e9696b53f7e716a579f5e9a8b",
+      "MarkovUnicity.theorem3_3_bA3_pos": "d2c3e793bd01dd2a2338b5e42d5febc623e50b9b50716c3bb667d909eeee01ff",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": "c6680e459b9b78bfee5c79bc30d590d134d482e2528f1c0141fec342ebf806ee",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": "00ab03b8b80fb70e6d30fe59308c16eff4a3d7a2911f942304b4cb5498c6e66a",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": "4401445b6ea819666ada6d60482e4532780ce15e0e6af4a845f8e8462c9d6661",
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": "d825dd9b20255163cd46aa3f5afc804c71382266bb3c42bdeff8abfafb79be27"
+    },
+    "binders": {
+      "MarkovUnicity.cohnFrom_inv": 1,
+      "MarkovUnicity.markov_exists_cohn": 5,
+      "MarkovUnicity.cohn_middle_injective": 3,
+      "MarkovUnicity.cohn_node_charRoot": 1,
+      "MarkovUnicity.markov_exists_charRoot": 5,
+      "MarkovUnicity.markov_charRoot_unique": 8,
+      "MarkovUnicity.markov_triple_unique_of_charRoot": 11,
+      "MarkovUnicity.markov_pairwise_coprime": 4,
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": 8,
+      "MarkovUnicity.markov_number_mod_four": 2,
+      "MarkovUnicity.markov_number_even_mod_32": 3,
+      "MarkovUnicity.markov_unique_prime_pow": 9,
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": 9,
+      "MarkovUnicity.markov_collision_vieta_quadratic": 8,
+      "MarkovUnicity.theorem1_unitary_collision_bounds": 8,
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": 17,
+      "MarkovUnicity.cofactor_unicity_of_bound_even": 16,
+      "MarkovUnicity.corollary1_1_odd": 15,
+      "MarkovUnicity.corollary1_1_even": 14,
+      "MarkovUnicity.theorem2_1_companion_bounds": 5,
+      "MarkovUnicity.theorem2_2_companion_splits": 8,
+      "MarkovUnicity.nonFibNonPell_x_ge_five": 6,
+      "MarkovUnicity.theorem2_3_minus_width_bound": 9,
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": 16,
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": 16,
+      "MarkovUnicity.witness_14701_theorem2_3": 0,
+      "MarkovUnicity.witness_1325_triple_escapee": 0,
+      "MarkovUnicity.genMarkov_rescale_iff": 6,
+      "MarkovUnicity.vietaDescends_preserves": 6,
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": 2,
+      "MarkovUnicity.theorem3_1_single_tree_123": 0,
+      "MarkovUnicity.theorem3_2_parabolic_family": 4,
+      "MarkovUnicity.theorem3_2_b5_single_root": 2,
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": 5,
+      "MarkovUnicity.theorem3_2_b5_all_descend": 4,
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": 2,
+      "MarkovUnicity.theorem3_3_bA3_pos": 2,
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": 0,
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": 0,
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": 0,
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": 0
+    },
+    "nonvacuity": {
+      "MarkovUnicity.cohnFrom_inv": "∃ (ps : List Bool), True",
+      "MarkovUnicity.markov_exists_cohn": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 5 ≤ z), True",
+      "MarkovUnicity.cohn_middle_injective": "∃ (ps₁ : List Bool) (ps₂ : List Bool) (_ : (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).2 = (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).2), True",
+      "MarkovUnicity.cohn_node_charRoot": "∃ (ps : List Bool), True",
+      "MarkovUnicity.markov_exists_charRoot": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 5 ≤ z), True",
+      "MarkovUnicity.markov_charRoot_unique": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (u₁ : ℕ) (u₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : MarkovUnicity.IsCharRoot x y z u₁) (_ : MarkovUnicity.IsCharRoot x y z u₂), True",
+      "MarkovUnicity.markov_triple_unique_of_charRoot": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (u : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : 5 ≤ z) (_ : MarkovUnicity.IsCharRoot x₁ y₁ z u) (_ : MarkovUnicity.IsCharRoot x₂ y₂ z u), True",
+      "MarkovUnicity.markov_pairwise_coprime": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z), True",
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (p : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : p ∣ x ∨ p ∣ y ∨ p ∣ z), True",
+      "MarkovUnicity.markov_number_mod_four": "∃ (z : ℕ) (_ : MarkovUnicity.IsMarkovNumber z), True",
+      "MarkovUnicity.markov_number_even_mod_32": "∃ (z : ℕ) (_ : MarkovUnicity.IsMarkovNumber z) (_ : 2 ∣ z), True",
+      "MarkovUnicity.markov_unique_prime_pow": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (p ^ k)), True",
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * p ^ k)), True",
+      "MarkovUnicity.markov_collision_vieta_quadratic": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True",
+      "MarkovUnicity.theorem1_unitary_collision_bounds": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True",
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": "∃ (Zmax : ℕ) (Cmax : ℕ) (_ : MarkovUnicity.MarkovUniqueUpTo Zmax) (_ : Cmax ^ 4 < 27 * Zmax + 82) (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ c) (_ : c ≤ Cmax) (_ : c * p ^ k % 2 = 1) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (c * p ^ k)), True",
+      "MarkovUnicity.cofactor_unicity_of_bound_even": "∃ (Zmax : ℕ) (Cmax : ℕ) (_ : MarkovUnicity.MarkovUniqueUpTo Zmax) (_ : Cmax ^ 4 < 18 * Zmax + 13) (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ c) (_ : c ≤ Cmax) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * c * p ^ k)), True",
+      "MarkovUnicity.corollary1_1_odd": "∃ (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : 1 ≤ k) (_ : 1 ≤ c) (_ : c ≤ 2 * 10 ^ 75) (_ : c * p ^ k % 2 = 1) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (c * p ^ k)), True",
+      "MarkovUnicity.corollary1_1_even": "∃ (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : 1 ≤ k) (_ : 1 ≤ c) (_ : c ≤ 2 * 10 ^ 75) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * c * p ^ k)), True",
+      "MarkovUnicity.theorem2_1_companion_bounds": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 13 ≤ z), True",
+      "MarkovUnicity.theorem2_2_companion_splits": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True",
+      "MarkovUnicity.nonFibNonPell_x_ge_five": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 13 ≤ z) (_ : MarkovUnicity.IsNonFibNonPell z), True",
+      "MarkovUnicity.theorem2_3_minus_width_bound": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : 13 ≤ z) (_ : MarkovUnicity.IsNonFibNonPell z), True",
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": "∃ (z : ℕ) (q : ℕ) (e : ℕ) (_ : 13 ≤ z) (_ : z % 2 = 1) (_ : MarkovUnicity.IsNonFibNonPell z) (_ : Nat.Prime q) (_ : q ≠ 2) (_ : 1 ≤ e) (_ : 3 * z - 2 = 5 * q ^ e) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z), True",
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": "∃ (z : ℕ) (q : ℕ) (e : ℕ) (_ : 459 ≤ z) (_ : z % 2 = 1) (_ : MarkovUnicity.IsNonFibNonPell z) (_ : Nat.Prime q) (_ : q ≠ 2) (_ : 1 ≤ e) (_ : 3 * z + 2 = 5 * q ^ e) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z), True",
+      "MarkovUnicity.witness_14701_theorem2_3": "True",
+      "MarkovUnicity.witness_1325_triple_escapee": "True",
+      "MarkovUnicity.genMarkov_rescale_iff": "∃ (a : ℤ) (_ : a ≠ 0) (b : ℤ) (x : ℤ) (y : ℤ) (z : ℤ), True",
+      "MarkovUnicity.vietaDescends_preserves": "∃ (a : ℤ) (b : ℤ) (t₁ : ℤ × ℤ × ℤ) (t₂ : ℤ × ℤ × ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov a b t₁.1 t₁.2.1 t₁.2.2) (_ : MarkovUnicity.VietaDescends a t₁ t₂), True",
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": "∃ (n : ℕ) (_ : 5 ≤ n), True",
+      "MarkovUnicity.theorem3_1_single_tree_123": "True",
+      "MarkovUnicity.theorem3_2_parabolic_family": "∃ (m : ℤ) (y : ℤ) (_ : 1 ≤ m) (_ : m + 3 ≤ y), True",
+      "MarkovUnicity.theorem3_2_b5_single_root": "∃ (y : ℤ) (_ : 4 ≤ y), True",
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": "∃ (x : ℤ) (y : ℤ) (z : ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z) (_ : MarkovUnicity.IsVietaRoot 1 (x, y, z)), True",
+      "MarkovUnicity.theorem3_2_b5_all_descend": "∃ (x : ℤ) (y : ℤ) (z : ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z), True",
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": "∃ (n : ℕ) (_ : 1 ≤ n), True",
+      "MarkovUnicity.theorem3_3_bA3_pos": "∃ (n : ℕ) (_ : 1 ≤ n), True",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": "True",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": "True",
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": "True",
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": "True"
+    },
+    "witnesses": {
+      "MarkovUnicity.cofactor_unicity_of_bound_even": [
+        "MarkovUnicity.Sanity.cofactor_unicity_of_bound_even_nonvacuous"
+      ],
+      "MarkovUnicity.cofactor_unicity_of_bound_odd": [
+        "MarkovUnicity.Sanity.cofactor_unicity_of_bound_odd_nonvacuous"
+      ],
+      "MarkovUnicity.cohnFrom_inv": [
+        "MarkovUnicity.Sanity.cohnFrom_inv_nonvacuous",
+        "MarkovUnicity.Sanity.cohn_node_charRoot_nonvacuous"
+      ],
+      "MarkovUnicity.cohn_middle_injective": [
+        "MarkovUnicity.Sanity.cohn_middle_injective_nonvacuous"
+      ],
+      "MarkovUnicity.cohn_node_charRoot": [
+        "MarkovUnicity.Sanity.cohnFrom_inv_nonvacuous",
+        "MarkovUnicity.Sanity.cohn_node_charRoot_nonvacuous"
+      ],
+      "MarkovUnicity.corollary1_1_even": [
+        "MarkovUnicity.Sanity.corollary1_1_even_nonvacuous"
+      ],
+      "MarkovUnicity.corollary1_1_odd": [
+        "MarkovUnicity.Sanity.corollary1_1_odd_nonvacuous"
+      ],
+      "MarkovUnicity.genMarkov_rescale_iff": [
+        "MarkovUnicity.Sanity.genMarkov_rescale_iff_nonvacuous"
+      ],
+      "MarkovUnicity.markov_charRoot_unique": [
+        "MarkovUnicity.Sanity.markov_charRoot_unique_nonvacuous"
+      ],
+      "MarkovUnicity.markov_collision_vieta_quadratic": [],
+      "MarkovUnicity.markov_exists_charRoot": [
+        "MarkovUnicity.Sanity.markov_exists_charRoot_nonvacuous",
+        "MarkovUnicity.Sanity.markov_exists_cohn_nonvacuous"
+      ],
+      "MarkovUnicity.markov_exists_cohn": [
+        "MarkovUnicity.Sanity.markov_exists_charRoot_nonvacuous",
+        "MarkovUnicity.Sanity.markov_exists_cohn_nonvacuous"
+      ],
+      "MarkovUnicity.markov_number_even_mod_32": [
+        "MarkovUnicity.Sanity.markov_number_even_mod_32_nonvacuous"
+      ],
+      "MarkovUnicity.markov_number_mod_four": [
+        "MarkovUnicity.Sanity.markov_number_mod_four_nonvacuous"
+      ],
+      "MarkovUnicity.markov_odd_prime_dvd_mod_four": [
+        "MarkovUnicity.Sanity.markov_odd_prime_dvd_mod_four_nonvacuous"
+      ],
+      "MarkovUnicity.markov_pairwise_coprime": [
+        "MarkovUnicity.Sanity.markov_pairwise_coprime_nonvacuous"
+      ],
+      "MarkovUnicity.markov_triple_unique_of_charRoot": [
+        "MarkovUnicity.Sanity.markov_triple_unique_of_charRoot_nonvacuous"
+      ],
+      "MarkovUnicity.markov_unique_prime_pow": [
+        "MarkovUnicity.Sanity.markov_unique_prime_pow_nonvacuous"
+      ],
+      "MarkovUnicity.markov_unique_two_mul_prime_pow": [
+        "MarkovUnicity.Sanity.markov_unique_two_mul_prime_pow_nonvacuous"
+      ],
+      "MarkovUnicity.nonFibNonPell_x_ge_five": [
+        "MarkovUnicity.Sanity.nonFibNonPell_x_ge_five_nonvacuous"
+      ],
+      "MarkovUnicity.theorem1_unitary_collision_bounds": [],
+      "MarkovUnicity.theorem2_1_companion_bounds": [
+        "MarkovUnicity.Sanity.theorem2_1_companion_bounds_nonvacuous"
+      ],
+      "MarkovUnicity.theorem2_2_companion_splits": [],
+      "MarkovUnicity.theorem2_3_minus_width_bound": [
+        "MarkovUnicity.Sanity.theorem2_3_minus_width_bound_nonvacuous"
+      ],
+      "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow": [
+        "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow_nonvacuous"
+      ],
+      "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow": [
+        "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_1_chebyshev_multiplicity": [
+        "MarkovUnicity.Sanity.theorem3_1_chebyshev_multiplicity_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_1_single_tree_123": [],
+      "MarkovUnicity.theorem3_2_b5_all_descend": [
+        "MarkovUnicity.Sanity.theorem3_2_b5_all_descend_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_2_b5_single_root": [
+        "MarkovUnicity.Sanity.theorem3_2_b5_single_root_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_2_b5_unique_vieta_root": [
+        "MarkovUnicity.Sanity.theorem3_2_b5_unique_vieta_root_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_2_parabolic_family": [
+        "MarkovUnicity.Sanity.theorem3_2_parabolic_family_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_3_a3_infinite_primitive": [
+        "MarkovUnicity.Sanity.theorem3_3_a3_infinite_primitive_nonvacuous",
+        "MarkovUnicity.Sanity.theorem3_3_bA3_pos_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_3_bA3_pos": [
+        "MarkovUnicity.Sanity.theorem3_3_a3_infinite_primitive_nonvacuous",
+        "MarkovUnicity.Sanity.theorem3_3_bA3_pos_nonvacuous"
+      ],
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg132": [],
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg30": [],
+      "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494": [],
+      "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14": [],
+      "MarkovUnicity.vietaDescends_preserves": [
+        "MarkovUnicity.Sanity.vietaDescends_preserves_nonvacuous"
+      ],
+      "MarkovUnicity.witness_1325_triple_escapee": [],
+      "MarkovUnicity.witness_14701_theorem2_3": []
+    },
+    "surface": [
+      "MarkovUnicity.CohnInv",
+      "MarkovUnicity.Mat2",
+      "MarkovUnicity.Mat2.mk",
+      "MarkovUnicity.Mat2.mul",
+      "MarkovUnicity.Mat2.tr",
+      "MarkovUnicity.Mat2.IsSL2",
+      "MarkovUnicity.Mat2.cohnB",
+      "MarkovUnicity.Mat2.cohnA",
+      "MarkovUnicity.cohnFrom",
+      "MarkovUnicity.IsMarkovTriple",
+      "MarkovUnicity.IsCharRoot",
+      "MarkovUnicity.IsMarkovNumber",
+      "MarkovUnicity.IsUniqueMarkov",
+      "MarkovUnicity.oddPart2",
+      "MarkovUnicity.MarkovUniqueUpTo",
+      "MarkovUnicity.MarkovUniqueUpTo10Pow300",
+      "MarkovUnicity.companionS",
+      "MarkovUnicity.companionD",
+      "MarkovUnicity.companionM",
+      "MarkovUnicity.IsNonFibNonPell",
+      "MarkovUnicity.IsGenMarkov",
+      "MarkovUnicity.VietaDescends",
+      "MarkovUnicity.VietaDescendStep",
+      "MarkovUnicity.VietaFlipStep",
+      "MarkovUnicity.sortTriple",
+      "MarkovUnicity.IsPosOrderedGenMarkov",
+      "MarkovUnicity.IsStrictGenMarkov",
+      "MarkovUnicity.chebV",
+      "MarkovUnicity.IsVietaRoot",
+      "MarkovUnicity.zA3",
+      "MarkovUnicity.bA3",
+      "MarkovUnicity.FrobeniusMarkovUnicity"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.cohn_node_charRoot",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.companionD",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.companionM",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.corollary1_1_odd",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.markov_number_even_mod_32",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.markov_number_mod_four",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MarkovUnicity.oddPart2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.oddPart2",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.theorem2_1_companion_bounds",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.theorem2_3_minus_width_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MarkovUnicity.witness_1325_triple_escapee",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsNonFibNonPell"
+        ],
+        "name": "MarkovUnicity.Sanity.isNonFibNonPell_pos",
+        "statement": "MarkovUnicity.IsNonFibNonPell 14701"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsPosOrderedGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem3_2_b5_all_descend_nonvacuous",
+        "statement": "∃ (x : ℤ) (y : ℤ) (z : ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.theorem3_2_parabolic_family_nonvacuous",
+        "statement": "∃ (m : ℤ) (y : ℤ) (_ : 1 ≤ m) (_ : m + 3 ≤ y), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_number_even_mod_32_nonvacuous",
+        "statement": "∃ (z : ℕ) (_ : MarkovUnicity.IsMarkovNumber z) (_ : 2 ∣ z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.corollary1_1_odd_nonvacuous",
+        "statement": "∃ (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : 1 ≤ k) (_ : 1 ≤ c) (_ : c ≤ 2 * 10 ^ 75) (_ : c * p ^ k % 2 = 1) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (c * p ^ k)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsNonFibNonPell",
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow_nonvacuous",
+        "statement": "∃ (z : ℕ) (q : ℕ) (e : ℕ) (_ : 459 ≤ z) (_ : z % 2 = 1) (_ : MarkovUnicity.IsNonFibNonPell z) (_ : Nat.Prime q) (_ : q ≠ 2) (_ : 1 ≤ e) (_ : 3 * z + 2 = 5 * q ^ e) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsPosOrderedGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isPosOrderedGenMarkov_pos",
+        "statement": "MarkovUnicity.IsPosOrderedGenMarkov 1 5 1 2 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.genMarkov_rescale_iff_nonvacuous",
+        "statement": "∃ (a : ℤ) (_ : a ≠ 0) (_b : ℤ) (_x : ℤ) (_y : ℤ) (_z : ℤ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2.tr",
+          "MarkovUnicity.Mat2.cohnA"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_tr_pos",
+        "statement": "MarkovUnicity.Mat2.cohnA.tr = 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.oddPart2"
+        ],
+        "name": "MarkovUnicity.Sanity.oddPart2_neg",
+        "statement": "MarkovUnicity.oddPart2 34 ≠ 34"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.VietaFlipStep"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaFlipStep_pos",
+        "statement": "MarkovUnicity.VietaFlipStep 1 (2, 2, 3) (1, 2, 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_exists_cohn_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 5 ≤ z), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsNonFibNonPell"
+        ],
+        "name": "MarkovUnicity.Sanity.isNonFibNonPell_neg",
+        "statement": "¬MarkovUnicity.IsNonFibNonPell 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.cohnB",
+          "MarkovUnicity.Mat2.cohnA"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_cohnB_neg",
+        "statement": "MarkovUnicity.Mat2.cohnB ≠ MarkovUnicity.Mat2.cohnA"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.corollary1_1_even_nonvacuous",
+        "statement": "∃ (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : 1 ≤ k) (_ : 1 ≤ c) (_ : c ≤ 2 * 10 ^ 75) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * c * p ^ k)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsVietaRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.isVietaRoot_pos",
+        "statement": "MarkovUnicity.IsVietaRoot 1 (1, 2, 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsPosOrderedGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isPosOrderedGenMarkov_neg",
+        "statement": "¬MarkovUnicity.IsPosOrderedGenMarkov 1 5 2 1 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.mul",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_mul_neg",
+        "statement": "MarkovUnicity.Mat2.cohnA.mul MarkovUnicity.Mat2.cohnB ≠ MarkovUnicity.Mat2.cohnA"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.isMarkovNumber_pos",
+        "statement": "MarkovUnicity.IsMarkovNumber 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.chebV"
+        ],
+        "name": "MarkovUnicity.Sanity.chebV_pos",
+        "statement": "MarkovUnicity.chebV 5 = 123"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.theorem3_1_chebyshev_multiplicity_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 5 ≤ n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.sortTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.sortTriple_pos",
+        "statement": "MarkovUnicity.sortTriple 3 1 2 = (1, 2, 3)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.CohnInv",
+          "MarkovUnicity.Mat2.mk",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.cohnInv_neg",
+        "statement": "¬MarkovUnicity.CohnInv { a := 0, b := 0, c := 0, d := 0 } MarkovUnicity.Mat2.cohnB"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.VietaFlipStep"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaFlipStep_neg",
+        "statement": "¬MarkovUnicity.VietaFlipStep 1 (1, 2, 2) (1, 1, 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.MarkovUniqueUpTo"
+        ],
+        "name": "MarkovUnicity.Sanity.markovUniqueUpTo_pos",
+        "statement": "MarkovUnicity.MarkovUniqueUpTo 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_cohnA_neg",
+        "statement": "MarkovUnicity.Mat2.cohnA ≠ MarkovUnicity.Mat2.cohnB"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_pairwise_coprime_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.oddPart2"
+        ],
+        "name": "MarkovUnicity.Sanity.oddPart2_pos",
+        "statement": "MarkovUnicity.oddPart2 34 = 17"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.cohnFrom_inv_nonvacuous",
+        "statement": "∃ (x : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.bA3"
+        ],
+        "name": "MarkovUnicity.Sanity.bA3_pos",
+        "statement": "MarkovUnicity.bA3 1 = 202821"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsUniqueMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isUniqueMarkov_pos",
+        "statement": "MarkovUnicity.IsUniqueMarkov 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.companionS"
+        ],
+        "name": "MarkovUnicity.Sanity.companionS_pos",
+        "statement": "MarkovUnicity.companionS 1 5 = 18"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2.a",
+          "MarkovUnicity.Mat2.mk"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_pos",
+        "statement": "{ a := 2, b := 1, c := 1, d := 1 }.a = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.MarkovUniqueUpTo",
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.cofactor_unicity_of_bound_even_nonvacuous",
+        "statement": "∃ (Zmax : ℕ) (Cmax : ℕ) (_ : MarkovUnicity.MarkovUniqueUpTo Zmax) (_ : Cmax ^ 4 < 18 * Zmax + 13) (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ c) (_ : c ≤ Cmax) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * c * p ^ k)), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.companionM"
+        ],
+        "name": "MarkovUnicity.Sanity.companionM_pos",
+        "statement": "MarkovUnicity.companionM 1 2 5 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.VietaDescendStep"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaDescendStep_neg",
+        "statement": "¬MarkovUnicity.VietaDescendStep 1 (1, 2, 2) (2, 2, 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple",
+          "MarkovUnicity.IsNonFibNonPell"
+        ],
+        "name": "MarkovUnicity.Sanity.nonFibNonPell_x_ge_five_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 13 ≤ z) (_ : MarkovUnicity.IsNonFibNonPell z), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2.IsSL2",
+          "MarkovUnicity.Mat2.mk"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_isSL2_neg",
+        "statement": "¬{ a := 2, b := 0, c := 0, d := 2 }.IsSL2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isGenMarkov_pos",
+        "statement": "MarkovUnicity.IsGenMarkov 1 4 2 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_exists_charRoot_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 5 ≤ z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple",
+          "MarkovUnicity.IsCharRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_triple_unique_of_charRoot_nonvacuous",
+        "statement": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (u : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : 5 ≤ z) (_ : MarkovUnicity.IsCharRoot x₁ y₁ z u) (_ : MarkovUnicity.IsCharRoot x₂ y₂ z u), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isGenMarkov_neg",
+        "statement": "¬MarkovUnicity.IsGenMarkov 1 4 1 1 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.theorem3_3_bA3_pos_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.bA3"
+        ],
+        "name": "MarkovUnicity.Sanity.bA3_neg",
+        "statement": "MarkovUnicity.bA3 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.VietaDescends"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaDescends_pos",
+        "statement": "MarkovUnicity.VietaDescends 1 (2, 2, 3) (1, 2, 2)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.mk"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_neg",
+        "statement": "{ a := 2, b := 1, c := 1, d := 1 } ≠ { a := 1, b := 0, c := 0, d := 1 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsStrictGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isStrictGenMarkov_pos",
+        "statement": "MarkovUnicity.IsStrictGenMarkov 1 4 3 47 123"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.zA3"
+        ],
+        "name": "MarkovUnicity.Sanity.zA3_pos",
+        "statement": "MarkovUnicity.zA3 1 = 542"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.isMarkovTriple_neg",
+        "statement": "¬MarkovUnicity.IsMarkovTriple 1 2 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2.b",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_cohnB_pos",
+        "statement": "MarkovUnicity.Mat2.cohnB.b = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_number_mod_four_nonvacuous",
+        "statement": "∃ (z : ℕ) (_ : MarkovUnicity.IsMarkovNumber z), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.companionD"
+        ],
+        "name": "MarkovUnicity.Sanity.companionD_pos",
+        "statement": "MarkovUnicity.companionD 1 5 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_odd_prime_dvd_mod_four_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (p : ℕ) (_ : Nat.Prime p) (_ : p ≠ 2) (_ : p ∣ x ∨ p ∣ y ∨ p ∣ z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.MarkovUniqueUpTo",
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.markovUniqueUpTo_neg",
+        "statement": "¬(MarkovUnicity.MarkovUniqueUpTo 5 → ∀ (z : ℕ), MarkovUnicity.IsMarkovNumber z → z ≤ 5)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple",
+          "MarkovUnicity.IsCharRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_charRoot_unique_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (u₁ : ℕ) (u₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : MarkovUnicity.IsCharRoot x y z u₁) (_ : MarkovUnicity.IsCharRoot x y z u₂), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsNonFibNonPell",
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow_nonvacuous",
+        "statement": "∃ (z : ℕ) (q : ℕ) (e : ℕ) (_ : 13 ≤ z) (_ : z % 2 = 1) (_ : MarkovUnicity.IsNonFibNonPell z) (_ : Nat.Prime q) (_ : q ≠ 2) (_ : 1 ≤ e) (_ : 3 * z - 2 = 5 * q ^ e) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.companionS"
+        ],
+        "name": "MarkovUnicity.Sanity.companionS_neg",
+        "statement": "MarkovUnicity.companionS 1 5 ≠ 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.sortTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.sortTriple_neg",
+        "statement": "MarkovUnicity.sortTriple 3 1 2 ≠ (3, 1, 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.VietaDescendStep"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaDescendStep_pos",
+        "statement": "MarkovUnicity.VietaDescendStep 1 (2, 2, 3) (1, 2, 2)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.mul",
+          "MarkovUnicity.cohnFrom",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.cohn_middle_injective_nonvacuous",
+        "statement": "∃ (ps₁ : List Bool) (ps₂ : List Bool) (_ : (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₁).2 = (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).1.mul (MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB ps₂).2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsVietaRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.isVietaRoot_neg",
+        "statement": "¬MarkovUnicity.IsVietaRoot 1 (2, 2, 3)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.cohnFrom",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.cohnFrom_pos",
+        "statement": "(MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB []).1 = MarkovUnicity.Mat2.cohnA"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2.tr",
+          "MarkovUnicity.Mat2.cohnA"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_tr_neg",
+        "statement": "MarkovUnicity.Mat2.cohnA.tr ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple",
+          "MarkovUnicity.FrobeniusMarkovUnicity"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "statement": "(∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True) ↔ ¬MarkovUnicity.FrobeniusMarkovUnicity"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsStrictGenMarkov"
+        ],
+        "name": "MarkovUnicity.Sanity.isStrictGenMarkov_neg",
+        "statement": "¬MarkovUnicity.IsStrictGenMarkov 1 5 1 2 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.companionM"
+        ],
+        "name": "MarkovUnicity.Sanity.companionM_neg",
+        "statement": "MarkovUnicity.companionM 1 2 5 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.VietaDescends"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaDescends_neg",
+        "statement": "¬MarkovUnicity.VietaDescends 1 (1, 2, 2) (2, 2, 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsPosOrderedGenMarkov",
+          "MarkovUnicity.VietaDescends"
+        ],
+        "name": "MarkovUnicity.Sanity.vietaDescends_preserves_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (t₁ : ℤ × ℤ × ℤ) (t₂ : ℤ × ℤ × ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov a b t₁.1 t₁.2.1 t₁.2.2) (_ : MarkovUnicity.VietaDescends a t₁ t₂), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.theorem3_3_a3_infinite_primitive_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.cohn_node_charRoot_nonvacuous",
+        "statement": "∃ (x : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem2_1_companion_bounds_nonvacuous",
+        "statement": "∃ (x : ℕ) (y : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x y z) (_ : 13 ≤ z), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.companionD"
+        ],
+        "name": "MarkovUnicity.Sanity.companionD_neg",
+        "statement": "MarkovUnicity.companionD 1 5 ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.CohnInv",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.cohnInv_pos",
+        "statement": "MarkovUnicity.CohnInv MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.MarkovUniqueUpTo",
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.cofactor_unicity_of_bound_odd_nonvacuous",
+        "statement": "∃ (Zmax : ℕ) (Cmax : ℕ) (_ : MarkovUnicity.MarkovUniqueUpTo Zmax) (_ : Cmax ^ 4 < 27 * Zmax + 82) (c : ℕ) (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ c) (_ : c ≤ Cmax) (_ : c * p ^ k % 2 = 1) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (c * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (c * p ^ k)), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.isMarkovNumber_neg",
+        "statement": "¬MarkovUnicity.IsMarkovNumber 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_unique_prime_pow_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (p ^ k)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.isMarkovTriple_pos",
+        "statement": "MarkovUnicity.IsMarkovTriple 1 2 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsCharRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.isCharRoot_pos",
+        "statement": "MarkovUnicity.IsCharRoot 1 2 5 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsPosOrderedGenMarkov",
+          "MarkovUnicity.IsVietaRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem3_2_b5_unique_vieta_root_nonvacuous",
+        "statement": "∃ (x : ℤ) (y : ℤ) (z : ℤ) (_ : MarkovUnicity.IsPosOrderedGenMarkov 1 5 x y z) (_ : MarkovUnicity.IsVietaRoot 1 (x, y, z)), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsUniqueMarkov",
+          "MarkovUnicity.IsMarkovNumber"
+        ],
+        "name": "MarkovUnicity.Sanity.isUniqueMarkov_neg",
+        "statement": "¬∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z → MarkovUnicity.IsMarkovNumber z"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.chebV"
+        ],
+        "name": "MarkovUnicity.Sanity.chebV_neg",
+        "statement": "MarkovUnicity.chebV 5 ≠ 122"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2.b",
+          "MarkovUnicity.Mat2.cohnA"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_cohnA_pos",
+        "statement": "MarkovUnicity.Mat2.cohnA.b = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.cohnFrom",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB"
+        ],
+        "name": "MarkovUnicity.Sanity.cohnFrom_neg",
+        "statement": "(MarkovUnicity.cohnFrom MarkovUnicity.Mat2.cohnA MarkovUnicity.Mat2.cohnB [false]).2 ≠ MarkovUnicity.Mat2.cohnB"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MarkovUnicity.Sanity.theorem3_2_b5_single_root_nonvacuous",
+        "statement": "∃ (y : ℤ) (_ : 4 ≤ y), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple",
+          "MarkovUnicity.IsNonFibNonPell"
+        ],
+        "name": "MarkovUnicity.Sanity.theorem2_3_minus_width_bound_nonvacuous",
+        "statement": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : 13 ≤ z) (_ : MarkovUnicity.IsNonFibNonPell z), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2.IsSL2",
+          "MarkovUnicity.Mat2.cohnA"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_isSL2_pos",
+        "statement": "MarkovUnicity.Mat2.cohnA.IsSL2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.IsMarkovTriple"
+        ],
+        "name": "MarkovUnicity.Sanity.markov_unique_two_mul_prime_pow_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ (2 * p ^ k)) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ (2 * p ^ k)), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.IsCharRoot"
+        ],
+        "name": "MarkovUnicity.Sanity.isCharRoot_neg",
+        "statement": "¬MarkovUnicity.IsCharRoot 1 2 5 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MarkovUnicity.zA3"
+        ],
+        "name": "MarkovUnicity.Sanity.zA3_neg",
+        "statement": "MarkovUnicity.zA3 1 ≠ 541"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MarkovUnicity.Mat2",
+          "MarkovUnicity.Mat2.mul",
+          "MarkovUnicity.Mat2.cohnA",
+          "MarkovUnicity.Mat2.cohnB",
+          "MarkovUnicity.Mat2.mk"
+        ],
+        "name": "MarkovUnicity.Sanity.mat2_mul_pos",
+        "statement": "MarkovUnicity.Mat2.cohnA.mul MarkovUnicity.Mat2.cohnB = { a := 12, b := 5, c := 7, d := 3 }"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "04223ecbe7d7a9c89265e099e4e82d518ee6b6636290e7913acbab3ae7651350",
+    "open_problems": {
+      "MarkovUnicity.FrobeniusMarkovUnicity": {
+        "statement": "∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z",
+        "statement_sha256": "1c24722738617f0558ee8c3f3a8569750a39385841c22e162ea0ce1a63af3387"
+      }
+    },
+    "conditional": {
+      "MarkovUnicity.markov_collision_vieta_quadratic": {
+        "claim_id": "C14",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "proposition": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True"
+      },
+      "MarkovUnicity.theorem1_unitary_collision_bounds": {
+        "claim_id": "C15",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "proposition": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True"
+      },
+      "MarkovUnicity.theorem2_2_companion_splits": {
+        "claim_id": "C21",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "proposition": "∃ (x₁ : ℕ) (y₁ : ℕ) (x₂ : ℕ) (y₂ : ℕ) (z : ℕ) (_ : MarkovUnicity.IsMarkovTriple x₁ y₁ z) (_ : MarkovUnicity.IsMarkovTriple x₂ y₂ z) (_ : (x₁, y₁) ≠ (x₂, y₂)), True"
+      }
+    },
+    "cited_hypotheses": [
+      "MarkovUnicity.MarkovUniqueUpTo10Pow300"
+    ],
+    "cited_binders": {
+      "MarkovUnicity.corollary1_1_even": [
+        "huniq"
+      ],
+      "MarkovUnicity.corollary1_1_odd": [
+        "huniq"
+      ]
+    }
+  },
+  "target": "MarkovUnicity",
+  "spec_file": "Challenge.lean",
+  "blind_spec_file": null,
+  "sanity_file": "MarkovUnicity/Sanity.lean",
+  "source_doc": "/work/build/markov-unicity/lean/sources/claims.md",
+  "source_files": 7,
+  "sources_sha256": "9698557c378348545336eb6b59d2af2a7749c454a22217f73d85f66135a023e3",
+  "per_file_sha256": {
+    "MarkovUnicity.lean": "9fd46f66c6d434ad57cbe96e229190ec0b18901931e803a0153084acc4d0fd7b",
+    "MarkovUnicity/Basic.lean": "098e21880898a565bd011c2d8b712f1e81c278ddd8018549cd42651f7830f466",
+    "MarkovUnicity/CompanionWidth.lean": "e6de9f83421631d84cc64ef42b33f09f4ab7ae1d86f6013787212092deca5b56",
+    "MarkovUnicity/GeneralizedMarkov.lean": "185b09efc8d6aeacfa711f02a65a50bcc66ff62dad583caaf003837b69b083bd",
+    "MarkovUnicity/Sanity.lean": "4bc7cc2e7ae6108c5538739258d6334a87a66f4789a38d7081ac93a946c62cef",
+    "MarkovUnicity/UnitaryBounds.lean": "e9a31bcc2c22cb5e50d9781e6f01b19e40ee9b062e858b542e2912b8d9ca8364",
+    "MarkovUnicity/Verify.lean": "931c5ca001439af7b9ac91611883d6cc1e1b72441db5cd25c104505aa8652298"
+  },
+  "inputs_sha256": {
+    "MarkovUnicity/Verify.lean": "931c5ca001439af7b9ac91611883d6cc1e1b72441db5cd25c104505aa8652298",
+    "MarkovUnicity.lean": "9fd46f66c6d434ad57cbe96e229190ec0b18901931e803a0153084acc4d0fd7b",
+    "MarkovUnicity/Basic.lean": "098e21880898a565bd011c2d8b712f1e81c278ddd8018549cd42651f7830f466",
+    "MarkovUnicity/CompanionWidth.lean": "e6de9f83421631d84cc64ef42b33f09f4ab7ae1d86f6013787212092deca5b56",
+    "MarkovUnicity/GeneralizedMarkov.lean": "185b09efc8d6aeacfa711f02a65a50bcc66ff62dad583caaf003837b69b083bd",
+    "MarkovUnicity/UnitaryBounds.lean": "e9a31bcc2c22cb5e50d9781e6f01b19e40ee9b062e858b542e2912b8d9ca8364",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b064ce1e6045a7a7462bbfb822e529562793499324ba5e192f01ce147621867d"
+  },
+  "per_file_code_signatures": {
+    "MarkovUnicity.lean": {
+      "code_sha256": "98aebf8788986990957e42322b8bc6bcb65dfffd4c92c387c4fa883813a667e2",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/Basic.lean": {
+      "code_sha256": "db219a1c0aa7e3497cb0e83334f39ffddaf79a7eee4b914f34472e89c6fa0763",
+      "code_lines": 1397,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          182,
+          false,
+          "mod_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "mod_doc"
+        ],
+        [
+          457,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          471,
+          false,
+          "decl_doc"
+        ],
+        [
+          486,
+          false,
+          "decl_doc"
+        ],
+        [
+          507,
+          false,
+          "decl_doc"
+        ],
+        [
+          616,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          706,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          741,
+          false,
+          "decl_doc"
+        ],
+        [
+          881,
+          false,
+          "decl_doc"
+        ],
+        [
+          932,
+          false,
+          "decl_doc"
+        ],
+        [
+          1023,
+          false,
+          "decl_doc"
+        ],
+        [
+          1035,
+          false,
+          "decl_doc"
+        ],
+        [
+          1086,
+          false,
+          "decl_doc"
+        ],
+        [
+          1146,
+          false,
+          "mod_doc"
+        ],
+        [
+          1146,
+          false,
+          "decl_doc"
+        ],
+        [
+          1180,
+          false,
+          "decl_doc"
+        ],
+        [
+          1345,
+          false,
+          "decl_doc"
+        ],
+        [
+          1360,
+          false,
+          "decl_doc"
+        ],
+        [
+          1384,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/CompanionWidth.lean": {
+      "code_sha256": "e17c010fbc6d4959e4d8b19d714fc90463612340d4cb9b00c827606e05804348",
+      "code_lines": 671,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          375,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          419,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "mod_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          473,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          534,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          609,
+          false,
+          "decl_doc"
+        ],
+        [
+          626,
+          false,
+          "decl_doc"
+        ],
+        [
+          643,
+          false,
+          "decl_doc"
+        ],
+        [
+          661,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/GeneralizedMarkov.lean": {
+      "code_sha256": "7713b4cc06f0f100f367935a8b40122c3fcb8a09c14d168fc6345b0bd4860f2c",
+      "code_lines": 582,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          382,
+          false,
+          "decl_doc"
+        ],
+        [
+          414,
+          false,
+          "mod_doc"
+        ],
+        [
+          414,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/Sanity.lean": {
+      "code_sha256": "fd8d4f6ecf803aa4dfd77aa126aa6aa5383683dbda18a15401398fafbbde3b6f",
+      "code_lines": 400,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          40,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "mod_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "mod_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/UnitaryBounds.lean": {
+      "code_sha256": "2005967397f79dfe4c2f3f189332b88fec08b2a8a9f52ec3f80c152ede82901a",
+      "code_lines": 1000,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "mod_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          322,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "mod_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          558,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          629,
+          false,
+          "decl_doc"
+        ],
+        [
+          663,
+          false,
+          "decl_doc"
+        ],
+        [
+          695,
+          false,
+          "decl_doc"
+        ],
+        [
+          749,
+          false,
+          "decl_doc"
+        ],
+        [
+          783,
+          false,
+          "decl_doc"
+        ],
+        [
+          860,
+          false,
+          "mod_doc"
+        ],
+        [
+          860,
+          false,
+          "decl_doc"
+        ],
+        [
+          862,
+          false,
+          "decl_doc"
+        ],
+        [
+          921,
+          false,
+          "decl_doc"
+        ],
+        [
+          943,
+          false,
+          "decl_doc"
+        ],
+        [
+          967,
+          false,
+          "decl_doc"
+        ],
+        [
+          983,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MarkovUnicity/Verify.lean": {
+      "code_sha256": "30779f05f9cbc68758ddab48511929a886d2f18de4230be45e705134d1d1ff95",
+      "code_lines": 336,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b064ce1e6045a7a7462bbfb822e529562793499324ba5e192f01ce147621867d",
+    "lakefile.toml": "92a3380b7e7f829b11a1935078b53c28b4a221e952b6a38b55f6547ad82df693"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "fidelity_graded": true,
+  "audit": {
+    "ok": true,
+    "file": "audit.md"
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "MarkovUnicity.Sanity.markov_triple_1_1_2",
+      "MarkovUnicity.Sanity.markov_triple_1_2_5",
+      "MarkovUnicity.Sanity.markov_triple_1_5_13",
+      "MarkovUnicity.Sanity.markov_triple_1_13_34",
+      "MarkovUnicity.Sanity.markov_triple_34_135137_13782649",
+      "MarkovUnicity.Sanity.nonFibNonPell_13782649",
+      "MarkovUnicity.Sanity.isMarkovTriple_pos",
+      "MarkovUnicity.Sanity.isMarkovTriple_neg",
+      "MarkovUnicity.Sanity.isMarkovNumber_pos",
+      "MarkovUnicity.Sanity.isMarkovNumber_neg",
+      "MarkovUnicity.Sanity.isUniqueMarkov_pos",
+      "MarkovUnicity.Sanity.isUniqueMarkov_neg",
+      "MarkovUnicity.Sanity.oddPart2_pos",
+      "MarkovUnicity.Sanity.oddPart2_neg",
+      "MarkovUnicity.Sanity.isCharRoot_pos",
+      "MarkovUnicity.Sanity.isCharRoot_neg",
+      "MarkovUnicity.Sanity.mat2_pos",
+      "MarkovUnicity.Sanity.mat2_neg",
+      "MarkovUnicity.Sanity.mat2_mul_pos",
+      "MarkovUnicity.Sanity.mat2_mul_neg",
+      "MarkovUnicity.Sanity.mat2_tr_pos",
+      "MarkovUnicity.Sanity.mat2_tr_neg",
+      "MarkovUnicity.Sanity.mat2_isSL2_pos",
+      "MarkovUnicity.Sanity.mat2_isSL2_neg",
+      "MarkovUnicity.Sanity.mat2_cohnA_pos",
+      "MarkovUnicity.Sanity.mat2_cohnA_neg",
+      "MarkovUnicity.Sanity.mat2_cohnB_pos",
+      "MarkovUnicity.Sanity.mat2_cohnB_neg",
+      "MarkovUnicity.Sanity.cohnFrom_pos",
+      "MarkovUnicity.Sanity.cohnFrom_neg",
+      "MarkovUnicity.Sanity.cohnInv_pos",
+      "MarkovUnicity.Sanity.cohnInv_neg",
+      "MarkovUnicity.Sanity.markovUniqueUpTo_pos",
+      "MarkovUnicity.Sanity.markovUniqueUpTo_neg",
+      "MarkovUnicity.Sanity.companionM_pos",
+      "MarkovUnicity.Sanity.companionM_neg",
+      "MarkovUnicity.Sanity.companionD_pos",
+      "MarkovUnicity.Sanity.companionD_neg",
+      "MarkovUnicity.Sanity.companionS_pos",
+      "MarkovUnicity.Sanity.companionS_neg",
+      "MarkovUnicity.Sanity.isNonFibNonPell_pos",
+      "MarkovUnicity.Sanity.isNonFibNonPell_neg",
+      "MarkovUnicity.Sanity.isGenMarkov_pos",
+      "MarkovUnicity.Sanity.isGenMarkov_neg",
+      "MarkovUnicity.Sanity.isPosOrderedGenMarkov_pos",
+      "MarkovUnicity.Sanity.isPosOrderedGenMarkov_neg",
+      "MarkovUnicity.Sanity.isStrictGenMarkov_pos",
+      "MarkovUnicity.Sanity.isStrictGenMarkov_neg",
+      "MarkovUnicity.Sanity.sortTriple_pos",
+      "MarkovUnicity.Sanity.sortTriple_neg",
+      "MarkovUnicity.Sanity.vietaFlipStep_pos",
+      "MarkovUnicity.Sanity.vietaFlipStep_neg",
+      "MarkovUnicity.Sanity.vietaDescendStep_pos",
+      "MarkovUnicity.Sanity.vietaDescendStep_neg",
+      "MarkovUnicity.Sanity.vietaDescends_pos",
+      "MarkovUnicity.Sanity.isVietaRoot_pos",
+      "MarkovUnicity.Sanity.vietaDescends_neg",
+      "MarkovUnicity.Sanity.isVietaRoot_neg",
+      "MarkovUnicity.Sanity.chebV_pos",
+      "MarkovUnicity.Sanity.chebV_neg",
+      "MarkovUnicity.Sanity.zA3_pos",
+      "MarkovUnicity.Sanity.zA3_neg",
+      "MarkovUnicity.Sanity.bA3_pos",
+      "MarkovUnicity.Sanity.bA3_neg",
+      "MarkovUnicity.Sanity.cohnFrom_inv_nonvacuous",
+      "MarkovUnicity.Sanity.markov_exists_cohn_nonvacuous",
+      "MarkovUnicity.Sanity.cohn_middle_injective_nonvacuous",
+      "MarkovUnicity.Sanity.cohn_node_charRoot_nonvacuous",
+      "MarkovUnicity.Sanity.markov_exists_charRoot_nonvacuous",
+      "MarkovUnicity.Sanity.markov_charRoot_unique_nonvacuous",
+      "MarkovUnicity.Sanity.markov_triple_unique_of_charRoot_nonvacuous",
+      "MarkovUnicity.Sanity.markov_pairwise_coprime_nonvacuous",
+      "MarkovUnicity.Sanity.markov_odd_prime_dvd_mod_four_nonvacuous",
+      "MarkovUnicity.Sanity.markov_number_mod_four_nonvacuous",
+      "MarkovUnicity.Sanity.markov_number_even_mod_32_nonvacuous",
+      "MarkovUnicity.Sanity.markov_unique_prime_pow_nonvacuous",
+      "MarkovUnicity.Sanity.markov_unique_two_mul_prime_pow_nonvacuous",
+      "MarkovUnicity.Sanity.cofactor_unicity_of_bound_odd_nonvacuous",
+      "MarkovUnicity.Sanity.cofactor_unicity_of_bound_even_nonvacuous",
+      "MarkovUnicity.Sanity.corollary1_1_odd_nonvacuous",
+      "MarkovUnicity.Sanity.corollary1_1_even_nonvacuous",
+      "MarkovUnicity.Sanity.theorem2_1_companion_bounds_nonvacuous",
+      "MarkovUnicity.Sanity.nonFibNonPell_x_ge_five_nonvacuous",
+      "MarkovUnicity.Sanity.theorem2_3_minus_width_bound_nonvacuous",
+      "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow_nonvacuous",
+      "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow_nonvacuous",
+      "MarkovUnicity.Sanity.genMarkov_rescale_iff_nonvacuous",
+      "MarkovUnicity.Sanity.vietaDescends_preserves_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_1_chebyshev_multiplicity_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_2_parabolic_family_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_2_b5_single_root_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_2_b5_unique_vieta_root_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_2_b5_all_descend_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_3_a3_infinite_primitive_nonvacuous",
+      "MarkovUnicity.Sanity.theorem3_3_bA3_pos_nonvacuous",
+      "MarkovUnicity.Sanity.markov_collision_conditional_receipt"
+    ],
+    "nonvacuous_witnesses": 31,
+    "positive_tests": 35,
+    "negative_tests": 30,
+    "errors": []
+  },
+  "blind_spec": null,
+  "conditional_on_open_problem": {
+    "class": "conditional-on-open-problem",
+    "claims": [
+      {
+        "claim_id": "C14",
+        "lean_theorem": "MarkovUnicity.markov_collision_vieta_quadratic",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C15",
+        "lean_theorem": "MarkovUnicity.theorem1_unitary_collision_bounds",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C21",
+        "lean_theorem": "MarkovUnicity.theorem2_2_companion_splits",
+        "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+        "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "kernel_bound": true
+      }
+    ],
+    "open_problems": [
+      {
+        "lean_def": "MarkovUnicity.FrobeniusMarkovUnicity",
+        "statement": "∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z",
+        "statement_sha256": "1c24722738617f0558ee8c3f3a8569750a39385841c22e162ea0ce1a63af3387"
+      }
+    ],
+    "g11_summary": "41 of 43 claims exact in Lean: 38 witnessed, 3 conditional on a counterexample to MarkovUnicity.FrobeniusMarkovUnicity; the open problem itself is not proved and not counted"
+  }
+}

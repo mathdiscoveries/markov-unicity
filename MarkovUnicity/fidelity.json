@@ -1,0 +1,728 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "9698557c378348545336eb6b59d2af2a7749c454a22217f73d85f66135a023e3",
+  "packet_sha256": "04223ecbe7d7a9c89265e099e4e82d518ee6b6636290e7913acbab3ae7651350",
+  "spec_author": {
+    "model": "gemini-4-neon-xhigh",
+    "family": "google"
+  },
+  "auditors": [
+    {
+      "seat": "lean-auditor-blind",
+      "model": "claude-sonnet-5-5-high",
+      "family": "anthropic",
+      "harness": "agy",
+      "date": "2026-12-01",
+      "verdict": "PASS",
+      "blocking_reds": 0
+    }
+  ],
+  "open_problems": [
+    {
+      "lean_def": "MarkovUnicity.FrobeniusMarkovUnicity",
+      "source_quote": "**Frobenius's Unicity Conjecture (1913):** Every Markov number $z$ is the\n> maximum coordinate of **at most one** normalized Markov triple $(x, y, z)$.",
+      "lean_statement_sha256": "1c24722738617f0558ee8c3f3a8569750a39385841c22e162ea0ce1a63af3387",
+      "open_citation": "Frobenius (1913); open as of 2026 per Silverman, Notices of the AMS 73(5), May 2026, 367-375, and google-deepmind/formal-conjectures #7863 and #7865 (as cited in claims.md and BARRIERS.md)",
+      "blind_rendering": "The proposition that IsUniqueMarkov z holds for every natural number z: for every z ∈ ℕ, any two ordered Markov triples (x₁, y₁, z) and (x₂, y₂, z) with 0 < x ≤ y ≤ z and x² + y² + z² = 3xyz have x₁ = x₂ and y₁ = y₂. This is the full Frobenius Markov unicity conjecture, stated for all z and vacuous at any z that is not the largest entry of a Markov triple. It is only a definition of a Prop: no theorem in the packet proves it or takes it as a hypothesis."
+    }
+  ],
+  "external_hypotheses": [
+    {
+      "name": "MarkovUnicity.MarkovUniqueUpTo10Pow300",
+      "declaration": "MarkovUnicity.MarkovUniqueUpTo10Pow300",
+      "class": "external_compute_scale",
+      "citation": "Exhaustive magnitude-complete Markov tree certification up to z <= 10^300 (86,518 triples, 0 collisions) in evidence/pod/theoretician/m1_verify.py and m1_receipt.json (SHA-256 8962611f3ab09a93cda53eb8c2868c2f46ba984e15d3a7098dc1350f6840c28f), independently cross-checked in verify_markov.py and blind_verify_markov.py; the seat also recounted the tree (86,518 triples including the two singular ones, all maxima distinct) in under a second.",
+      "atomic": true,
+      "used_by": [
+        "MarkovUnicity.corollary1_1_odd",
+        "MarkovUnicity.corollary1_1_even"
+      ],
+      "barrier": "BARRIERS.md section 2 (external_compute_scale): exhaustive z <= 10^300 enumeration of 86,518 triples (about 1,000-bit arithmetic) is taken as an explicit hypothesis rather than a kernel computation.",
+      "notes": "Strictly atomic: the kernel-extracted body is exactly MarkovUniqueUpTo (10 ^ 300) = forall z <= 10^300, IsUniqueMarkov z. It carries no algebraic or modular proof step; all of that content (Theorem 1, unitary split, cofactor bound) is proved in Lean in cofactor_unicity_of_bound_odd/even and used with (2*10^75)^4 = 16*10^300 below 27*10^300+82 and 18*10^300+13. It is never asserted or proved."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "lean_theorem": "MarkovUnicity.cohnFrom_inv",
+      "informal_statement": "$\\operatorname{tr}(M) = 3 M_{01}$ and $M_{01} = z$ at every Cohn node.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "5eaa3e9e284a95b12a5802eafd175f398652e86b6c4b246c586a1143a6eb1118",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.cohnFrom_inv_nonvacuous",
+      "claim_id": "C01"
+    },
+    {
+      "id": "C02",
+      "lean_theorem": "MarkovUnicity.markov_exists_cohn",
+      "informal_statement": "the binary Cohn tree generates every normalized Markov triple with $z \\ge 5$ with\n>    $\\operatorname{tr}(M) = 3 M_{01}$ and $M_{01} = z$ at every Cohn node.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "04dd7b934f5f2041dbca91544c1dc73ff40a290dd7c575d65365d60cea1b9e23",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_exists_cohn_nonvacuous",
+      "claim_id": "C02"
+    },
+    {
+      "id": "C03",
+      "lean_theorem": "MarkovUnicity.cohn_middle_injective",
+      "informal_statement": "Distinct Cohn tree paths produce distinct middle\n>    matrices $M = L R$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "3cf43388b5018d25b5eec713cfef4f971a8fcfba560182a6e29b38ef61a105e1",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.cohn_middle_injective_nonvacuous",
+      "claim_id": "C03"
+    },
+    {
+      "id": "C04",
+      "lean_theorem": "MarkovUnicity.cohn_node_charRoot",
+      "informal_statement": "$z < 2 d < 2 z$ for all $z \\ge 5$; setting $u = z - d$ gives $0 < 2 u < z$,\n>    $u^2 + 1 \\equiv 0 \\pmod z$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "8c49f5f3c66eb53a1f846ef3cd2805fe92668ae0595a842d92628bd19fa0f579",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.cohn_node_charRoot_nonvacuous",
+      "claim_id": "C04"
+    },
+    {
+      "id": "C05",
+      "lean_theorem": "MarkovUnicity.markov_exists_charRoot",
+      "informal_statement": "setting $u = z - d$ gives $0 < 2 u < z$,\n>    $u^2 + 1 \\equiv 0 \\pmod z$, and $x \\equiv u y \\pmod z$ or $y \\equiv u x \\pmod z$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "553f0e7aa06920aafe7d11a3a7d995b9b0ced53eb4cd49cc9a171204cd38489e",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_exists_charRoot_nonvacuous",
+      "claim_id": "C05"
+    },
+    {
+      "id": "C06",
+      "lean_theorem": "MarkovUnicity.markov_charRoot_unique",
+      "informal_statement": "$x \\equiv u y \\pmod z$ or $y \\equiv u x \\pmod z$,\n>    uniquely determined by $(x, y, z)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "48389920b93462b8d2a841a965c0d7d255e81df0a2e9a3699984a27c44cee770",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_charRoot_unique_nonvacuous",
+      "claim_id": "C06"
+    },
+    {
+      "id": "C07",
+      "lean_theorem": "MarkovUnicity.markov_triple_unique_of_charRoot",
+      "informal_statement": "and $(z, u)$ with $z \\ge 5$ uniquely determines the normalized Markov\n>    triple $(x, y, z)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "7f0b6b173cc00ad79ed4823e9a51a4c6ce7069f7bfb7e4304a72729236b6d0c7",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_triple_unique_of_charRoot_nonvacuous",
+      "claim_id": "C07"
+    },
+    {
+      "id": "C08",
+      "lean_theorem": "MarkovUnicity.markov_pairwise_coprime",
+      "informal_statement": "Every normalized Markov triple is pairwise coprime;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "548e2864028abd977601a9991c1d37691b74df3e8e3294e7065ca6d3e548cfee",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_pairwise_coprime_nonvacuous",
+      "claim_id": "C08"
+    },
+    {
+      "id": "C09",
+      "lean_theorem": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+      "informal_statement": "every odd prime $p \\mid x, y, z$ satisfies\n> $p \\equiv 1 \\pmod 4$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "dc43213fae7a96022008a3cf3d66ed54f0d78b0247ad2fc1eb88ab6db91b526d",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_odd_prime_dvd_mod_four_nonvacuous",
+      "claim_id": "C09"
+    },
+    {
+      "id": "C10",
+      "lean_theorem": "MarkovUnicity.markov_number_mod_four",
+      "informal_statement": "every Markov number satisfies $z \\equiv 1$ or $2 \\pmod 4$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "003353f3631086cb7f4cfdd84f6d1cf824bea0d86298d9a9a1032bd30faaa3c8",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_number_mod_four_nonvacuous",
+      "claim_id": "C10"
+    },
+    {
+      "id": "C11",
+      "lean_theorem": "MarkovUnicity.markov_number_even_mod_32",
+      "informal_statement": "every even\n> Markov number satisfies $z \\equiv 2 \\pmod{32}$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d860172368004369368200266bf7f2b9686b256c3b926d36b9a522751cacb5c1",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_number_even_mod_32_nonvacuous",
+      "claim_id": "C11"
+    },
+    {
+      "id": "C12",
+      "lean_theorem": "MarkovUnicity.markov_unique_prime_pow",
+      "informal_statement": "every Markov number of the form $z = p^k$\n> or $z = 2 p^k$ ($p$ prime, $k \\ge 0$) is unconditionally unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "2273e82b4e1f767af01a9007cf0cc66fbb5ded34de3d02e9e5b52c891f83f822",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_unique_prime_pow_nonvacuous",
+      "claim_id": "C12"
+    },
+    {
+      "id": "C13",
+      "lean_theorem": "MarkovUnicity.markov_unique_two_mul_prime_pow",
+      "informal_statement": "every Markov number of the form $z = p^k$\n> or $z = 2 p^k$ ($p$ prime, $k \\ge 0$) is unconditionally unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "1fa40c48232cf936bfd97394adc38fe9d9ec41017950fee9375cb7432ba2ae0e",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.markov_unique_two_mul_prime_pow_nonvacuous",
+      "claim_id": "C13"
+    },
+    {
+      "id": "C14",
+      "lean_theorem": "MarkovUnicity.markov_collision_vieta_quadratic",
+      "informal_statement": "Suppose $z$ is a Markov number admitting two distinct normalized Markov triples\n> $(x_1, y_1, z) \\neq (x_2, y_2, z)$. Then $z \\ge 5$, and writing $\\tilde{z} = \\operatorname{oddPart}_2(z)$\n> with distinct characteristic roots $u_1 \\neq u_2$ in $(0, z/2)$ and coprime unitary factors\n> $R = \\gcd(\\tilde{z}, |u_1 - u_2|)$ and $S = \\gcd(\\tilde{z}, u_1 + u_2)$, we have\n> $\\tilde{z} = R S$, $\\gcd(R, S) = 1$, $R > 1$, $S > 1$, both $R^4$ and $S^4$ satisfy the\n> positive-parameter Vieta quadratic $F^4 = X^2 + 3 z r X + r^2$ ($X, r \\ge 1$),",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d03449891677091687828fe3dbcabeefc48064d428b29e1f276a9349557704e4",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+      "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+      "claim_id": "C14"
+    },
+    {
+      "id": "C15",
+      "lean_theorem": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "informal_statement": "Suppose $z$ is a Markov number admitting two distinct normalized Markov triples\n> $(x_1, y_1, z) \\neq (x_2, y_2, z)$. Then $z \\ge 5$, and writing $\\tilde{z} = \\operatorname{oddPart}_2(z)$\n> with distinct characteristic roots $u_1 \\neq u_2$ in $(0, z/2)$ and coprime unitary factors\n> $R = \\gcd(\\tilde{z}, |u_1 - u_2|)$ and $S = \\gcd(\\tilde{z}, u_1 + u_2)$, we have\n> $\\tilde{z} = R S$, $\\gcd(R, S) = 1$, $R > 1$, $S > 1$, both $R^4$ and $S^4$ satisfy the\n> positive-parameter Vieta quadratic $F^4 = X^2 + 3 z r X + r^2$ ($X, r \\ge 1$), and:\n> 1. If $z$ is odd: $\\min(R, S)^4 \\ge 27 z + 82$ (sharpening to $\\min(R, S)^4 \\ge 72 z + 73$ for\n>    $z \\equiv 1, 5, 17, 37 \\pmod{48}$, and $\\min(R, S)^4 \\ge 63 z + 58$ for\n>    $z \\equiv 25, 41 \\pmod{48}$).\n> 2. If $z$ is even: $z \\equiv 2 \\pmod{32}$, $z \\equiv 2$ or $34 \\pmod{96}$, $z = 2 R S$, and\n>    $\\min(R, S)^4 \\ge 18 z + 13$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "6e120dd9bf9f1f3423b439434965bf981b6ceff2270ca1bf1141ab59def97f0c",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+      "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+      "claim_id": "C15"
+    },
+    {
+      "id": "C16",
+      "lean_theorem": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+      "informal_statement": "For any $Z_{\\max}, C_{\\max}$ with `MarkovUniqueUpTo Zmax` and $C_{\\max}^4 < 27 Z_{\\max} + 82$\n> (resp. $C_{\\max}^4 < 18 Z_{\\max} + 13$), every odd Markov number $c p^k$ (resp. even $2 c p^k$)\n> with prime $p$ and $1 \\le c \\le C_{\\max}$ is unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "92b1fe83b8cc06e40f5b7bed5564bb4c35d66f8961a2cf5b460272bdaf251787",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.cofactor_unicity_of_bound_odd_nonvacuous",
+      "claim_id": "C16"
+    },
+    {
+      "id": "C17",
+      "lean_theorem": "MarkovUnicity.cofactor_unicity_of_bound_even",
+      "informal_statement": "For any $Z_{\\max}, C_{\\max}$ with `MarkovUniqueUpTo Zmax` and $C_{\\max}^4 < 27 Z_{\\max} + 82$\n> (resp. $C_{\\max}^4 < 18 Z_{\\max} + 13$), every odd Markov number $c p^k$ (resp. even $2 c p^k$)\n> with prime $p$ and $1 \\le c \\le C_{\\max}$ is unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "ced1e77caa6b10f87602893c5c0d55f427df55bc434519c1b49d898747a9ebe8",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.cofactor_unicity_of_bound_even_nonvacuous",
+      "claim_id": "C17"
+    },
+    {
+      "id": "C18",
+      "lean_theorem": "MarkovUnicity.corollary1_1_odd",
+      "informal_statement": "In particular, given the external\n> exhaustive tree certificate `MarkovUniqueUpTo10Pow300` ($z \\le 10^{300}$, $86{,}518$ triples\n> certified collision-free in `evidence/pod/theoretician/m1_verify.py`), every odd Markov number\n> $z = c p^k$ and every even Markov number $z = 2 c p^k$ ($p$ an odd prime, $k \\ge 1$,\n> $1 \\le c \\le 2 \\cdot 10^{75}$) is unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "d80ed74dbe10b875e558f0e51dccfafd660ee94f6bec01d4f1971aba3ca475b9",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.corollary1_1_odd_nonvacuous",
+      "claim_id": "C18"
+    },
+    {
+      "id": "C19",
+      "lean_theorem": "MarkovUnicity.corollary1_1_even",
+      "informal_statement": "In particular, given the external\n> exhaustive tree certificate `MarkovUniqueUpTo10Pow300` ($z \\le 10^{300}$, $86{,}518$ triples\n> certified collision-free in `evidence/pod/theoretician/m1_verify.py`), every odd Markov number\n> $z = c p^k$ and every even Markov number $z = 2 c p^k$ ($p$ an odd prime, $k \\ge 1$,\n> $1 \\le c \\le 2 \\cdot 10^{75}$) is unique.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "91a9ad8a96ed752e459478bde1914925a652b4e92dcf4beeb7768a9294890128",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.corollary1_1_even_nonvacuous",
+      "claim_id": "C19"
+    },
+    {
+      "id": "C20",
+      "lean_theorem": "MarkovUnicity.theorem2_1_companion_bounds",
+      "informal_statement": "$(3 z - 2)(3 m_i - 2) = D_i^2 + 4$ with $0 < 2 D_i < 3 z - 2$, and\n>    $(3 z + 2)(3 m_i + 2) = S_i^2 + 4$ with $0 < 2 S_i < 3 z + 2$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "59f9714a8ba00f37404db2bb643fe3da98a3326314c9e598c3c3110d38e1d60e",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem2_1_companion_bounds_nonvacuous",
+      "claim_id": "C20"
+    },
+    {
+      "id": "C21",
+      "lean_theorem": "MarkovUnicity.theorem2_2_companion_splits",
+      "informal_statement": "If two distinct normalized triples collide at $z$, then $z \\ge 13$, $D_1 \\neq D_2$,\n>    $S_1 \\neq S_2$, and for odd $z$ both $3 z - 2$ and $3 z + 2$ admit nontrivial coprime\n>    unitary splits bounded by $D_1 + D_2$ and $S_1 + S_2$ respectively; for even $z$,\n>    $z \\ge 34$, $4 \\mid (3 z - 2)$, $(3 z - 2)/4$ is odd, $2 \\mid D_i$,\n>    $140 (D_1 / 2 + D_2 / 2) < 99 z < 140 ((3 z - 2)/4)$, and $(3 z - 2)/4$ admits a nontrivial\n>    coprime unitary split bounded by $(D_1 + D_2)/2$; and if $z \\ge 459$ is non-Fibonacci,\n>    non-Pell then $5 (S_1 + S_2) < 3 z + 2$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "bf55f8502dcdd126f52a65a40ebad9c6a205f9deaa0f4ac25b0b8863bc8b799f",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "conditional_witness": "MarkovUnicity.Sanity.markov_collision_conditional_receipt",
+      "open_problem": "MarkovUnicity.FrobeniusMarkovUnicity",
+      "claim_id": "C21"
+    },
+    {
+      "id": "C22",
+      "lean_theorem": "MarkovUnicity.nonFibNonPell_x_ge_five",
+      "informal_statement": "Every triple $(x_i, y_i, z)$ at\n>    a non-Fibonacci, non-Pell Markov number $z \\ge 13$ ($k^2 + 4 \\neq 5 z^2$, $k^2 + 1 \\neq 2 z^2$)\n>    satisfies $x_i \\ge 5$, $14 y_i < z$ (and $17 y_i < z$ if $x_i \\ge 6$),",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "9264aae5be44f73fe11218a3c874bf4e44d4e4679dd16106232524351f0c7d2f",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.nonFibNonPell_x_ge_five_nonvacuous",
+      "claim_id": "C22"
+    },
+    {
+      "id": "C23",
+      "lean_theorem": "MarkovUnicity.theorem2_3_minus_width_bound",
+      "informal_statement": "and for any two triples\n>    at $z$, $7 (D_1 + D_2) < 3 z$ and $5 (D_1 + D_2) < 3 z - 2$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d46ca6cd9d3a0456be33fb65899eb3e04c6d5fd8c2bc83c4c9b08dce1d439870",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem2_3_minus_width_bound_nonvacuous",
+      "claim_id": "C23"
+    },
+    {
+      "id": "C24",
+      "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "informal_statement": "Consequently, any odd\n>    non-Fibonacci, non-Pell Markov number $z$ is unconditionally unique with zero tree search\n>    whenever $3 z - 2 = 5 q^e$ ($z \\ge 13$) or $3 z + 2 = 5 q^e$ ($z \\ge 459$) for any odd prime\n>    $q$ and $e \\ge 1$",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "abd515d2e24a854859ebb6a5b37d674fbd846eb3cca181f74770b8aaafbb8510",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow_nonvacuous",
+      "claim_id": "C24"
+    },
+    {
+      "id": "C25",
+      "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+      "informal_statement": "Consequently, any odd\n>    non-Fibonacci, non-Pell Markov number $z$ is unconditionally unique with zero tree search\n>    whenever $3 z - 2 = 5 q^e$ ($z \\ge 13$) or $3 z + 2 = 5 q^e$ ($z \\ge 459$) for any odd prime\n>    $q$ and $e \\ge 1$",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "f3728bfa9f84ae8d331c8b18433bf0bf2ad9aca6586fb0e5a55f018e8970c9a0",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow_nonvacuous",
+      "claim_id": "C25"
+    },
+    {
+      "id": "C26",
+      "lean_theorem": "MarkovUnicity.witness_14701_theorem2_3",
+      "informal_statement": "witnessed at $(29, 169, 14701)$, a non-Fibonacci, non-Pell unique\n>    Markov number",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "727e818d5823f857e91a8b81a8b9db865f423dc0b7a8cb0e26d265d0273c8a57",
+      "claim_id": "C26"
+    },
+    {
+      "id": "C27",
+      "lean_theorem": "MarkovUnicity.witness_1325_triple_escapee",
+      "informal_statement": "alongside triple-composite escapee witness $(13, 34, 1325)$",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "70b07ce2d66c88047eb2d6d1b91bd7cf9a33e0e9854b4e99abbefbeba07f0796",
+      "claim_id": "C27"
+    },
+    {
+      "id": "C28",
+      "lean_theorem": "MarkovUnicity.genMarkov_rescale_iff",
+      "informal_statement": "Under $(X, Y, Z) = (a x, a y, a z)$ ($a \\neq 0$), $x^2 + y^2 + z^2 = a x y z + b$\n> maps equivalently to $X^2 + Y^2 + Z^2 = X Y Z + a^2 b$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "c2bbf1e96c13689a0afef6fca25bd6785aadb652cd4fc5aa827c10a9006a6ef0",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.genMarkov_rescale_iff_nonvacuous",
+      "claim_id": "C28"
+    },
+    {
+      "id": "C29",
+      "lean_theorem": "MarkovUnicity.vietaDescends_preserves",
+      "informal_statement": "strictly sum-reducing chains of\n> positive coordinate Vieta flips preserve positive ordered solutions.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "b13eff98974cbb1523fcf4ec14212e7ba46602751d8c8ad6ba883c20e02e7efb",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.vietaDescends_preserves_nonvacuous",
+      "claim_id": "C29"
+    },
+    {
+      "id": "C30",
+      "lean_theorem": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "informal_statement": "For $v_0 = 2, v_1 = 3, v_{n+2} = 3 v_{n+1} - v_n$ and\n>    every $n \\ge 5$, $z = v_n$ is the maximum of $\\lfloor (n - 1) / 2 \\rfloor$ distinct strictly\n>    ordered solutions $(v_j, v_{n-j}, v_n)$ ($1 \\le j \\le \\lfloor (n - 1)/2 \\rfloor$) to\n>    $x^2 + y^2 + z^2 = x y z + 4$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "a154aa813d14d74eecec30b96741563f778e09af93c0125b8f41d1f2418c0a3a",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_1_chebyshev_multiplicity_nonvacuous",
+      "claim_id": "C30"
+    },
+    {
+      "id": "C31",
+      "lean_theorem": "MarkovUnicity.theorem3_1_single_tree_123",
+      "informal_statement": "including the single-tree collision $(3, 47, 123)$ and\n>    $(7, 18, 123)$ both descending to Vieta root $(2, 3, 3)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "de3a5bbe3d339910f6e1f67e6138de5eab7b57d264cbf0fc0f3ad3b104edd350",
+      "claim_id": "C31"
+    },
+    {
+      "id": "C32",
+      "lean_theorem": "MarkovUnicity.theorem3_2_parabolic_family",
+      "informal_statement": "every $y \\ge m + 3$, $z = y(y + m) - 2$ is shared by the two distinct strictly ordered\n>    triples $(2, z - m, z)$ and $(y, y + m, z)$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "e7ec8aa3a53626723f12b19ba94772b51a92b4cdff17e484dc0692851eeb7d3e",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_2_parabolic_family_nonvacuous",
+      "claim_id": "C32"
+    },
+    {
+      "id": "C33",
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_single_root",
+      "informal_statement": "at $m = 1$ ($b = 5$), both triples descend to\n>    $(1, 2, 2)$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "e45cd57d53534d5f5b63b07b24034018c601d3f38c67caecfe0300312612acdc",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_2_b5_single_root_nonvacuous",
+      "claim_id": "C33"
+    },
+    {
+      "id": "C34",
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_unique_vieta_root",
+      "informal_statement": "$(1, 2, 2)$ is the unique positive ordered Vieta root of\n>    $x^2 + y^2 + z^2 = x y z + 5$,",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "7d8abcad66ed09bbe980c885b7b5b0dfc4f9bb1fc003e3ac34a6c0513ece1a72",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_2_b5_unique_vieta_root_nonvacuous",
+      "claim_id": "C34"
+    },
+    {
+      "id": "C35",
+      "lean_theorem": "MarkovUnicity.theorem3_2_b5_all_descend",
+      "informal_statement": "and every positive ordered solution descends to $(1, 2, 2)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "702115f31bfb8179407c45054bec96ba058df1209715aa52ea695b35bb39f10f",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_2_b5_all_descend_nonvacuous",
+      "claim_id": "C35"
+    },
+    {
+      "id": "C36",
+      "lean_theorem": "MarkovUnicity.theorem3_3_a3_infinite_primitive",
+      "informal_statement": "For every $n \\ge 1$ ($k = 6 n + 1$), $z_k = (k^4 + 2 k^3 + 3 k^2 + 2 k + 4) / 6 \\in \\mathbb{Z}$\n>      is shared by two distinct primitive ($\\gcd(x_i, y_i, z_k) = 1$) strictly ordered triples\n>      $(1, k^2 + k + 2, z_k)$ and $(k, k + 1, z_k)$ on $x^2 + y^2 + z^2 = 3 x y z + b_k$ with",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "3c5fad54c1cb0a378444fa5cd9583794f4df504e9696b53f7e716a579f5e9a8b",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_3_a3_infinite_primitive_nonvacuous",
+      "claim_id": "C36"
+    },
+    {
+      "id": "C37",
+      "lean_theorem": "MarkovUnicity.theorem3_3_bA3_pos",
+      "informal_statement": "$x^2 + y^2 + z^2 = 3 x y z + b_k$ with\n>      $b_k > 0$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d2c3e793bd01dd2a2338b5e42d5febc623e50b9b50716c3bb667d909eeee01ff",
+      "nonvacuous_witness": "MarkovUnicity.Sanity.theorem3_3_bA3_pos_nonvacuous",
+      "claim_id": "C37"
+    },
+    {
+      "id": "C38",
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg30",
+      "informal_statement": "at $b = -30$,\n>      $(1, 128, 335)$ and $(7, 16, 335)$ descend to $(1, 5, 7)$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "c6680e459b9b78bfee5c79bc30d590d134d482e2528f1c0141fec342ebf806ee",
+      "claim_id": "C38"
+    },
+    {
+      "id": "C39",
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg132",
+      "informal_statement": "at $b = -132$, $(2, 133, 775)$\n>      and $(7, 37, 775)$ descend to $(2, 5, 7)$;",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "00ab03b8b80fb70e6d30fe59308c16eff4a3d7a2911f942304b4cb5498c6e66a",
+      "claim_id": "C39"
+    },
+    {
+      "id": "C40",
+      "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494",
+      "informal_statement": "at $b = -3{,}118{,}494$,\n>      $(331, 10{,}619, 10{,}544{,}656)$ and $(11, 319{,}829, 10{,}544{,}656)$ descend to\n>      $(11, 304, 331)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "4401445b6ea819666ada6d60482e4532780ce15e0e6af4a845f8e8462c9d6661",
+      "claim_id": "C40"
+    },
+    {
+      "id": "C41",
+      "lean_theorem": "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14",
+      "informal_statement": "At $(a, b) = (1, 14)$, the top flip on $(1, 3, 4)$ is non-positive ($1 \\cdot 1 \\cdot 3 - 4 < 1$),\n>      whereas the middle-coordinate Vieta flip descends directly to the Vieta root $(1, 1, 4)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d825dd9b20255163cd46aa3f5afc804c71382266bb3c42bdeff8abfafb79be27",
+      "claim_id": "C41"
+    },
+    {
+      "id": "C42",
+      "name": "Census 1: tree and escapee certificates (m1_verify.py / m1_receipt.json)",
+      "informal_statement": "**Census 1 (`external_compute_scale`):** Exhaustive magnitude-complete Markov tree\n   certification up to $z \\le 10^{300}$ (`86,518` triples, reproducing Baragar's `18,906` count\n   for $z < 10^{140}$; extended to `98,406` triples $\\le 10^{320}$), Cohn-tree depth $D = 14$\n   certification (`32,769` triples, largest $z$ having `3,337` bits / `1,005` decimal digits),\n   depth-6 completeness gap at $z = 4181$, and the $5 \\le z \\le 10^{12}$ companion-escapee census\n   (`150` triples, `60` escapees, `6` rescued by Theorem 2(3)).",
+      "fidelity": "unformalized",
+      "counts_as_lean": false,
+      "is_main": false,
+      "outside_lean_class": "external_compute_scale",
+      "claim_id": "C42",
+      "outside_lean_barrier": "Exhaustive finite Markov tree enumerations (z <= 10^300: 86,518 ~1,000-bit triples; z <= 10^320: 98,406 triples; depth-14 Cohn tree: 32,769 triples up to 3,337 bits / 1,005 digits; and 150-triple prime-factorization escapee census for 5 <= z <= 10^12) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f, tree counts independently recounted by this seat) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+    },
+    {
+      "id": "C43",
+      "name": "Census 2: generalized (a, b) grid censuses and Gyoda depth-6 checks",
+      "informal_statement": "**Census 2 (`external_compute_scale`):** Exhaustive finite $(a, b)$ generalized Markov\n   phase-diagram grid censuses for $z \\le 250$ under all 3 positive Vieta flips (`140` cells in\n   $(1..5) \\times (-12..15)$ and `306` cells in $(1..6) \\times (-20..30)$) and depth-6 Gyoda\n   $k$-Markov tree checks ($1 \\le k \\le 5$, `129` triples each, `0` collisions).",
+      "fidelity": "unformalized",
+      "counts_as_lean": false,
+      "is_main": false,
+      "outside_lean_class": "external_compute_scale",
+      "claim_id": "C43",
+      "outside_lean_barrier": "Exhaustive finite integer-box search over 1 <= x <= y <= z <= 250 across 140 and 306 generalized Markov (a, b) cells (~10^7 candidates with full 3-coordinate positive Vieta-flip BFS classification) plus depth-6 Gyoda k-Markov tree checks (1 <= k <= 5, 129 triples each) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "MarkovUnicity.bA3",
+      "kind": "nat_truncating_sub",
+      "source": "static",
+      "signed_off": true,
+      "assessment": "Static regex hit only: bA3 is declared into Z (k : Z cast from N); the subtraction 1 + (...)^2 + z^2 - 3*1*(...)*z is integer subtraction (bA3 1 = 202821 is tested in Sanity). Not an N subtraction.",
+      "justification": "Static regex hit only: bA3 is declared into Z (k : Z cast from N); the subtraction 1 + (...)^2 + z^2 - 3*1*(...)*z is integer subtraction (bA3 1 = 202821 is tested in Sanity). Not an N subtraction."
+    },
+    {
+      "declaration": "MarkovUnicity.chebV",
+      "kind": "nat_truncating_sub",
+      "source": "static",
+      "signed_off": true,
+      "assessment": "Static regex hit only: chebV : N -> Z, so 3*chebV(n+1) - chebV n is integer subtraction (chebV 5 = 123, tested in Sanity; values grow, none truncate).",
+      "justification": "Static regex hit only: chebV : N -> Z, so 3*chebV(n+1) - chebV n is integer subtraction (chebV 5 = 123, tested in Sanity; values grow, none truncate)."
+    },
+    {
+      "declaration": "MarkovUnicity.cofactor_unicity_of_bound_odd",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "Only % is (c*p^k) % 2 = 1: literal divisor 2, plain parity, no mod-by-zero. Forces c odd (and p odd unless k = 0). No unexpected behaviour.",
+      "justification": "Only % is (c*p^k) % 2 = 1: literal divisor 2, plain parity, no mod-by-zero. Forces c odd (and p odd unless k = 0). No unexpected behaviour."
+    },
+    {
+      "declaration": "MarkovUnicity.cohn_node_charRoot",
+      "kind": "nat_truncating_sub",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "u = M.b - M.d is truncated N subtraction with no hypothesis guard, but the result asserts 0 < 2u, which a truncated 0 would falsify; so M.d < M.b is certified and u is the true difference. Modulus M.b >= 3 because 2u < M.b. Not vacuous via truncation.",
+      "justification": "u = M.b - M.d is truncated N subtraction with no hypothesis guard, but the result asserts 0 < 2u, which a truncated 0 would falsify; so M.d < M.b is certified and u is the true difference. Modulus M.b >= 3 because 2u < M.b. Not vacuous via truncation."
+    },
+    {
+      "declaration": "MarkovUnicity.companionD",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "Definition 3*(y-x) truncates when y < x. Every use takes (x,y) from IsMarkovTriple (x <= y), so it is exact there; x = y arises only for (1,1,1), (1,1,2), excluded by z >= 13. Reuse outside Markov triples would silently give 0 (documentation caveat only).",
+      "justification": "Definition 3*(y-x) truncates when y < x. Every use takes (x,y) from IsMarkovTriple (x <= y), so it is exact there; x = y arises only for (1,1,1), (1,1,2), excluded by z >= 13. Reuse outside Markov triples would silently give 0 (documentation caveat only)."
+    },
+    {
+      "declaration": "MarkovUnicity.companionM",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "Definition 3*x*y - z truncates when z >= 3xy. Sole use is theorem2_1; its identity (3z-2)(3M-2) = D^2+4 >= 4 rules out M = 0, so 3xy > z is certified and M is exact.",
+      "justification": "Definition 3*x*y - z truncates when z >= 3xy. Sole use is theorem2_1; its identity (3z-2)(3M-2) = D^2+4 >= 4 rules out M = 0, so 3xy > z is certified and M is exact."
+    },
+    {
+      "declaration": "MarkovUnicity.corollary1_1_odd",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "(c*p^k) % 2 = 1: literal divisor 2, plain parity; with p odd prime and k >= 1 it is equivalent to c odd.",
+      "justification": "(c*p^k) % 2 = 1: literal divisor 2, plain parity; with p odd prime and k >= 1 it is equivalent to c odd."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_collision_vieta_quadratic",
+      "kind": "nat_truncating_sub",
+      "source": "static",
+      "signed_off": true,
+      "assessment": "Static regex hit only: (u1 : Z) - u2 is integer subtraction (u2 is cast), wrapped in Int.natAbs; R = gcd(zt, |u1-u2|) is the true absolute difference, not a truncated one.",
+      "justification": "Static regex hit only: (u1 : Z) - u2 is integer subtraction (u2 is cast), wrapped in Int.natAbs; R = gcd(zt, |u1-u2|) is the true absolute difference, not a truncated one."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_number_even_mod_32",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z % 32 = 2 with literal nonzero divisor; z = 0 excluded because IsMarkovNumber 0 is false (needs 0 < x <= y <= z).",
+      "justification": "z % 32 = 2 with literal nonzero divisor; z = 0 excluded because IsMarkovNumber 0 is false (needs 0 < x <= y <= z)."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_number_mod_four",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z % 4 in {1,2} with literal divisor 4; IsMarkovNumber excludes z = 0.",
+      "justification": "z % 4 in {1,2} with literal divisor 4; IsMarkovNumber excludes z = 0."
+    },
+    {
+      "declaration": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "p % 4 = 1 with literal divisor 4; p odd prime so residue would be 1 or 3 and the theorem says 1.",
+      "justification": "p % 4 = 1 with literal divisor 4; p odd prime so residue would be 1 or 3 and the theorem says 1."
+    },
+    {
+      "declaration": "MarkovUnicity.oddPart2",
+      "kind": "division_operator",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "z / 2 is floor division evaluated only when z is even, so exact. Naming nuance: it halves once (oddPart2 4 = 2), equal to the odd part only for odd z or z = 2 (mod 4). For Markov numbers even z = 2 (mod 32), so it is the true odd part there; theorem1 asserts 2*(R*S) = z consistently. Signed off with the doc-comment caveat.",
+      "justification": "z / 2 is floor division evaluated only when z is even, so exact. Naming nuance: it halves once (oddPart2 4 = 2), equal to the odd part only for odd z or z = 2 (mod 4). For Markov numbers even z = 2 (mod 32), so it is the true odd part there; theorem1 asserts 2*(R*S) = z consistently. Signed off with the doc-comment caveat."
+    },
+    {
+      "declaration": "MarkovUnicity.oddPart2",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z % 2 = 0 is a parity test, literal divisor 2; z = 0 takes the even branch and returns 0 (irrelevant to Markov numbers).",
+      "justification": "z % 2 = 0 is a parity test, literal divisor 2; z = 0 takes the even branch and returns 0 (irrelevant to Markov numbers)."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "Residues z%2, z%48, z%32, z%96 all use literal nonzero divisors. Mod-48 implications cover only {1,5,17,37} and {25,41}; other odd classes get the generic 27z+82 (the ledger and receipt tables agree). Whole statement is vacuous wherever unicity holds (conditional receipt).",
+      "justification": "Residues z%2, z%48, z%32, z%96 all use literal nonzero divisors. Mod-48 implications cover only {1,5,17,37} and {25,41}; other odd classes get the generic 27z+82 (the ledger and receipt tables agree). Whole statement is vacuous wherever unicity holds (conditional receipt)."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem1_unitary_collision_bounds",
+      "kind": "nat_truncating_sub",
+      "source": "static",
+      "signed_off": true,
+      "assessment": "Static regex hit only: same Int.natAbs((u1 : Z) - u2) in Z as the quadratic theorem; no N truncation.",
+      "justification": "Static regex hit only: same Int.natAbs((u1 : Z) - u2) in Z as the quadratic theorem; no N truncation."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_1_companion_bounds",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "3z-2 exact by z >= 13; D exact by x <= y; M = 3xy - z and 3M - 2 exact because the identity's right side >= 4 forces M >= 1. Every truncation is guarded or ruled out by the statement itself.",
+      "justification": "3z-2 exact by z >= 13; D exact by x <= y; M = 3xy - z and 3M - 2 exact because the identity's right side >= 4 forces M >= 1. Every truncation is guarded or ruled out by the statement itself."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "division_operator",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "Divisions (3z-2)/4, D1/2, D2/2, (D1+D2)/2 are floor division by literals in the even branch, where 4 | 3z-2, 2 | D1, 2 | D2 are asserted together, so all are exact.",
+      "justification": "Divisions (3z-2)/4, D1/2, D2/2, (D1+D2)/2 are floor division by literals in the even branch, where 4 | 3z-2, 2 | D1, 2 | D2 are asserted together, so all are exact."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z%2 selects parity branches; ((3z-2)/4) % 2 = 1 is explicitly parenthesised and says the exact quotient is odd. Literal nonzero divisors.",
+      "justification": "z%2 selects parity branches; ((3z-2)/4) % 2 = 1 is explicitly parenthesised and says the exact quotient is odd. Literal nonzero divisors."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_2_companion_splits",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "3z-2 is exact because z >= 13 is the first conjunct of the result (derived from the collision); D_i exact by x_i <= y_i. No hidden truncation.",
+      "justification": "3z-2 is exact because z >= 13 is the first conjunct of the result (derived from the collision); D_i exact by x_i <= y_i. No hidden truncation."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_minus_width_bound",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "3z-2 exact by hypothesis z >= 13; D_i exact by x_i <= y_i. The two triples need not be distinct; the bounds are then 14D < 3z and 10D < 3z-2, still true.",
+      "justification": "3z-2 exact by hypothesis z >= 13; D_i exact by x_i <= y_i. The two triples need not be distinct; the bounds are then 14D < 3z and 10D < 3z-2, still true."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z % 2 = 1 is plain oddness, literal divisor 2.",
+      "justification": "z % 2 = 1 is plain oddness, literal divisor 2."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "kind": "modulo_operator",
+      "source": "kernel",
+      "signed_off": true,
+      "assessment": "z % 2 = 1 is plain oddness, literal divisor 2.",
+      "justification": "z % 2 = 1 is plain oddness, literal divisor 2."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "Hypothesis 3z-2 = 5*q^e: subtraction guarded by hz : 13 <= z (3z-2 >= 37), so it is the genuine integer equation.",
+      "justification": "Hypothesis 3z-2 = 5*q^e: subtraction guarded by hz : 13 <= z (3z-2 >= 37), so it is the genuine integer equation."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "kind": "division_operator",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "(n-1)/2 is floor division by 2; index range Icc 1 ((n-1)/2) and cardinality use the same floor, i.e. the number of j with j >= 1 and 2j < n. Intended meaning (floor((n-1)/2) in the ledger).",
+      "justification": "(n-1)/2 is floor division by 2; index range Icc 1 ((n-1)/2) and cardinality use the same floor, i.e. the number of j with j >= 1 and 2j < n. Intended meaning (floor((n-1)/2) in the ledger)."
+    },
+    {
+      "declaration": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "n-1 exact by n >= 5; n-j exact because j <= (n-1)/2 < n on the index set; the chebV recursion subtracts in Z, not N.",
+      "justification": "n-1 exact by n >= 5; n-j exact because j <= (n-1)/2 < n on the index set; the chebV recursion subtracts in Z, not N."
+    },
+    {
+      "declaration": "MarkovUnicity.witness_1325_triple_escapee",
+      "kind": "nat_truncating_sub",
+      "source": "kernel+static",
+      "signed_off": true,
+      "assessment": "3*1325 - 2 is closed numeral arithmetic: 3975 - 2 = 3973 = 29*137, no truncation.",
+      "justification": "3*1325 - 2 is closed numeral arithmetic: 3975 - 2 = 3973 = 29*137, no truncation."
+    }
+  ]
+}
