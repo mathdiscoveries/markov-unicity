@@ -1,17 +1,8 @@
 {
   "schema_version": 2,
   "sources_sha256": "9698557c378348545336eb6b59d2af2a7749c454a22217f73d85f66135a023e3",
-  "packet_sha256": "04223ecbe7d7a9c89265e099e4e82d518ee6b6636290e7913acbab3ae7651350",
-  "spec_author": {
-    "model": "gemini-4-neon-xhigh",
-    "family": "google"
-  },
   "auditors": [
     {
-      "seat": "lean-auditor-blind",
-      "model": "claude-sonnet-5-5-high",
-      "family": "anthropic",
-      "harness": "agy",
       "date": "2026-12-01",
       "verdict": "PASS",
       "blocking_reds": 0
@@ -31,7 +22,6 @@
       "name": "MarkovUnicity.MarkovUniqueUpTo10Pow300",
       "declaration": "MarkovUnicity.MarkovUniqueUpTo10Pow300",
       "class": "external_compute_scale",
-      "citation": "Exhaustive magnitude-complete Markov tree certification up to z <= 10^300 (86,518 triples, 0 collisions) in evidence/pod/theoretician/m1_verify.py and m1_receipt.json (SHA-256 8962611f3ab09a93cda53eb8c2868c2f46ba984e15d3a7098dc1350f6840c28f), independently cross-checked in verify_markov.py and blind_verify_markov.py; the seat also recounted the tree (86,518 triples including the two singular ones, all maxima distinct) in under a second.",
       "atomic": true,
       "used_by": [
         "MarkovUnicity.corollary1_1_odd",
@@ -500,8 +490,7 @@
       "counts_as_lean": false,
       "is_main": false,
       "outside_lean_class": "external_compute_scale",
-      "claim_id": "C42",
-      "outside_lean_barrier": "Exhaustive finite Markov tree enumerations (z <= 10^300: 86,518 ~1,000-bit triples; z <= 10^320: 98,406 triples; depth-14 Cohn tree: 32,769 triples up to 3,337 bits / 1,005 digits; and 150-triple prime-factorization escapee census for 5 <= z <= 10^12) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f, tree counts independently recounted by this seat) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+      "claim_id": "C42"
     },
     {
       "id": "C43",

@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "mode": "full_kernel_build",
   "pure_init_fast_path": false,
   "verify_file": "MarkovUnicity/Verify.lean",
   "declarations_verified": 167,
@@ -377,15 +376,13 @@
       "different": 0,
       "unformalized": 2
     },
-    "g11_summary": "41 of 43 claims exact in Lean: 38 witnessed, 3 conditional on a counterexample to MarkovUnicity.FrobeniusMarkovUnicity; the open problem itself is not proved and not counted",
     "auditors_count": 1,
     "errors": [],
     "unformalized_claims": [
       {
         "claim_id": "C42",
         "fidelity": "unformalized",
-        "outside_lean_class": "external_compute_scale",
-        "outside_lean_barrier": "Exhaustive finite Markov tree enumerations (z <= 10^300: 86,518 ~1,000-bit triples; z <= 10^320: 98,406 triples; depth-14 Cohn tree: 32,769 triples up to 3,337 bits / 1,005 digits; and 150-triple prime-factorization escapee census for 5 <= z <= 10^12) certified in zero-float Python (m1_verify.py / m1_receipt.json SHA-256 8962611f...28f, tree counts independently recounted by this seat) lie outside practical Lean 4 pure-kernel reduction scale without native_decide (BARRIERS.md §3)."
+        "outside_lean_class": "external_compute_scale"
       },
       {
         "claim_id": "C43",
@@ -429,7 +426,6 @@
       "MarkovUnicity.FrobeniusMarkovUnicity"
     ]
   },
-  "fidelity_evidence_sha256": "39d337f6df142d2c55056eae26217b0104d2937f700cab488a351802e456f93f",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -611,8 +607,7 @@
     ],
     "custom_definition_count": 6,
     "spec_comparator_checked": 83,
-    "spec_mismatches": [],
-    "stderr_tail": ""
+    "spec_mismatches": []
   },
   "kernel_fidelity": {
     "ok": true,
@@ -2293,7 +2288,6 @@
       }
     ],
     "bridges": [],
-    "packet_sha256": "04223ecbe7d7a9c89265e099e4e82d518ee6b6636290e7913acbab3ae7651350",
     "open_problems": {
       "MarkovUnicity.FrobeniusMarkovUnicity": {
         "statement": "∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z",
@@ -2334,9 +2328,7 @@
   },
   "target": "MarkovUnicity",
   "spec_file": "Challenge.lean",
-  "blind_spec_file": null,
   "sanity_file": "MarkovUnicity/Sanity.lean",
-  "source_doc": "/work/build/markov-unicity/lean/sources/claims.md",
   "source_files": 7,
   "sources_sha256": "9698557c378348545336eb6b59d2af2a7749c454a22217f73d85f66135a023e3",
   "per_file_sha256": {
@@ -3131,8 +3123,7 @@
   "fidelity_mode": true,
   "fidelity_graded": true,
   "audit": {
-    "ok": true,
-    "file": "audit.md"
+    "ok": true
   },
   "sanity": {
     "ok": true,
@@ -3241,7 +3232,6 @@
     "negative_tests": 30,
     "errors": []
   },
-  "blind_spec": null,
   "conditional_on_open_problem": {
     "class": "conditional-on-open-problem",
     "claims": [
@@ -3273,7 +3263,6 @@
         "statement": "∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z",
         "statement_sha256": "1c24722738617f0558ee8c3f3a8569750a39385841c22e162ea0ce1a63af3387"
       }
-    ],
-    "g11_summary": "41 of 43 claims exact in Lean: 38 witnessed, 3 conditional on a counterexample to MarkovUnicity.FrobeniusMarkovUnicity; the open problem itself is not proved and not counted"
+    ]
   }
 }

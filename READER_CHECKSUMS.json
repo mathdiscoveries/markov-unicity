@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "MarkovUnicity/fidelity-packet.json",
+      "source_sha256": "e4a7502434de2af6772cd4d0d45d406439e50298e0a6b140ace8d85352b41edb",
+      "source_lines": 670,
+      "reader_sha256": "85920dcee2ca820311f91cb62b08ec76e43d265e752891889d4bb7f7fb03b584",
+      "reader_lines": 670,
+      "summary": "1 internal workflow field removed"
+    },
+    {
+      "path": "MarkovUnicity/fidelity.json",
+      "source_sha256": "e21d9594e9bc9310a113d9df7c35430b6754a8a4e816e849ccf91ea6b30efd52",
+      "source_lines": 728,
+      "reader_sha256": "1ae60d40933e3c780be1e3d3ca9f2a2a6630abda89122153bee1f63f0d0e33f7",
+      "reader_lines": 717,
+      "summary": "8 internal workflow fields removed"
+    },
+    {
+      "path": "MarkovUnicity/receipt.json",
+      "source_sha256": "1cf936dfe20b42ec293ac2f2d06078ae90b0be3cf7ad3bd0da0ab7b5d1d714a7",
+      "source_lines": 3279,
+      "reader_sha256": "ab48ddc9ff517e67c88f513154d506180864e8e3d84a9a684fe93104ed53213f",
+      "reader_lines": 3268,
+      "summary": "11 internal workflow fields removed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "4239d55cdd9616fbb99bcb0997536ceb60da6d8e1906284bd520c8e872755cf6",
+      "source_lines": 18,
+      "reader_sha256": "27e3c251db62f53f70edffc903551ab1fddae74a94e3fbfa8bc4a71d045d27e5",
+      "reader_lines": 20,
+      "summary": "reader checksum note added"
+    }
+  ]
+}
