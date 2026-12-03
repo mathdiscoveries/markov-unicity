@@ -22,9 +22,9 @@
       "path": "MarkovUnicity/receipt.json",
       "source_sha256": "1cf936dfe20b42ec293ac2f2d06078ae90b0be3cf7ad3bd0da0ab7b5d1d714a7",
       "source_lines": 3279,
-      "reader_sha256": "ab48ddc9ff517e67c88f513154d506180864e8e3d84a9a684fe93104ed53213f",
-      "reader_lines": 3268,
-      "summary": "11 internal workflow fields removed"
+      "reader_sha256": "868998c869d8a288628c814e2bcc2ca2a76f9d6d59b9b69d0e76dd5e3a2fa0d9",
+      "reader_lines": 3266,
+      "summary": "13 internal workflow fields removed"
     },
     {
       "path": "README.md",

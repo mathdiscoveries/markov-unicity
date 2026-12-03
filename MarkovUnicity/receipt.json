@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "pure_init_fast_path": false,
   "verify_file": "MarkovUnicity/Verify.lean",
   "declarations_verified": 167,
   "axioms_stdout_sha256": "70cbe044ecd24e3384df051abf14bf1de9c582bb418298a2f5c30060c5f6a562",
@@ -2287,7 +2286,6 @@
         "statement": "MarkovUnicity.Mat2.cohnA.mul MarkovUnicity.Mat2.cohnB = { a := 12, b := 5, c := 7, d := 3 }"
       }
     ],
-    "bridges": [],
     "open_problems": {
       "MarkovUnicity.FrobeniusMarkovUnicity": {
         "statement": "∀ (z : ℕ), MarkovUnicity.IsUniqueMarkov z",
