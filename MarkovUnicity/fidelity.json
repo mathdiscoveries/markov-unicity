@@ -35,7 +35,7 @@
     {
       "id": "C01",
       "lean_theorem": "MarkovUnicity.cohnFrom_inv",
-      "informal_statement": "$\\operatorname{tr}(M) = 3 M_{01}$ and $M_{01} = z$ at every Cohn node.",
+      "informal_statement": "Every node `(L, R)` of the binary Cohn `SL_2(Z)` tree preserves the Cohn structural invariants (`IsSL2`, `tr = 3 * b`, and the Markov equation).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -46,7 +46,7 @@
     {
       "id": "C02",
       "lean_theorem": "MarkovUnicity.markov_exists_cohn",
-      "informal_statement": "the binary Cohn tree generates every normalized Markov triple with $z \\ge 5$ with\n>    $\\operatorname{tr}(M) = 3 M_{01}$ and $M_{01} = z$ at every Cohn node.",
+      "informal_statement": "Every normalized Markov triple `(x, y, z)` with `z >= 5` arises at some node of the binary Cohn tree with middle top-right entry `z`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -68,7 +68,7 @@
     {
       "id": "C04",
       "lean_theorem": "MarkovUnicity.cohn_node_charRoot",
-      "informal_statement": "$z < 2 d < 2 z$ for all $z \\ge 5$; setting $u = z - d$ gives $0 < 2 u < z$,\n>    $u^2 + 1 \\equiv 0 \\pmod z$,",
+      "informal_statement": "Every Cohn tree node yields a characteristic root `u = M.b - M.d` in `(0, M.b / 2)` satisfying `u^2 + 1 = 0 (mod M.b)` and `R.b = u * L.b (mod M.b)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -79,7 +79,7 @@
     {
       "id": "C05",
       "lean_theorem": "MarkovUnicity.markov_exists_charRoot",
-      "informal_statement": "setting $u = z - d$ gives $0 < 2 u < z$,\n>    $u^2 + 1 \\equiv 0 \\pmod z$, and $x \\equiv u y \\pmod z$ or $y \\equiv u x \\pmod z$,",
+      "informal_statement": "Every normalized Markov triple `(x, y, z)` with `z >= 5` admits a characteristic root `u` in `(0, z / 2)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -90,7 +90,7 @@
     {
       "id": "C06",
       "lean_theorem": "MarkovUnicity.markov_charRoot_unique",
-      "informal_statement": "$x \\equiv u y \\pmod z$ or $y \\equiv u x \\pmod z$,\n>    uniquely determined by $(x, y, z)$.",
+      "informal_statement": "The characteristic root `u` of a normalized Markov triple `(x, y, z)` is uniquely determined by the triple.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -101,7 +101,7 @@
     {
       "id": "C07",
       "lean_theorem": "MarkovUnicity.markov_triple_unique_of_charRoot",
-      "informal_statement": "and $(z, u)$ with $z \\ge 5$ uniquely determines the normalized Markov\n>    triple $(x, y, z)$.",
+      "informal_statement": "Charter Lemma 1: a Markov number `z >= 5` together with its characteristic root `u` uniquely determines the normalized Markov triple `(x, y, z)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -123,7 +123,7 @@
     {
       "id": "C09",
       "lean_theorem": "MarkovUnicity.markov_odd_prime_dvd_mod_four",
-      "informal_statement": "every odd prime $p \\mid x, y, z$ satisfies\n> $p \\equiv 1 \\pmod 4$;",
+      "informal_statement": "Every odd prime dividing any coordinate of a normalized Markov triple satisfies `p = 1 (mod 4)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -134,7 +134,7 @@
     {
       "id": "C10",
       "lean_theorem": "MarkovUnicity.markov_number_mod_four",
-      "informal_statement": "every Markov number satisfies $z \\equiv 1$ or $2 \\pmod 4$;",
+      "informal_statement": "Every Markov number satisfies `z = 1 (mod 4)` or `z = 2 (mod 4)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -145,7 +145,7 @@
     {
       "id": "C11",
       "lean_theorem": "MarkovUnicity.markov_number_even_mod_32",
-      "informal_statement": "every even\n> Markov number satisfies $z \\equiv 2 \\pmod{32}$;",
+      "informal_statement": "Every even Markov number satisfies `z = 2 (mod 32)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -156,7 +156,7 @@
     {
       "id": "C12",
       "lean_theorem": "MarkovUnicity.markov_unique_prime_pow",
-      "informal_statement": "every Markov number of the form $z = p^k$\n> or $z = 2 p^k$ ($p$ prime, $k \\ge 0$) is unconditionally unique.",
+      "informal_statement": "Charter Corollary 1 (odd prime powers): every Markov number `z = p^k` (`p` prime, `k >= 0`) is unique.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -167,7 +167,7 @@
     {
       "id": "C13",
       "lean_theorem": "MarkovUnicity.markov_unique_two_mul_prime_pow",
-      "informal_statement": "every Markov number of the form $z = p^k$\n> or $z = 2 p^k$ ($p$ prime, $k \\ge 0$) is unconditionally unique.",
+      "informal_statement": "Charter Corollary 1 (twice prime powers): every Markov number `z = 2 * p^k` (`p` prime, `k >= 0`) is unique.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -178,7 +178,7 @@
     {
       "id": "C14",
       "lean_theorem": "MarkovUnicity.markov_collision_vieta_quadratic",
-      "informal_statement": "Suppose $z$ is a Markov number admitting two distinct normalized Markov triples\n> $(x_1, y_1, z) \\neq (x_2, y_2, z)$. Then $z \\ge 5$, and writing $\\tilde{z} = \\operatorname{oddPart}_2(z)$\n> with distinct characteristic roots $u_1 \\neq u_2$ in $(0, z/2)$ and coprime unitary factors\n> $R = \\gcd(\\tilde{z}, |u_1 - u_2|)$ and $S = \\gcd(\\tilde{z}, u_1 + u_2)$, we have\n> $\\tilde{z} = R S$, $\\gcd(R, S) = 1$, $R > 1$, $S > 1$, both $R^4$ and $S^4$ satisfy the\n> positive-parameter Vieta quadratic $F^4 = X^2 + 3 z r X + r^2$ ($X, r \\ge 1$),",
+      "informal_statement": "Any two distinct normalized Markov triples sharing `z` yield distinct characteristic roots `u_1 != u_2` and a nontrivial coprime unitary split `R * S = oddPart2 z` with both `R^4` and `S^4` of the form `X^2 + 3 z r X + r^2` (`X, r >= 1`).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -191,7 +191,7 @@
     {
       "id": "C15",
       "lean_theorem": "MarkovUnicity.theorem1_unitary_collision_bounds",
-      "informal_statement": "Suppose $z$ is a Markov number admitting two distinct normalized Markov triples\n> $(x_1, y_1, z) \\neq (x_2, y_2, z)$. Then $z \\ge 5$, and writing $\\tilde{z} = \\operatorname{oddPart}_2(z)$\n> with distinct characteristic roots $u_1 \\neq u_2$ in $(0, z/2)$ and coprime unitary factors\n> $R = \\gcd(\\tilde{z}, |u_1 - u_2|)$ and $S = \\gcd(\\tilde{z}, u_1 + u_2)$, we have\n> $\\tilde{z} = R S$, $\\gcd(R, S) = 1$, $R > 1$, $S > 1$, both $R^4$ and $S^4$ satisfy the\n> positive-parameter Vieta quadratic $F^4 = X^2 + 3 z r X + r^2$ ($X, r \\ge 1$), and:\n> 1. If $z$ is odd: $\\min(R, S)^4 \\ge 27 z + 82$ (sharpening to $\\min(R, S)^4 \\ge 72 z + 73$ for\n>    $z \\equiv 1, 5, 17, 37 \\pmod{48}$, and $\\min(R, S)^4 \\ge 63 z + 58$ for\n>    $z \\equiv 25, 41 \\pmod{48}$).\n> 2. If $z$ is even: $z \\equiv 2 \\pmod{32}$, $z \\equiv 2$ or $34 \\pmod{96}$, $z = 2 R S$, and\n>    $\\min(R, S)^4 \\ge 18 z + 13$.",
+      "informal_statement": "Theorem 1: any Markov collision forces `min(R, S)^4 >= 27 z + 82` for odd `z` (`72 z + 73` on `z = 1, 5, 17, 37 (mod 48)`; `63 z + 58` on `z = 25, 41 (mod 48)`) and `z = 2 (mod 32)`, `z % 96 in {2, 34}`, `min(R, S)^4 >= 18 z + 13` for even `z`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -248,7 +248,7 @@
     {
       "id": "C20",
       "lean_theorem": "MarkovUnicity.theorem2_1_companion_bounds",
-      "informal_statement": "$(3 z - 2)(3 m_i - 2) = D_i^2 + 4$ with $0 < 2 D_i < 3 z - 2$, and\n>    $(3 z + 2)(3 m_i + 2) = S_i^2 + 4$ with $0 < 2 S_i < 3 z + 2$.",
+      "informal_statement": "Theorem 2(1): companion identities `(3 z - 2)(3 m - 2) = D^2 + 4` and `(3 z + 2)(3 m + 2) = S^2 + 4` with `0 < 2 D < 3 z - 2` and `0 < 2 S < 3 z + 2` for all `z >= 13`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -259,7 +259,7 @@
     {
       "id": "C21",
       "lean_theorem": "MarkovUnicity.theorem2_2_companion_splits",
-      "informal_statement": "If two distinct normalized triples collide at $z$, then $z \\ge 13$, $D_1 \\neq D_2$,\n>    $S_1 \\neq S_2$, and for odd $z$ both $3 z - 2$ and $3 z + 2$ admit nontrivial coprime\n>    unitary splits bounded by $D_1 + D_2$ and $S_1 + S_2$ respectively; for even $z$,\n>    $z \\ge 34$, $4 \\mid (3 z - 2)$, $(3 z - 2)/4$ is odd, $2 \\mid D_i$,\n>    $140 (D_1 / 2 + D_2 / 2) < 99 z < 140 ((3 z - 2)/4)$, and $(3 z - 2)/4$ admits a nontrivial\n>    coprime unitary split bounded by $(D_1 + D_2)/2$; and if $z \\ge 459$ is non-Fibonacci,\n>    non-Pell then $5 (S_1 + S_2) < 3 z + 2$.",
+      "informal_statement": "Theorem 2(2): any Markov collision forces `z >= 13`, distinct companion widths, coprime unitary splits of `3 z - 2`, `3 z + 2` (odd `z`), and `(3 z - 2) / 4` via the `99/140` sum bridge (even `z`), plus `5 (S_1 + S_2) < 3 z + 2` for non-Fibonacci, non-Pell `z >= 459`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -272,7 +272,7 @@
     {
       "id": "C22",
       "lean_theorem": "MarkovUnicity.nonFibNonPell_x_ge_five",
-      "informal_statement": "Every triple $(x_i, y_i, z)$ at\n>    a non-Fibonacci, non-Pell Markov number $z \\ge 13$ ($k^2 + 4 \\neq 5 z^2$, $k^2 + 1 \\neq 2 z^2$)\n>    satisfies $x_i \\ge 5$, $14 y_i < z$ (and $17 y_i < z$ if $x_i \\ge 6$),",
+      "informal_statement": "Theorem 2(3) slope bound: every normalized triple at a non-Fibonacci, non-Pell Markov number `z >= 13` satisfies `x >= 5`, `14 y < z`, and `17 y < z` for `x >= 6`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -283,7 +283,7 @@
     {
       "id": "C23",
       "lean_theorem": "MarkovUnicity.theorem2_3_minus_width_bound",
-      "informal_statement": "and for any two triples\n>    at $z$, $7 (D_1 + D_2) < 3 z$ and $5 (D_1 + D_2) < 3 z - 2$.",
+      "informal_statement": "Theorem 2(3) minus width bound: any two triples at a non-Fibonacci, non-Pell Markov number `z >= 13` satisfy `7 (D_1 + D_2) < 3 z` and `5 (D_1 + D_2) < 3 z - 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -294,7 +294,7 @@
     {
       "id": "C24",
       "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_sub_two_eq_five_prime_pow",
-      "informal_statement": "Consequently, any odd\n>    non-Fibonacci, non-Pell Markov number $z$ is unconditionally unique with zero tree search\n>    whenever $3 z - 2 = 5 q^e$ ($z \\ge 13$) or $3 z + 2 = 5 q^e$ ($z \\ge 459$) for any odd prime\n>    $q$ and $e \\ge 1$",
+      "informal_statement": "Theorem 2(3) zero-search unicity: every odd non-Fibonacci, non-Pell Markov number `z >= 13` with `3 z - 2 = 5 q^e` (`q` odd prime, `e >= 1`) is unique.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -305,7 +305,7 @@
     {
       "id": "C25",
       "lean_theorem": "MarkovUnicity.theorem2_3_unicity_three_z_add_two_eq_five_prime_pow",
-      "informal_statement": "Consequently, any odd\n>    non-Fibonacci, non-Pell Markov number $z$ is unconditionally unique with zero tree search\n>    whenever $3 z - 2 = 5 q^e$ ($z \\ge 13$) or $3 z + 2 = 5 q^e$ ($z \\ge 459$) for any odd prime\n>    $q$ and $e \\ge 1$",
+      "informal_statement": "Theorem 2(3) zero-search unicity: every odd non-Fibonacci, non-Pell Markov number `z >= 459` with `3 z + 2 = 5 q^e` (`q` odd prime, `e >= 1`) is unique.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -316,7 +316,7 @@
     {
       "id": "C26",
       "lean_theorem": "MarkovUnicity.witness_14701_theorem2_3",
-      "informal_statement": "witnessed at $(29, 169, 14701)$, a non-Fibonacci, non-Pell unique\n>    Markov number",
+      "informal_statement": "Concrete non-vacuity and zero-search rescue witness `(29, 169, 14701)` for Theorem 2(3).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -326,7 +326,7 @@
     {
       "id": "C27",
       "lean_theorem": "MarkovUnicity.witness_1325_triple_escapee",
-      "informal_statement": "alongside triple-composite escapee witness $(13, 34, 1325)$",
+      "informal_statement": "Concrete triple-composite obstruction witness `(13, 34, 1325)` where `z`, `3 z - 2`, and `3 z + 2` each have at least two distinct odd prime factors.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -336,7 +336,7 @@
     {
       "id": "C28",
       "lean_theorem": "MarkovUnicity.genMarkov_rescale_iff",
-      "informal_statement": "Under $(X, Y, Z) = (a x, a y, a z)$ ($a \\neq 0$), $x^2 + y^2 + z^2 = a x y z + b$\n> maps equivalently to $X^2 + Y^2 + Z^2 = X Y Z + a^2 b$,",
+      "informal_statement": "Theorem 3 rescaling equivalence: for `a != 0`, `x^2 + y^2 + z^2 = a x y z + b` iff `(ax)^2 + (ay)^2 + (az)^2 = (ax)(ay)(az) + a^2 b`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -347,7 +347,7 @@
     {
       "id": "C29",
       "lean_theorem": "MarkovUnicity.vietaDescends_preserves",
-      "informal_statement": "strictly sum-reducing chains of\n> positive coordinate Vieta flips preserve positive ordered solutions.",
+      "informal_statement": "Theorem 3 Vieta invariance: finite chains of strictly sum-reducing positive 3-coordinate Vieta flips preserve positive ordered solutions.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -358,7 +358,7 @@
     {
       "id": "C30",
       "lean_theorem": "MarkovUnicity.theorem3_1_chebyshev_multiplicity",
-      "informal_statement": "For $v_0 = 2, v_1 = 3, v_{n+2} = 3 v_{n+1} - v_n$ and\n>    every $n \\ge 5$, $z = v_n$ is the maximum of $\\lfloor (n - 1) / 2 \\rfloor$ distinct strictly\n>    ordered solutions $(v_j, v_{n-j}, v_n)$ ($1 \\le j \\le \\lfloor (n - 1)/2 \\rfloor$) to\n>    $x^2 + y^2 + z^2 = x y z + 4$,",
+      "informal_statement": "Theorem 3(1): for every `n >= 5`, `chebV n` is the maximum of `(n - 1) / 2` distinct strictly ordered solutions to `x^2 + y^2 + z^2 = x y z + 4`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -369,7 +369,7 @@
     {
       "id": "C31",
       "lean_theorem": "MarkovUnicity.theorem3_1_single_tree_123",
-      "informal_statement": "including the single-tree collision $(3, 47, 123)$ and\n>    $(7, 18, 123)$ both descending to Vieta root $(2, 3, 3)$.",
+      "informal_statement": "Theorem 3(1) single-tree collision witness: `(3, 47, 123)` and `(7, 18, 123)` on `D = 4` both descend to Vieta root `(2, 3, 3)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -379,7 +379,7 @@
     {
       "id": "C32",
       "lean_theorem": "MarkovUnicity.theorem3_2_parabolic_family",
-      "informal_statement": "every $y \\ge m + 3$, $z = y(y + m) - 2$ is shared by the two distinct strictly ordered\n>    triples $(2, z - m, z)$ and $(y, y + m, z)$;",
+      "informal_statement": "Theorem 3(2): for every `m >= 1` and `y >= m + 3`, `z = y (y + m) - 2` is shared by two distinct strictly ordered solutions to `x^2 + y^2 + z^2 = x y z + (4 + m^2)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -390,7 +390,7 @@
     {
       "id": "C33",
       "lean_theorem": "MarkovUnicity.theorem3_2_b5_single_root",
-      "informal_statement": "at $m = 1$ ($b = 5$), both triples descend to\n>    $(1, 2, 2)$,",
+      "informal_statement": "Theorem 3(2) `b = 5` single-root collisions: for every `y >= 4`, both colliding triples at `z = y (y + 1) - 2` descend to Vieta root `(1, 2, 2)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -401,7 +401,7 @@
     {
       "id": "C34",
       "lean_theorem": "MarkovUnicity.theorem3_2_b5_unique_vieta_root",
-      "informal_statement": "$(1, 2, 2)$ is the unique positive ordered Vieta root of\n>    $x^2 + y^2 + z^2 = x y z + 5$,",
+      "informal_statement": "Theorem 3(2): `(1, 2, 2)` is the unique positive ordered Vieta root of `x^2 + y^2 + z^2 = x y z + 5`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -412,7 +412,7 @@
     {
       "id": "C35",
       "lean_theorem": "MarkovUnicity.theorem3_2_b5_all_descend",
-      "informal_statement": "and every positive ordered solution descends to $(1, 2, 2)$.",
+      "informal_statement": "Theorem 3(2) universal descent: every positive ordered solution of `x^2 + y^2 + z^2 = x y z + 5` descends via positive Vieta flips to `(1, 2, 2)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -423,7 +423,7 @@
     {
       "id": "C36",
       "lean_theorem": "MarkovUnicity.theorem3_3_a3_infinite_primitive",
-      "informal_statement": "For every $n \\ge 1$ ($k = 6 n + 1$), $z_k = (k^4 + 2 k^3 + 3 k^2 + 2 k + 4) / 6 \\in \\mathbb{Z}$\n>      is shared by two distinct primitive ($\\gcd(x_i, y_i, z_k) = 1$) strictly ordered triples\n>      $(1, k^2 + k + 2, z_k)$ and $(k, k + 1, z_k)$ on $x^2 + y^2 + z^2 = 3 x y z + b_k$ with",
+      "informal_statement": "Theorem 3(3): for every `n >= 1` (`k = 6 n + 1`), `zA3 n` is shared by two distinct primitive strictly ordered solutions of `x^2 + y^2 + z^2 = 3 x y z + bA3 n`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -434,7 +434,7 @@
     {
       "id": "C37",
       "lean_theorem": "MarkovUnicity.theorem3_3_bA3_pos",
-      "informal_statement": "$x^2 + y^2 + z^2 = 3 x y z + b_k$ with\n>      $b_k > 0$.",
+      "informal_statement": "Theorem 3(3): `bA3 n > 0` (hence `bA3 n != 0`) for every `n >= 1`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -445,7 +445,7 @@
     {
       "id": "C38",
       "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg30",
-      "informal_statement": "at $b = -30$,\n>      $(1, 128, 335)$ and $(7, 16, 335)$ descend to $(1, 5, 7)$;",
+      "informal_statement": "Theorem 3(3) hyperbolic witness `a = 3, b = -30`: `(1, 128, 335)` and `(7, 16, 335)` descend to Vieta root `(1, 5, 7)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -455,7 +455,7 @@
     {
       "id": "C39",
       "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg132",
-      "informal_statement": "at $b = -132$, $(2, 133, 775)$\n>      and $(7, 37, 775)$ descend to $(2, 5, 7)$;",
+      "informal_statement": "Theorem 3(3) hyperbolic witness `a = 3, b = -132`: `(2, 133, 775)` and `(7, 37, 775)` descend to Vieta root `(2, 5, 7)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -465,7 +465,7 @@
     {
       "id": "C40",
       "lean_theorem": "MarkovUnicity.theorem3_3_hyperbolic_b_neg3118494",
-      "informal_statement": "at $b = -3{,}118{,}494$,\n>      $(331, 10{,}619, 10{,}544{,}656)$ and $(11, 319{,}829, 10{,}544{,}656)$ descend to\n>      $(11, 304, 331)$.",
+      "informal_statement": "Theorem 3(3) hyperbolic witness `a = 3, b = -3,118,494`: `(331, 10619, 10544656)` and `(11, 319829, 10544656)` descend to Vieta root `(11, 304, 331)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -475,7 +475,7 @@
     {
       "id": "C41",
       "lean_theorem": "MarkovUnicity.theorem3_3_middle_flip_bridge_1_14",
-      "informal_statement": "At $(a, b) = (1, 14)$, the top flip on $(1, 3, 4)$ is non-positive ($1 \\cdot 1 \\cdot 3 - 4 < 1$),\n>      whereas the middle-coordinate Vieta flip descends directly to the Vieta root $(1, 1, 4)$.",
+      "informal_statement": "Theorem 3(3) middle-flip bridge at `(a, b) = (1, 14)`: `(1, 3, 4)` has non-positive top flip yet descends via the middle-coordinate Vieta flip to Vieta root `(1, 1, 4)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,

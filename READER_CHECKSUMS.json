@@ -14,9 +14,9 @@
       "path": "MarkovUnicity/fidelity.json",
       "source_sha256": "e21d9594e9bc9310a113d9df7c35430b6754a8a4e816e849ccf91ea6b30efd52",
       "source_lines": 728,
-      "reader_sha256": "1ae60d40933e3c780be1e3d3ca9f2a2a6630abda89122153bee1f63f0d0e33f7",
+      "reader_sha256": "3e6f8e477e01fbffe501d18089ff4663a6d41456a2895c884d0e6b3cda1d696e",
       "reader_lines": 717,
-      "summary": "8 internal workflow fields removed"
+      "summary": "8 internal workflow fields removed; 1 text field normalized"
     },
     {
       "path": "MarkovUnicity/receipt.json",
