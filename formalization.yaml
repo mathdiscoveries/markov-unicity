@@ -50,7 +50,7 @@ sources:
       - "Ying Zhang"
     id: "Zhang (2007), Acta Arith. 128(3), 295-301"
     type: paper
-    relationship: background
+    relationship: independently-proves
     author_endorsement: n/a
     note: "Prior proof of z = 2 (mod 32) for even Markov numbers and prime-power companion unicity; reproved from first principles here."
   - title: "The Markoff Equation: Past, Present, Future"
